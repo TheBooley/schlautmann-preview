@@ -136,7 +136,7 @@ const questions = [
     ],
     "feedback": "Die alphabetische Strategie bildet unsere Eiskugel. Die orthographische Strategie, zu der beispielsweise die Großschreibung von Nomen gehört, ist unsere Sahne. Und die Mokkabohne? Das ist die morphematische Strategie. Nehmen wir beispielsweise das Wort Unfreundlichkeit: Wer dessen einzelne Bausteine erkennt, hat bereits ein wertvolles Werkzeug für den Umgang mit komplexeren Wörtern.",
     "source": "Fachliche Learnings – Delia und die Legasthenie, S. 72.",
-    "anchor": "../../assets/zauber/eisbecher-erinnerungsanker.svg"
+    "anchor": "../../assets/zauber/eisbecher-anker.png"
   },
   {
     "title": "Wenn die Basis noch wackelt",
@@ -274,8 +274,10 @@ function initQuiz() {
   // Direct review links for the development preview only; never persist test data.
   const previewMode = location.hostname === "preview.schlautmann.net"
     ? new URLSearchParams(location.search).get("ansicht") : null;
-  const previewQuestion = previewMode === "frage-7" ? 6 : previewMode === "frage-8" ? 7 : previewMode === "frage-9" ? 8 : null;
-  const previewReview = previewMode === "auswertung-8" ? 7 : previewMode === "auswertung-9" ? 8 : null;
+  const match = /^(frage|auswertung)-(\d{1,2})$/.exec(previewMode || "");
+  const previewIndex = match && Number(match[2]) >= 1 && Number(match[2]) <= questions.length ? Number(match[2]) - 1 : null;
+  const previewQuestion = match?.[1] === "frage" ? previewIndex : null;
+  const previewReview = match?.[1] === "auswertung" ? previewIndex : null;
   const isPreview = previewQuestion !== null || previewReview !== null;
   let index = 0;
   let answers = questions.map(() => []);
@@ -305,6 +307,7 @@ function initQuiz() {
     const anchor = byId("quiz-anchor");
     anchor.hidden = !q.anchor;
     if (q.anchor) anchor.src = q.anchor; else anchor.removeAttribute("src");
+    anchor.dataset.motif = q.anchor?.includes("eisbecher-anker") ? "eisbecher" : "";
     choices.replaceChildren();
     q.options.forEach((option, i) => {
       const label = node("label", "", "quiz-choice");
@@ -323,7 +326,7 @@ function initQuiz() {
     prev.disabled = index === 0;
     next.textContent = index === questions.length - 1 ? "Mein Ergebnis ansehen" : "Weiter";
     saveDraft();
-    title.focus();
+    if (!isPreview) title.focus();
   }
   function start(resume = false) {
     const draft = resume ? getDraft() : null;
@@ -396,18 +399,15 @@ function initQuiz() {
       review.append(article);
     });
     if (previewReview !== null) {
-      byId("quiz-result-title").textContent = "Designvorschau – Auswertung";
+      byId("quiz-result-title").textContent = "Beispielauswertung – Frage " + (previewReview + 1);
       byId("quiz-achievement").hidden = true;
       byId("quiz-summary").hidden = true;
       byId("quiz-message").textContent = "Beispielansicht mit Testantworten. Ihr persönlicher Fortschritt bleibt unverändert.";
       byId("quiz-overall").hidden = true;
       byId("quiz-review-summary").textContent = "Beispiel: Frage " + (previewReview + 1);
-      byId("quiz-result-title").hidden = true;
       byId("quiz-review-summary").hidden = true;
       review.previousElementSibling.hidden = true;
       result.querySelector(".quiz-overview-link").hidden = true;
-      review.firstElementChild.querySelector("summary").focus();
-      review.firstElementChild.scrollIntoView({block:"start"});
       byId("quiz-retry").hidden = true;
     }
     if (previewReview === null) byId("quiz-result-title").focus();
@@ -434,7 +434,8 @@ function initQuiz() {
   } else if (previewReview !== null) {
     answers = questions.map(q => [...q.correct]);
     const q = questions[previewReview];
-    answers[previewReview] = [q.correct[0], q.options.findIndex((_, i) => !q.correct.includes(i))];
+    const wrong = q.options.findIndex((_, i) => !q.correct.includes(i));
+    answers[previewReview] = wrong === -1 ? [q.correct[0]] : [q.correct[0], wrong];
     finish();
   }
 }

@@ -93,3 +93,11 @@
 .journey-finish { display:flex; align-items:flex-start; gap:1rem; }.journey-finish .quiz-seal { color:var(--book-gold); }
 .journey-finish h2 { margin:0 0 .5rem; }
 @media(max-width:520px) { .quiz-choice { padding:.75rem; } .quiz-actions { align-items:stretch; } .quiz-actions .quiz-button { flex:1 1 auto; } .quiz-question-intro { align-items:flex-start; } #quiz-anchor { width:25%; } .path-stops li { flex-wrap:wrap; } .path-action { margin-left:1.9rem; } .journey-finish { flex-direction:column; } }
+
+/* Nur die Etappenseite: ruhiges Gold wie auf dem Buchcover, ohne Änderung der Wegübersicht. */
+.delia-page .book-masthead-top { background:linear-gradient(105deg,#d9bd83 0%,#f2e3b8 45%,#dec38a 100%); padding:clamp(.85rem,2.4vw,1.3rem) clamp(1rem,4vw,2rem); gap:.5rem 1.5rem; }
+.delia-page .book-masthead-top .book-title { font-family:Georgia,serif; font-size:clamp(1.2rem,2.6vw,1.65rem); line-height:1.3; font-weight:700; font-style:normal; letter-spacing:normal; text-transform:none; color:var(--book-ink); }
+.delia-page .book-masthead-sub { color:var(--book-ink); font-size:.9rem; font-weight:600; letter-spacing:normal; text-transform:none; }
+/* Der freigegebene Offline-Anker enthält bereits die dezente Transparenz/helle Farbgebung. */
+.delia-page #quiz-anchor[data-motif="eisbecher"] { width:clamp(105px,26%,180px); height:auto; opacity:1; object-fit:contain; mix-blend-mode:normal; }
+@media(max-width:520px) { .delia-page .book-masthead-top { flex-direction:column; align-items:flex-start; } .delia-page #quiz-anchor[data-motif="eisbecher"] { width:25%; } }
