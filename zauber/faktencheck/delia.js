@@ -1,4 +1,4 @@
-// Etappe 1 – Probedurchlauf; Bewertungsparameter vorläufig.
+// Faktencheck Delia – Probedurchlauf; Bewertungsparameter vorläufig.
 const questions = [
   {
     "title": "Wenn ein Wort immer wieder anders aussieht …",
@@ -72,18 +72,17 @@ const questions = [
   {
     "title": "Was uns ein Rechtschreibtest über die Fehler hinaus verrät",
     "prompt": "Zwei Kinder erreichen in der Hamburger Schreibprobe vergleichbare Gesamtleistungen.",
-    "question": "Welche Informationen können wir durch die differenzierte Auswertung der HSP zusätzlich gewinnen?",
+    "question": "Welche Information liefert uns die Auswertung der Rechtschreibstrategien unmittelbar?",
     "options": [
-      "Die Ursache einer emotionalen Lernblockade.",
-      "Die Ausprägung einzelner Rechtschreibstrategien.",
-      "Das Profil der Rechtschreibleistung.",
-      "Den individuellen Intelligenzquotienten."
+      "Die Ausprägung der akustischen Differenzierung.",
+      "Die Ausprägung der einzelnen Rechtschreibstrategien.",
+      "Die allgemeine Leseleistung.",
+      "Den individuellen Kompensationsaufwand."
     ],
     "correct": [
-      1,
-      2
+      1
     ],
-    "feedback": "Zwei vergleichbare Testergebnisse bedeuten noch lange nicht zwei vergleichbare Lernwege. Die HSP ermöglicht uns neben der quantitativen Einordnung auch einen Blick auf die Entwicklung der Rechtschreibstrategien. Das ist für die Förderplanung besonders wertvoll. Über den IQ oder die Ursachen emotionaler Belastungen gibt sie uns hingegen keine Auskunft.",
+    "feedback": "Zwei vergleichbare Testergebnisse bedeuten noch lange nicht zwei vergleichbare Lernwege. Die HSP ermöglicht uns neben der quantitativen Einordnung auch einen Blick auf die Ausprägung der Rechtschreibstrategien. Das ist für die Förderplanung besonders wertvoll. Wie ein Kind Laute unterscheidet, wie sicher es liest oder wie viel Kraft es für seine Leistung aufbringt, erfahren wir durch diese Strategieauswertung hingegen nicht unmittelbar.",
     "source": "Symptome: Delias Lese-Rechtschreibtest, ab S. 48."
   },
   {
@@ -118,7 +117,8 @@ const questions = [
       3
     ],
     "feedback": "Unterscheiden, behalten und Reihenfolgen erfassen – drei unterschiedliche Anforderungen an unsere Wahrnehmungsverarbeitung. Für eine gezielte Förderung lohnt es sich, diese Bereiche auseinanderzuhalten. Erst dann wissen wir, an welcher Stelle in unserem metaphorischen Urwald wir die Machete schwingen möchten.",
-    "source": "Deep Dive: Teilleistungen bei LRS, S. 41–45."
+    "source": "Deep Dive: Teilleistungen bei LRS, S. 41–45.",
+    "anchor": "../../assets/zauber/urwaldmetapher.png"
   },
   {
     "title": "Viel Sahne, wenig Eis – funktioniert das?",
@@ -135,7 +135,9 @@ const questions = [
       2
     ],
     "feedback": "Die alphabetische Strategie bildet unsere Eiskugel. Die orthographische Strategie, zu der beispielsweise die Großschreibung von Nomen gehört, ist unsere Sahne. Und die Mokkabohne? Das ist die morphematische Strategie. Nehmen wir beispielsweise das Wort Unfreundlichkeit: Wer dessen einzelne Bausteine erkennt, hat bereits ein wertvolles Werkzeug für den Umgang mit komplexeren Wörtern.",
-    "source": "Fachliche Learnings – Delia und die Legasthenie, S. 72."
+    "source": "Fachliche Learnings – Delia und die Legasthenie, S. 72.",
+    "reviewImage": "../../assets/zauber/eisbecher.webp",
+    "reviewAlt": "Der Rechtschreib-Eisbecher aus dem Buch mit den drei Strategien."
   },
   {
     "title": "Wenn die Basis noch wackelt",
@@ -152,7 +154,9 @@ const questions = [
       2
     ],
     "feedback": "Wissen und sichere Anwendung sind nicht dasselbe. Ein Kind kann bereits einiges an Regelwissen erworben haben, während ihm die alphabetische Strategie noch viel Kraft abverlangt. Genau deshalb lohnt sich der Blick auf das Fundament unseres Eisbechers. Die Förderung sollte dort ansetzen, wo das Kind Unterstützung für seinen weiteren Strategieaufbau benötigt.",
-    "source": "Symptome: Delias Lese-Rechtschreibtest, ab S. 48; Fachliche Learnings, S. 72."
+    "source": "Symptome: Delias Lese-Rechtschreibtest, ab S. 48; Fachliche Learnings, S. 72.",
+    "reviewImage": "../../assets/zauber/eisbecher.webp",
+    "reviewAlt": "Der Rechtschreib-Eisbecher aus dem Buch mit den drei Strategien."
   },
   {
     "title": "Nachhilfe oder Lerntherapie?",
@@ -231,23 +235,35 @@ const questions = [
       "Der Umfang der vereinbarten Förderzeit.",
       "Die Ferien- und Ausfallregelungen.",
       "Die enthaltenen Zusatzleistungen.",
-      "Das bereits vorhandene Budget der Familie."
+      "Die vereinbarte Vertragslaufzeit."
     ],
     "correct": [
       0,
       1,
-      2
+      2,
+      3
     ],
-    "feedback": "Eine Monatspauschale allein verrät uns erstaunlich wenig darüber, welche Leistungen eine Familie dafür erhält. Förderzeit, Ferienregelungen, Elterngespräche, Berichte und weitere Leistungen können einen erheblichen Unterschied machen. Das Budget der Familie ist natürlich für ihre persönliche Entscheidung relevant, nicht aber für den Leistungsvergleich der beiden Angebote.",
+    "feedback": "Eine Monatspauschale allein verrät uns erstaunlich wenig darüber, welche Leistungen eine Familie dafür erhält. Förderzeit, Ferienregelungen, Elterngespräche, Berichte und weitere Leistungen können einen erheblichen Unterschied machen. Auch die Vertragslaufzeit lohnt einen Blick: Wie lange bindet sich die Familie an das Angebot?",
     "source": "Delias Start als Privatzahler, S. 28–30; Checkliste Anbieter – Vergleich, ab S. 342."
   }
 ];
+const progressKey = "zauber-faktencheck-progress-v1";
+function readProgress() {
+  try {
+    const value = JSON.parse(localStorage.getItem(progressKey) || "{}");
+    return value && typeof value === "object" && !Array.isArray(value) ? value : {};
+  } catch { return {}; }
+}
+function writeProgress(value) {
+  try { localStorage.setItem(progressKey, JSON.stringify(value)); return true; } catch { return false; }
+}
 const passRate = .8;
 function scoreQuestion(q, selected) {
   const right = selected.filter(i => q.correct.includes(i)).length;
   const wrong = selected.length - right;
-  // Sechstel sind für vier Optionen mit 1–3 richtigen Antworten exakt.
-  return Math.max(0, right * 6 / q.correct.length - wrong * 6 / (q.options.length - q.correct.length));
+  const distractors = q.options.length - q.correct.length;
+  // All-correct questions have no distractors; selecting all is then the correct solution.
+  return Math.max(0, right * 6 / q.correct.length - (distractors ? wrong * 6 / distractors : 0));
 }
 const byId = id => document.getElementById(id);
 const format = n => new Intl.NumberFormat("de-DE", {maximumFractionDigits: 2}).format(n);
@@ -263,6 +279,18 @@ function initQuiz() {
   const intro = byId("quiz-intro"), work = byId("quiz-work"), result = byId("quiz-result");
   const title = byId("quiz-question-title"), choices = byId("quiz-choices"), error = byId("quiz-error");
   const prev = byId("quiz-prev"), next = byId("quiz-next");
+  const startButton = byId("quiz-start"), newButton = byId("quiz-new");
+  const getDraft = () => {
+    const draft = readProgress().delia?.draft;
+    return draft && Array.isArray(draft.answers) && draft.answers.length === questions.length &&
+      draft.answers.every(a => Array.isArray(a) && new Set(a).size === a.length && a.every(i => Number.isInteger(i) && i >= 0 && i < 4)) &&
+      Number.isInteger(draft.index) && draft.index >= 0 && draft.index < questions.length ? draft : null;
+  };
+  function saveDraft() {
+    const progress = readProgress();
+    progress.delia = {...progress.delia, draft: {index, answers}};
+    writeProgress(progress);
+  }
   function render() {
     const q = questions[index];
     byId("quiz-progress-text").textContent = "Frage " + (index + 1) + " von " + questions.length;
@@ -270,6 +298,9 @@ function initQuiz() {
     title.textContent = q.title;
     byId("quiz-prompt").textContent = q.prompt;
     byId("quiz-question").textContent = q.question;
+    const anchor = byId("quiz-anchor");
+    anchor.hidden = !q.anchor;
+    if (q.anchor) anchor.src = q.anchor; else anchor.removeAttribute("src");
     choices.replaceChildren();
     q.options.forEach((option, i) => {
       const label = node("label", "", "quiz-choice");
@@ -278,19 +309,22 @@ function initQuiz() {
       input.checked = answers[index].includes(i);
       input.addEventListener("change", () => {
         answers[index] = [...choices.querySelectorAll("input")].flatMap((element, number) => element.checked ? [number] : []);
+        saveDraft();
         error.textContent = "";
       });
-      label.append(input, node("span", String.fromCharCode(65 + i) + ": " + option));
+      label.append(input, node("span", option));
       choices.append(label);
     });
     error.textContent = "";
     prev.disabled = index === 0;
-    next.textContent = index === questions.length - 1 ? "Etappe auswerten" : "Weiter";
+    next.textContent = index === questions.length - 1 ? "Mein Ergebnis ansehen" : "Weiter";
+    saveDraft();
     title.focus();
   }
-  function start() {
-    index = 0;
-    answers = questions.map(() => []);
+  function start(resume = false) {
+    const draft = resume ? getDraft() : null;
+    index = draft ? draft.index : 0;
+    answers = draft ? draft.answers : questions.map(() => []);
     intro.hidden = true;
     result.hidden = true;
     work.hidden = false;
@@ -300,36 +334,72 @@ function initQuiz() {
     const scores = questions.map((q, i) => scoreQuestion(q, answers[i]));
     const total = scores.reduce((sum, p) => sum + p, 0);
     const passed = total >= questions.length * 6 * passRate;
+    const percent = total / (questions.length * 6) * 100;
+    const progress = readProgress();
+    const previous = progress.delia || {};
+    const completed = previous.completed === true || passed;
+    progress.delia = {completed, best: Math.max(Number(previous.best) || 0, percent)};
+    const saved = writeProgress(progress);
     work.hidden = true;
     result.hidden = false;
+    byId("quiz-achievement").hidden = !passed;
     byId("quiz-result-title").textContent = passed ? "Herzlichen Glückwunsch!" : "Ein paar Gedanken verdienen noch einen zweiten Blick.";
-    byId("quiz-summary").textContent = format(total / 6) + " von " + questions.length + " Punkten · " + format(total / (questions.length * 6) * 100) + " %";
+    byId("quiz-summary").textContent = format(percent) + " %";
     byId("quiz-message").textContent = passed
-      ? "Sie haben Ihre erste Etappe erfolgreich gemeistert. Mit Delia haben Sie bereits einen wichtigen Teil des neurobiologischen Pfades erkundet."
-      : "Schauen Sie sich die fachlichen Erläuterungen in Ruhe an. Vielleicht begegnen Ihnen dabei noch ein paar neue Zusammenhänge.";
+      ? "Sie haben Ihren ersten Faktencheck erfolgreich abgeschlossen. Mit Delia haben Sie bereits einen wichtigen Teil des neurobiologischen Pfades erkundet."
+      : "Schauen Sie sich die Erläuterungen in Ruhe an. Vielleicht begegnen Ihnen dabei noch ein paar neue Zusammenhänge.";
+    byId("quiz-overall").textContent = (completed ? "1 von 12 Faktenchecks geschafft · 8 % Ihres Weges" : "Ihr Weg steht Ihnen weiterhin offen.") + (saved ? "" : " Ihr Browser konnte den Fortschritt nicht speichern.");
+    const full = scores.filter(p => p === 6).length;
+    byId("quiz-review-summary").textContent = full + " von 14 vollständig richtig beantwortet · " + (14-full) + " noch einmal genauer ansehen";
     const review = byId("quiz-review");
     review.replaceChildren();
     questions.forEach((q, i) => {
-      const article = node("article", "", "quiz-review-item");
-      const status = scores[i] === 6 ? "Vollständig richtig beantwortet" : "Nicht vollständig richtig beantwortet";
-      article.append(node("h3", "Frage " + (i + 1) + " – " + q.title), node("p", status + " · " + format(scores[i] / 6) + " von 1 Punkt", "quiz-review-status"), node("p", q.prompt), node("p", q.question));
+      const perfect = scores[i] === 6;
+      const article = node("details", "", "quiz-review-item");
+      article.open = !perfect;
+      const summary = node("summary", "", "quiz-review-heading");
+      const status = node("span", perfect ? "✓" : "○", perfect ? "quiz-review-check" : "quiz-review-discover");
+      status.setAttribute("aria-hidden", "true");
+      const heading = node("span", "", "quiz-review-title");
+      heading.append(node("strong", "Frage " + (i + 1) + " – " + q.title), node("span", perfect ? "Vollständig richtig beantwortet" : "Nicht vollständig richtig beantwortet", "quiz-small"));
+      summary.append(status,heading);
+      article.append(summary);
+      const body = node("div", "", "quiz-review-body");
       const list = node("ul");
       q.options.forEach((opt, j) => {
-        const item = node("li", String.fromCharCode(65 + j) + ": " + opt);
-        item.append(node("span", (answers[i].includes(j) ? "Ausgewählt" : "Nicht ausgewählt") + " · " + (q.correct.includes(j) ? "Richtige Antwort" : "Keine richtige Antwort"), "quiz-option-status"));
+        const chosen = answers[i].includes(j), correct = q.correct.includes(j);
+        const state = correct ? (chosen ? "hit" : "missed") : (chosen ? "mistake" : "neutral");
+        const item = node("li", "", "quiz-review-option " + state);
+        const mark = node("span", {hit:"✓",missed:"+",mistake:"×",neutral:"–"}[state], "quiz-review-mark");
+        mark.setAttribute("aria-hidden", "true");
+        const sr = node("span",{hit:"Zutreffend und gewählt: ",missed:"Zutreffend, nicht gewählt: ",mistake:"Nicht zutreffend und gewählt: ",neutral:"Nicht zutreffend, nicht gewählt: "}[state],"quiz-sr-only");
+        item.append(mark,sr,node("span", opt));
+        if (state === "missed") item.append(node("small","Trifft ebenfalls zu","quiz-missed-note"));
         list.append(item);
       });
-      article.append(list, node("h4", "Fachlicher Hintergrund"), node("p", q.feedback), node("h4", "Zum Vertiefen"), node("p", q.source));
+      body.append(list, node("p", q.feedback));
+      if (q.reviewImage) {
+        const img = node("img", "", "quiz-review-image");
+        img.src = q.reviewImage; img.alt = q.reviewAlt; img.loading = "lazy";
+        body.append(img);
+      }
+      const source = node("p", "", "quiz-source");
+      source.append(node("strong", "Zum Vertiefen: "),document.createTextNode(q.source));
+      body.append(source);
+      article.append(body);
       review.append(article);
     });
     byId("quiz-result-title").focus();
   }
-  byId("quiz-start").addEventListener("click", start);
-  byId("quiz-retry").addEventListener("click", start);
+  const draft = getDraft();
+  if (draft && draft.answers.some(a=>a.length)) { startButton.textContent = "Weiter auf meinem Weg"; newButton.hidden = false; }
+  startButton.addEventListener("click", () => start(true));
+  newButton.addEventListener("click", () => start(false));
+  byId("quiz-retry").addEventListener("click", () => start(false));
   prev.addEventListener("click", () => { if (index > 0) { index--; render(); } });
   next.addEventListener("click", () => {
     if (!answers[index].length) {
-      error.textContent = "Bitte wählen Sie mindestens eine Antwort aus.";
+      error.textContent = "Wählen Sie bitte mindestens eine Antwort aus.";
       return;
     }
     if (index < questions.length - 1) { index++; render(); }
