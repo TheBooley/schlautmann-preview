@@ -136,8 +136,7 @@ const questions = [
     ],
     "feedback": "Die alphabetische Strategie bildet unsere Eiskugel. Die orthographische Strategie, zu der beispielsweise die Großschreibung von Nomen gehört, ist unsere Sahne. Und die Mokkabohne? Das ist die morphematische Strategie. Nehmen wir beispielsweise das Wort Unfreundlichkeit: Wer dessen einzelne Bausteine erkennt, hat bereits ein wertvolles Werkzeug für den Umgang mit komplexeren Wörtern.",
     "source": "Fachliche Learnings – Delia und die Legasthenie, S. 72.",
-    "reviewImage": "../../assets/zauber/eisbecher.webp",
-    "reviewAlt": "Der Rechtschreib-Eisbecher aus dem Buch mit den drei Strategien."
+    "anchor": "../../assets/zauber/eisbecher-erinnerungsanker.svg"
   },
   {
     "title": "Wenn die Basis noch wackelt",
@@ -154,9 +153,7 @@ const questions = [
       2
     ],
     "feedback": "Wissen und sichere Anwendung sind nicht dasselbe. Ein Kind kann bereits einiges an Regelwissen erworben haben, während ihm die alphabetische Strategie noch viel Kraft abverlangt. Genau deshalb lohnt sich der Blick auf das Fundament unseres Eisbechers. Die Förderung sollte dort ansetzen, wo das Kind Unterstützung für seinen weiteren Strategieaufbau benötigt.",
-    "source": "Symptome: Delias Lese-Rechtschreibtest, ab S. 48; Fachliche Learnings, S. 72.",
-    "reviewImage": "../../assets/zauber/eisbecher.webp",
-    "reviewAlt": "Der Rechtschreib-Eisbecher aus dem Buch mit den drei Strategien."
+    "source": "Symptome: Delias Lese-Rechtschreibtest, ab S. 48; Fachliche Learnings, S. 72."
   },
   {
     "title": "Nachhilfe oder Lerntherapie?",
@@ -277,7 +274,7 @@ function initQuiz() {
   // Direct review links for the development preview only; never persist test data.
   const previewMode = location.hostname === "preview.schlautmann.net"
     ? new URLSearchParams(location.search).get("ansicht") : null;
-  const previewQuestion = previewMode === "frage-7" ? 6 : null;
+  const previewQuestion = previewMode === "frage-7" ? 6 : previewMode === "frage-8" ? 7 : previewMode === "frage-9" ? 8 : null;
   const previewReview = previewMode === "auswertung-8" ? 7 : previewMode === "auswertung-9" ? 8 : null;
   const isPreview = previewQuestion !== null || previewReview !== null;
   let index = 0;
