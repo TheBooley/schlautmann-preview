@@ -347,6 +347,7 @@ function initQuiz() {
     const completed = previous.completed === true || passed;
     progress.delia = {completed, best: Math.max(Number(previous.best) || 0, percent)};
     const saved = isPreview || writeProgress(progress);
+    intro.hidden = true;
     work.hidden = true;
     result.hidden = false;
     byId("quiz-achievement").hidden = !passed;
@@ -361,9 +362,10 @@ function initQuiz() {
     const review = byId("quiz-review");
     review.replaceChildren();
     questions.forEach((q, i) => {
+      if (previewReview !== null && i !== previewReview) return;
       const perfect = scores[i] === 6;
       const article = node("details", "", "quiz-review-item");
-      article.open = !perfect;
+      article.open = previewReview !== null || !perfect;
       const summary = node("summary", "", "quiz-review-heading");
       const status = node("span", perfect ? "✓" : "○", perfect ? "quiz-review-check" : "quiz-review-discover");
       status.setAttribute("aria-hidden", "true");
@@ -403,10 +405,15 @@ function initQuiz() {
       byId("quiz-message").textContent = "Beispielansicht mit Testantworten. Ihr persönlicher Fortschritt bleibt unverändert.";
       byId("quiz-overall").hidden = true;
       byId("quiz-review-summary").textContent = "Beispiel: Frage " + (previewReview + 1);
-      [...review.children].forEach((item, i) => { item.hidden = i !== previewReview; item.open = i === previewReview; });
+      byId("quiz-result-title").hidden = true;
+      byId("quiz-review-summary").hidden = true;
+      review.previousElementSibling.hidden = true;
+      result.querySelector(".quiz-overview-link").hidden = true;
+      review.firstElementChild.querySelector("summary").focus();
+      review.firstElementChild.scrollIntoView({block:"start"});
       byId("quiz-retry").hidden = true;
     }
-    byId("quiz-result-title").focus();
+    if (previewReview === null) byId("quiz-result-title").focus();
   }
   const draft = getDraft();
   if (draft && draft.answers.some(a=>a.length)) { startButton.textContent = "Weiter auf meinem Weg"; newButton.hidden = false; }
@@ -429,6 +436,8 @@ function initQuiz() {
     render();
   } else if (previewReview !== null) {
     answers = questions.map(q => [...q.correct]);
+    const q = questions[previewReview];
+    answers[previewReview] = [q.correct[0], q.options.findIndex((_, i) => !q.correct.includes(i))];
     finish();
   }
 }
