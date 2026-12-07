@@ -274,6 +274,12 @@ function node(tag, value, className) {
   return el;
 }
 function initQuiz() {
+  // Direct review links for the development preview only; never persist test data.
+  const previewMode = location.hostname === "preview.schlautmann.net"
+    ? new URLSearchParams(location.search).get("ansicht") : null;
+  const previewQuestion = previewMode === "frage-7" ? 6 : null;
+  const previewReview = previewMode === "auswertung-8" ? 7 : previewMode === "auswertung-9" ? 8 : null;
+  const isPreview = previewQuestion !== null || previewReview !== null;
   let index = 0;
   let answers = questions.map(() => []);
   const intro = byId("quiz-intro"), work = byId("quiz-work"), result = byId("quiz-result");
@@ -287,6 +293,7 @@ function initQuiz() {
       Number.isInteger(draft.index) && draft.index >= 0 && draft.index < questions.length ? draft : null;
   };
   function saveDraft() {
+    if (isPreview) return;
     const progress = readProgress();
     progress.delia = {...progress.delia, draft: {index, answers}};
     writeProgress(progress);
@@ -339,7 +346,7 @@ function initQuiz() {
     const previous = progress.delia || {};
     const completed = previous.completed === true || passed;
     progress.delia = {completed, best: Math.max(Number(previous.best) || 0, percent)};
-    const saved = writeProgress(progress);
+    const saved = isPreview || writeProgress(progress);
     work.hidden = true;
     result.hidden = false;
     byId("quiz-achievement").hidden = !passed;
@@ -389,6 +396,16 @@ function initQuiz() {
       article.append(body);
       review.append(article);
     });
+    if (previewReview !== null) {
+      byId("quiz-result-title").textContent = "Designvorschau – Auswertung";
+      byId("quiz-achievement").hidden = true;
+      byId("quiz-summary").hidden = true;
+      byId("quiz-message").textContent = "Beispielansicht mit Testantworten. Ihr persönlicher Fortschritt bleibt unverändert.";
+      byId("quiz-overall").hidden = true;
+      byId("quiz-review-summary").textContent = "Beispiel: Frage " + (previewReview + 1);
+      [...review.children].forEach((item, i) => { item.hidden = i !== previewReview; item.open = i === previewReview; });
+      byId("quiz-retry").hidden = true;
+    }
     byId("quiz-result-title").focus();
   }
   const draft = getDraft();
@@ -405,5 +422,14 @@ function initQuiz() {
     if (index < questions.length - 1) { index++; render(); }
     else finish();
   });
+  if (previewQuestion !== null) {
+    intro.hidden = true;
+    work.hidden = false;
+    index = previewQuestion;
+    render();
+  } else if (previewReview !== null) {
+    answers = questions.map(q => [...q.correct]);
+    finish();
+  }
 }
 if (typeof document !== "undefined" && byId("quiz-start")) initQuiz();
