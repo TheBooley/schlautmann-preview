@@ -1,4 +1,4 @@
-// Faktencheck Delia – Probedurchlauf; Bewertungsparameter vorläufig.
+// Faktencheck Delia – verfügbare erste Etappe.
 const questions = [
   {
     "title": "Wenn ein Wort immer wieder anders aussieht …",
@@ -136,7 +136,6 @@ const questions = [
     ],
     "feedback": "Die alphabetische Strategie bildet unsere Eiskugel. Die orthographische Strategie, zu der beispielsweise die Großschreibung von Nomen gehört, ist unsere Sahne. Und die Mokkabohne? Das ist die morphematische Strategie. Nehmen wir beispielsweise das Wort Unfreundlichkeit: Wer dessen einzelne Bausteine erkennt, hat bereits ein wertvolles Werkzeug für den Umgang mit komplexeren Wörtern.",
     "source": "Fachliche Learnings – Delia und die Legasthenie, S. 72.",
-    "anchor": "../../assets/zauber/eisbecher-anker.png"
   },
   {
     "title": "Wenn die Basis noch wackelt",
@@ -307,7 +306,7 @@ function initQuiz() {
     const anchor = byId("quiz-anchor");
     anchor.hidden = !q.anchor;
     if (q.anchor) anchor.src = q.anchor; else anchor.removeAttribute("src");
-    anchor.dataset.motif = q.anchor?.includes("eisbecher-anker") ? "eisbecher" : "";
+
     choices.replaceChildren();
     q.options.forEach((option, i) => {
       const label = node("label", "", "quiz-choice");
