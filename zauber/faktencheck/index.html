@@ -10,7 +10,7 @@
     <title>Faktencheck zum Buch · Sandra Schlautmann</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f2e8'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23344551'%3ES%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="../../styles.css">
-    <link rel="stylesheet" href="delia.css">
+    <link rel="stylesheet" href="delia.css?v=20261208-lernweg">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
@@ -39,18 +39,21 @@
       <div class="container quiz-shell quiz-journey">
         <a class="text-link quiz-back" href="../">← Zurück zur Begleitwelt</a>
         <div class="book-masthead">
-          <div class="book-masthead-top"><span>Der <em>Zauber</em> unserer Kinder</span><span class="book-masthead-sub">Wissen, das bleibt</span></div>
+          <div class="book-masthead-top"><span class="book-title">Der Zauber unserer Kinder</span></div>
           <div class="book-color-stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         </div>
         <header class="quiz-heading">
-          <h1>Ihr Weg zum Zertifikat</h1>
-          <p>Schön, dass Sie hier sind! Der Faktencheck „Delia und die Legasthenie“ ist bereits verfügbar. Die weiteren elf Etappen und das Gesamtzertifikat folgen. Sie können sich Zeit lassen, noch einmal nachlesen und Ihren Weg Stück für Stück weitergehen.</p>
+          <h1>Wissen, das bleibt.</h1>
+          <p class="journey-subtitle">Ihr persönlicher Weg zum Zertifikat</p>
+          <p>Schön, dass Sie sich mit mir auf den Weg machen! Zwölf Faktenchecks laden Sie dazu ein, Ihr Wissen zu vertiefen und die Geschichten unseres Buches noch einmal weiterzudenken.</p>
+          <p class="quiz-small">Delia und die Legasthenie ist bereits verfügbar. Die weiteren elf Etappen und das Gesamtzertifikat folgen.</p>
         </header>
         <div class="journey-progress">
+          <p id="journey-saved" class="journey-saved" role="status" hidden></p>
           <p id="journey-celebration" class="journey-celebration" hidden>✧ Ein Stück des Weges ist geschafft!</p>
           <p><strong id="journey-percent">0 %</strong><span id="journey-count">0 von 12 Faktenchecks geschafft</span></p>
           <progress id="journey-bar" value="0" max="12" aria-label="Abgeschlossene Faktenchecks"></progress>
-          <p class="quiz-small">Ihr Fortschritt bleibt in diesem Browser gespeichert, sofern dieser die Speicherung erlaubt.</p>
+          <p class="quiz-small">Ihr Fortschritt wird in diesem Browser gespeichert. Auf anderen Geräten oder in einem anderen Browser steht er derzeit nicht zur Verfügung.</p>
         </div>
         <details class="quiz-scoring journey-map"><summary>Das Vier-Pfade-Modell zur Erinnerung</summary>
           <p>Der Wissenspfad (Pfad 1) hat bewusst keinen eigenen Faktencheck. Unser Weg beginnt bei Pfad 2.</p>
@@ -95,7 +98,7 @@
             </ol>
           </section>
         </div>
-        <section class="journey-finish"><span class="quiz-seal" aria-hidden="true">✧</span><div><h2>Wissen, das bleibt</h2><p>Ihr persönliches Zertifikat zum Buch</p><p class="quiz-small">Delia ist bereits verfügbar. Die weiteren elf Etappen und das Gesamtzertifikat folgen.</p><a class="text-link" href="../zertifikat/">Mehr zum Zertifikat</a></div></section>
+        <section class="journey-finish"><span class="quiz-seal" aria-hidden="true">✧</span><div><h2>Ihr persönliches Zertifikat</h2><p class="quiz-small">Das Gesamtzertifikat folgt, sobald alle zwölf Etappen bereitstehen und die Zertifikatsausgabe eingerichtet ist.</p><details class="quiz-scoring"><summary>Was bedeutet die Wissensbestätigung?</summary><p>Sie würdigt Ihre persönliche Auseinandersetzung mit den Buchinhalten. Sie ist keine berufliche Qualifikation und ersetzt weder Ausbildung noch fachliche Weiterbildung.</p></details></div></section>
       </div>
     </main>
 
@@ -108,6 +111,6 @@
       </div>
     </footer>
     <script type="module" src="../../script.js"></script>
-    <script type="module" src="journey.js"></script>
+    <script type="module" src="journey.js?v=20261208-lernweg"></script>
   </body>
 </html>

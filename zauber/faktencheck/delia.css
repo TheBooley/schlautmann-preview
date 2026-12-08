@@ -99,3 +99,11 @@
 .delia-page .book-masthead-top .book-title { font-family:Georgia,serif; font-size:clamp(1.2rem,2.6vw,1.65rem); line-height:1.3; font-weight:700; font-style:normal; letter-spacing:normal; text-transform:none; color:var(--book-ink); }
 .delia-page .book-masthead-sub { color:var(--book-ink); font-size:.9rem; font-weight:600; letter-spacing:normal; text-transform:none; }
 @media(max-width:520px) { .delia-page .book-masthead-top { flex-direction:column; align-items:flex-start; } }
+
+/* Lernweg: kompakte Einleitung und nachrangige, explizite Speicheraktion. */
+.quiz-shell .journey-subtitle { font-weight:600; color:var(--book-ink); margin-top:-.15rem; }
+.quiz-pause { border-top:1px solid var(--book-line); margin-top:1.5rem; padding-top:1rem; text-align:center; }
+.quiz-pause .quiz-button { max-width:100%; }
+.quiz-pause .quiz-small { margin:.6rem 0 0; }
+.journey-saved { color:var(--book-green); font-weight:600; }
+.journey-finish .quiz-scoring { margin-top:.75rem; padding-top:.75rem; }

@@ -291,10 +291,18 @@ function initQuiz() {
       Number.isInteger(draft.index) && draft.index >= 0 && draft.index < questions.length ? draft : null;
   };
   function saveDraft() {
-    if (isPreview) return;
+    const status = byId("quiz-save-status");
+    if (isPreview) {
+      status.textContent = "Diese Designvorschau speichert keine Antworten.";
+      return false;
+    }
     const progress = readProgress();
     progress.delia = {...progress.delia, draft: {index, answers}};
-    writeProgress(progress);
+    const saved = writeProgress(progress);
+    status.textContent = saved
+      ? "Ihr Zwischenstand wird in diesem Browser automatisch gespeichert."
+      : "Ihr Browser konnte den Zwischenstand nicht speichern. Sie können die Fragen weiterhin bearbeiten.";
+    return saved;
   }
   function render() {
     const q = questions[index];
@@ -412,9 +420,12 @@ function initQuiz() {
     if (previewReview === null) byId("quiz-result-title").focus();
   }
   const draft = getDraft();
-  if (draft && draft.answers.some(a=>a.length)) { startButton.textContent = "Weiter auf meinem Weg"; newButton.hidden = false; }
+  if (draft) { startButton.textContent = "Weiter auf meinem Weg"; newButton.hidden = false; }
   startButton.addEventListener("click", () => start(true));
   newButton.addEventListener("click", () => start(false));
+  byId("quiz-save-exit").addEventListener("click", () => {
+    if (saveDraft()) location.assign("./#gespeichert");
+  });
   byId("quiz-retry").addEventListener("click", () => start(false));
   prev.addEventListener("click", () => { if (index > 0) { index--; render(); } });
   next.addEventListener("click", () => {
