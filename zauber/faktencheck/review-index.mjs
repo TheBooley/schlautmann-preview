@@ -102,10 +102,11 @@ function updateOverall(stages, progress) {
   bar.value = completed;
   const celebration = byId("journey-celebration");
   celebration.hidden = completed === 0;
+  byId("journey-certificate-preview-note").hidden = completed !== stages.length || completed === 0;
   if (completed === stages.length && completed > 0) {
-    celebration.textContent = "✧ Wissen, das bleibt. Ihr neuer Blick auf Kinder darf jetzt im Alltag weiterwirken.";
+    celebration.textContent = "✧ Wissen, das bleibt. Das haben Sie großartig gemacht! Ihr Zertifikat ist bereit!";
   } else if (percent >= 51) {
-    celebration.textContent = "✧ Vor Ihnen liegen weitere spannende Verbindungen. Lassen Sie Ihr Wissen weiterwachsen!";
+    celebration.textContent = `✧ Weiter so! ${percent} % sind geschafft!`;
   } else {
     celebration.textContent = "✧ Ein Stück des Weges ist geschafft!";
   }
