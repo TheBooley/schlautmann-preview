@@ -100,7 +100,15 @@ function updateOverall(stages, progress) {
   const bar = byId("journey-bar");
   bar.max = stages.length;
   bar.value = completed;
-  byId("journey-celebration").hidden = completed === 0;
+  const celebration = byId("journey-celebration");
+  celebration.hidden = completed === 0;
+  if (completed === stages.length && completed > 0) {
+    celebration.textContent = "✧ Sie haben alle zwölf Etappen geschafft. Schön, dass Sie diesen Weg mit mir gegangen sind!";
+  } else if (percent >= 51) {
+    celebration.textContent = "✧ Mehr als die Hälfte des Weges liegt hinter Ihnen. Ihr Ziel rückt näher!";
+  } else {
+    celebration.textContent = "✧ Ein Stück des Weges ist geschafft!";
+  }
 }
 
 async function init() {
