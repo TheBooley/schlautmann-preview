@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "raul-anna",
+  "stage": 6,
+  "totalStages": 12,
+  "path": "Pfad 3 – Mental-strukturelle Ebene",
+  "title": "Raul und Anna – Gemeinsamkeiten und Unterschiede",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questions": [
+    {
+      "title": "Zwei kluge Köpfe geraten ins Straucheln",
+      "prompt": "Anna und Raul verstehen Lerninhalte und können Zusammenhänge erfassen. Dennoch zeigen beide schulische Schwierigkeiten.",
+      "question": "Was verbindet die beiden auf der mental-strukturellen Ebene?",
+      "options": [
+        "Ihre innere Lernsteuerung funktioniert nicht zuverlässig.",
+        "Ihnen fehlt grundsätzlich die Fähigkeit, Lerninhalte zu verstehen.",
+        "Der Zugang zu ihrem Wissen kann unter Belastung erschwert sein.",
+        "Ihr vorhandenes Potenzial zeigt sich nicht zuverlässig in ihrer schulischen Leistung."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Anna und Raul fehlt es aus unterschiedlichen Gründen an einer verlässlichen inneren Lernsteuerung. Ihr Können allein reicht nicht aus, um Wissen zuverlässig aufzubauen und verfügbar zu halten.",
+      "source": "Gemeinsamkeiten – Wenn Lernen an Steuerung scheitert, S. 147–148."
+    },
+    {
+      "title": "Wenn die Handbremse vorhandene Strukturen blockiert",
+      "prompt": "Anna weiß grundsätzlich, wie sie eine Aufgabe angehen kann. Unter Leistungsdruck verliert sie jedoch zunehmend den Zugang zu ihren Fähigkeiten.",
+      "question": "Was steht bei Anna im Vordergrund?",
+      "options": [
+        "Eine fehlende grundlegende Fähigkeit zum Verstehen von Lerninhalten.",
+        "Hohe Erwartungen an sich selbst und Angst vor Fehlern.",
+        "Die Überlagerung vorhandener Lernstrukturen durch inneren Druck.",
+        "Eine noch nie aufgebaute Lernarchitektur als primäre Herausforderung."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Annas grundlegende Lernstrukturen sind vorhanden. Unter innerem Druck greifen sie jedoch nicht zuverlässig. Ihre Handbremse sitzt somit an einer anderen Stelle als Rauls.",
+      "source": "Anna – Wenn Emotionen Struktur überlagern, S. 148–149."
+    },
+    {
+      "title": "Wenn die Schubladen noch fehlen",
+      "prompt": "Raul hat viele Ideen, weiß aber häufig nicht, wie er aus ihnen einen geordneten Lernprozess machen kann.",
+      "question": "Welche Schwierigkeiten stehen bei ihm besonders im Vordergrund?",
+      "options": [
+        "Lernstoff portionieren und sinnvoll ordnen.",
+        "Zeit einschätzen und einen Anfang finden.",
+        "Wichtiges von Unwichtigem unterscheiden.",
+        "Vorhandene Lernstrukturen vor allem von perfektionistischem Leistungsdruck befreien."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Raul braucht eine innere Architektur, die ihm hilft, sein Wissen zu handhaben. Der Aufbau grundlegender Lernwerkzeuge steht deshalb bei ihm im Vordergrund.",
+      "source": "Raul – Wenn Struktur nie aufgebaut wurde, S. 149."
+    },
+    {
+      "title": "Zweimal dieselbe Beobachtung – zweimal derselbe Pfad?",
+      "prompt": "Zwei Kinder sitzen vor ihren Aufgaben und beginnen nicht. Eines fürchtet, etwas falsch zu machen, das andere weiß nicht, wie es anfangen soll.",
+      "question": "Welche Schlussfolgerung entspricht dem Vergleich von Anna und Raul?",
+      "options": [
+        "Weil das äußere Verhalten gleich ist, sollte die Hilfeplanung gleich sein.",
+        "Das erste Kind braucht zwangsläufig eine tiefenpsychologische Therapie.",
+        "Das zweite Kind benötigt vorrangig mehr fachliche Übungsaufgaben.",
+        "Hinter dem ähnlichen Verhalten können unterschiedliche Hindernisse liegen, die genauer betrachtet werden sollten."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": "Das äußere Erscheinungsbild allein sagt uns noch nicht, wo ein Kind Unterstützung braucht. Annas und Rauls Geschichten zeigen, weshalb eine Hilfeplanung nach Schema F zu kurz greift.",
+      "source": "Unterschiede – Zwei Wege, ein ähnliches Ergebnis, S. 148–149."
+    },
+    {
+      "title": "Was brauchen beide für ihre innere Ordnung?",
+      "prompt": "Eine zuverlässige Lernsteuerung soll Anna und Raul helfen, ihr Potenzial besser zu nutzen.",
+      "question": "Welche Fähigkeiten gehören laut Buch zu dieser inneren Lernsteuerung?",
+      "options": [
+        "Prioritäten setzen.",
+        "Informationen ordnen.",
+        "Wissen abrufbar halten.",
+        "Unter Druck handlungsfähig bleiben."
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Lernen verlangt mehr als Wissen. Innere Struktur und mentale Stabilität helfen dabei, anzufangen, Wichtiges zu erkennen und vorhandenes Wissen auch unter Belastung nutzen zu können.",
+      "source": "Gemeinsamkeiten – Wenn Lernen an Steuerung scheitert, S. 147–148."
+    },
+    {
+      "title": "Ein Sendeplan für die Studioregie",
+      "prompt": "Ein Kind verliert bei einem großen Aufgabenberg den Überblick und gerät zunehmend unter Druck.",
+      "question": "Welche Maßnahmen entsprechen der Checkliste für die Studioregie?",
+      "options": [
+        "Mit kleinen, überschaubaren Schritten beginnen.",
+        "Den Leistungsdruck erhöhen, damit die Regie wieder funktioniert.",
+        "Klare Startpunkte und Routinen schaffen.",
+        "Fehler als Teil der Lernaktivität betrachten."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Erinnern Sie sich an unsere Studioregie? Stressreduktion, äußere Struktur und Fehlerentlastung können helfen, die Bedingungen für das Lernen zu verbessern.",
+      "source": "Die Checkliste für die Studioregie, S. 149–150."
+    },
+    {
+      "title": "Die Regie darf üben",
+      "prompt": "Ein Kind braucht noch Unterstützung dabei, die einzelnen Schritte einer Aufgabe selbst zu planen.",
+      "question": "Welche Maßnahmen nennt das Buch zum Training der exekutiven Funktionen?",
+      "options": [
+        "Die Planung dauerhaft für das Kind übernehmen.",
+        "Aufgaben verkleinern.",
+        "Laut denken und Planung üben.",
+        "Strategien sichtbar machen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Das Kind darf schrittweise lernen, seine eigene Regie zu übernehmen. Lautes Denken, sichtbare Strategien und kleinere Aufgaben helfen dabei, die notwendigen mentalen Werkzeuge aufzubauen.",
+      "source": "Die Checkliste für die Studioregie, S. 150."
+    },
+    {
+      "title": "Mit dir ist nichts falsch",
+      "prompt": "Zum Abschluss des mental-strukturellen Pfades blicken wir noch einmal auf Anna und Raul.",
+      "question": "Welche Schlussfolgerungen entsprechen dem Kurzfazit des Buches?",
+      "options": [
+        "Lernschwierigkeiten können im Planen und inneren Organisieren begründet sein, auch wenn fachliche Fähigkeiten vorhanden sind.",
+        "Mental-strukturelle Besonderheiten legen die weitere Lernentwicklung fest.",
+        "Kinder können lernen, ihre mentalen Werkzeuge zu stärken und Wissen verfügbarer zu machen.",
+        "Bei vorhandenem Potenzial reicht die Aufforderung zu mehr Anstrengung als Unterstützung aus."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Mental-strukturelle Besonderheiten können ein Ausgangspunkt für Wachstum sein. Anna und Raul zeigen uns, wie wertvoll es ist, den jeweils passenden Weg zur inneren Ordnung zu finden.",
+      "source": "Mental-Strukturelles – Kurzfazit, S. 151; Die Checkliste für die Studioregie, S. 149–150."
+    }
+  ],
+  "intro": "Zwei kluge Köpfe, zwei ganz unterschiedliche Herausforderungen.\n\nWährend bei Anna die innere Handbremse klemmte, fehlten Raul die Schubladen im Kopf.\n\nErinnern Sie sich an die beiden?\n\nLassen Sie uns gemeinsam herausfinden, warum ein ähnliches Erscheinungsbild so unterschiedliche Wege der Unterstützung erforderlich machen kann. Unser Warum-Tier darf dabei natürlich wieder mit auf Entdeckungsreise gehen."
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "totalStages": 12,
+  "totalQuestions": 178,
+  "stages": [
+    {
+      "id": "delia",
+      "stage": 1,
+      "path": "Pfad 2 – Neurobiologisches",
+      "title": "Delia und die Legasthenie",
+      "questionCount": 14,
+      "status": "bestehende-referenz",
+      "href": "delia.html"
+    },
+    {
+      "id": "livio",
+      "stage": 2,
+      "path": "Pfad 2 – Neurobiologisches",
+      "title": "Livio und die Dyskalkulie",
+      "questionCount": 16,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=livio"
+    },
+    {
+      "id": "delia-livio",
+      "stage": 3,
+      "path": "Pfad 2 – Neurobiologisches",
+      "title": "Delia und Livio – Gemeinsamkeiten und Unterschiede",
+      "questionCount": 11,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=delia-livio"
+    },
+    {
+      "id": "anna",
+      "stage": 4,
+      "path": "Pfad 3 – Mental-strukturelle Ebene",
+      "title": "Anna – Wenn Wissen ausgebremst wird",
+      "questionCount": 12,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=anna"
+    },
+    {
+      "id": "raul",
+      "stage": 5,
+      "path": "Pfad 3 – Mental-strukturelle Ebene",
+      "title": "Raul – Wenn Wissen verloren geht",
+      "questionCount": 17,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=raul"
+    },
+    {
+      "id": "raul-anna",
+      "stage": 6,
+      "path": "Pfad 3 – Mental-strukturelle Ebene",
+      "title": "Raul und Anna – Gemeinsamkeiten und Unterschiede",
+      "questionCount": 8,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=raul-anna"
+    },
+    {
+      "id": "nele",
+      "stage": 7,
+      "path": "Pfad 4 – Emotionen & Psyche",
+      "title": "Nele – Wenn Schulangst das Leben bestimmt",
+      "questionCount": 18,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=nele"
+    },
+    {
+      "id": "tessa",
+      "stage": 8,
+      "path": "Pfad 4 – Emotionen & Psyche",
+      "title": "Tessa – Wie Familie ihr Lernen bremst",
+      "questionCount": 16,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=tessa"
+    },
+    {
+      "id": "simon",
+      "stage": 9,
+      "path": "Pfad 4 – Emotionen & Psyche",
+      "title": "Simon und die Minions – Wie das „Warum-Tier“ Magie freisetzt",
+      "questionCount": 18,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=simon"
+    },
+    {
+      "id": "tessa-nele-simon",
+      "stage": 10,
+      "path": "Pfad 4 – Emotionen & Psyche",
+      "title": "Tessa, Nele und Simon – Gemeinsamkeiten und Unterschiede",
+      "questionCount": 14,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=tessa-nele-simon"
+    },
+    {
+      "id": "eva",
+      "stage": 11,
+      "path": "Ich-Identität – Die Luft, die alles umgibt",
+      "title": "Eva – Das „Ich“ in der falschen Schublade",
+      "questionCount": 16,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=eva"
+    },
+    {
+      "id": "das-grosse-ganze",
+      "stage": 12,
+      "path": "Das große Ganze – Vier Pfade und die Luft",
+      "title": "Wie sich alles fügt und der Zauber zurückkehrt",
+      "questionCount": 18,
+      "status": "redaktioneller-entwurf",
+      "href": "stage.html?id=das-grosse-ganze"
+    }
+  ]
+}

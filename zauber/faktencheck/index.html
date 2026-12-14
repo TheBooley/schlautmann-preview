@@ -1,31 +1,28 @@
 <!DOCTYPE html>
 <html lang="de">
   <head>
-    <meta name="robots" content="noindex,nofollow,noarchive">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Der erste Online-Faktencheck „Delia und die Legasthenie“ ist verfügbar. Elf weitere Etappen und das Gesamtzertifikat folgen.">
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'">
     <meta name="theme-color" content="#f7f2e8">
-    <link rel="canonical" href="https://schlautmann.net/zauber/faktencheck/">
-    <title>Faktencheck zum Buch · Sandra Schlautmann</title>
+    <title>Faktenchecks · Entwicklungsvorschau</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f2e8'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23344551'%3ES%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="../../styles.css">
-    <link rel="stylesheet" href="delia.css?v=20261208-lernweg">
+    <link rel="stylesheet" href="delia.css">
+    <link rel="stylesheet" href="review.css">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
     <header class="site-header" data-header>
       <div class="container header-inner">
-        <a class="wordmark" href="../../index.html" aria-label="Sandra Schlautmann, Startseite">
+        <a class="wordmark" href="./" aria-label="Sandra Schlautmann, Faktencheck-Übersicht">
           <span class="wordmark-name">Sandra Schlautmann</span>
-          <span class="wordmark-domain">schlautmann.net</span>
+          <span class="wordmark-domain">Entwicklungsvorschau</span>
         </a>
-        <nav class="site-nav" id="primary-navigation" data-nav aria-label="Hauptnavigation">
-          <a href="../../index.html#haltung">Haltung</a>
-          <a href="../../index.html#arbeitsfelder">Arbeitsfelder</a>
-          <a href="../../index.html#pfade">Vier Wege</a>
-          <a href="../" aria-current="page">Buch &amp; Begleitwelt</a>
-          <a class="nav-contact" href="../../index.html#kontakt">Schreiben</a>
+        <nav class="site-nav" id="primary-navigation" data-nav aria-label="Review-Navigation">
+          <a href="./" aria-current="page">Faktenchecks</a>
         </nav>
         <div class="header-tools">
           <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Menü öffnen">
@@ -37,7 +34,6 @@
 
     <main id="main-content" class="zauber-page quiz-page">
       <div class="container quiz-shell quiz-journey">
-        <a class="text-link quiz-back" href="../">← Zurück zur Begleitwelt</a>
         <div class="book-masthead">
           <div class="book-masthead-top"><span class="book-title">Der Zauber unserer Kinder</span></div>
           <div class="book-color-stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -45,72 +41,38 @@
         <header class="quiz-heading">
           <h1>Wissen, das bleibt.</h1>
           <p class="journey-subtitle">Ihr persönlicher Weg zum Zertifikat</p>
-          <p>Schön, dass Sie sich mit mir auf den Weg machen! Zwölf Faktenchecks laden Sie dazu ein, Ihr Wissen zu vertiefen und die Geschichten unseres Buches noch einmal weiterzudenken.</p>
-          <p class="quiz-small">Delia und die Legasthenie ist bereits verfügbar. Die weiteren elf Etappen und das Gesamtzertifikat folgen.</p>
+          <p>Zwölf Faktenchecks laden dazu ein, das Wissen und die Geschichten unseres Buches noch einmal weiterzudenken. Diese Vorschau ist für die fachliche und gestalterische Abnahme bestimmt.</p>
+          <p class="review-draft-note" role="note">Entwicklungsvorschau: Fragen noch in fachlicher Prüfung. Keine Benutzerkonten und keine Zertifikatsausgabe.</p>
         </header>
-        <div class="journey-progress">
+
+        <section class="journey-progress" aria-label="Gesamtfortschritt">
           <p id="journey-saved" class="journey-saved" role="status" hidden></p>
           <p id="journey-celebration" class="journey-celebration" hidden>✧ Ein Stück des Weges ist geschafft!</p>
           <p><strong id="journey-percent">0 %</strong><span id="journey-count">0 von 12 Faktenchecks geschafft</span></p>
           <progress id="journey-bar" value="0" max="12" aria-label="Abgeschlossene Faktenchecks"></progress>
-          <p class="quiz-small">Ihr Fortschritt wird in diesem Browser gespeichert. Auf anderen Geräten oder in einem anderen Browser steht er derzeit nicht zur Verfügung.</p>
+          <p class="quiz-small">Ihr Fortschritt wird in diesem Browser lokal gespeichert. Ein anderer Browser oder die Produktionsdomain hat einen getrennten Speicher.</p>
+        </section>
+        <p id="journey-error" class="review-error" role="alert" hidden></p>
+        <div id="journey-paths" class="journey-paths" aria-busy="true">
+          <p id="journey-loading" class="quiz-small" role="status">Die zwölf Etappen werden geladen.</p>
         </div>
-        <details class="quiz-scoring journey-map"><summary>Das Vier-Pfade-Modell zur Erinnerung</summary>
-          <p>Der Wissenspfad (Pfad 1) hat bewusst keinen eigenen Faktencheck. Unser Weg beginnt bei Pfad 2.</p>
-          <img src="../../assets/zauber/vier-pfade-zusammenfassung.webp" alt="Vier Pfade: Wissen, Neurobiologie, Mentales sowie Emotionen und Psyche, umgeben von Ich-Identität." width="1280" height="1810" loading="lazy">
-        </details>
-        <div class="journey-paths">
-          <section class="path-group path-neuro" aria-labelledby="path-1">
-            <h2 id="path-1">Pfad 2 – Neurobiologisches</h2>
-            <ol class="path-stops" start="1">
-              <li id="delia-stop"><span class="path-status" aria-hidden="true">○</span><div><a href="delia.html">Delia und die Legasthenie</a><span id="delia-status" class="quiz-small">Jetzt entdecken</span></div><a class="path-action" id="delia-action" href="delia.html" aria-label="Faktencheck Delia starten">Starten →</a></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Livio und die Dyskalkulie<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Gemeinsamkeiten und Unterschiede<span class="quiz-small">Folgt</span></div></li>
-            </ol>
-          </section>
-          <section class="path-group path-mental" aria-labelledby="path-4">
-            <h2 id="path-4">Pfad 3 – Mental-Strukturelles</h2>
-            <ol class="path-stops" start="4">
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Anna<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Raul<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Gemeinsamkeiten und Unterschiede<span class="quiz-small">Folgt</span></div></li>
-            </ol>
-          </section>
-          <section class="path-group path-emotion" aria-labelledby="path-7">
-            <h2 id="path-7">Pfad 4 – Emotionen &amp; Psyche</h2>
-            <ol class="path-stops" start="7">
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Nele<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Tessa<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Simon<span class="quiz-small">Folgt</span></div></li>
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Gemeinsamkeiten und Unterschiede<span class="quiz-small">Folgt</span></div></li>
-            </ol>
-          </section>
-          <section class="path-group path-identity" aria-labelledby="path-11">
-            <h2 id="path-11">Die Luft, die alles umgibt – Ich-Identität</h2>
-            <ol class="path-stops" start="11">
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Eva – Identitätsbildendes<span class="quiz-small">Folgt</span></div></li>
-            </ol>
-          </section>
-          <section class="path-group path-identity" aria-labelledby="path-12">
-            <h2 id="path-12">Wie sich alles fügt</h2>
-            <ol class="path-stops" start="12">
-              <li class="path-upcoming"><span class="path-status" aria-hidden="true">○</span><div>Das große Ganze<span class="quiz-small">Folgt</span></div></li>
-            </ol>
-          </section>
-        </div>
-        <section class="journey-finish"><span class="quiz-seal" aria-hidden="true">✧</span><div><h2>Ihr persönliches Zertifikat</h2><p class="quiz-small">Das Gesamtzertifikat folgt, sobald alle zwölf Etappen bereitstehen und die Zertifikatsausgabe eingerichtet ist.</p><details class="quiz-scoring"><summary>Was bedeutet die Wissensbestätigung?</summary><p>Sie würdigt Ihre persönliche Auseinandersetzung mit den Buchinhalten. Sie ist keine berufliche Qualifikation und ersetzt weder Ausbildung noch fachliche Weiterbildung.</p></details></div></section>
+        <section class="journey-finish">
+          <span class="quiz-seal" aria-hidden="true">✧</span>
+          <div>
+            <h2>Die fachliche Abnahme</h2>
+            <p class="quiz-small">Diese Review-Fassung erstellt kein Teilzertifikat und stellt das Gesamtzertifikat nicht aus. Die Zertifikatsausgabe bleibt einer späteren, gesonderten Freigabe vorbehalten.</p>
+          </div>
+        </section>
       </div>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
         <div><span class="footer-wordmark">Sandra Schlautmann</span><span class="footer-note">Mit Erfahrung, einem wachen Blick und ziemlich viel Seele.</span></div>
-        <nav aria-label="Fußnavigation" class="footer-nav">
-          <a href="../../index.html">Startseite</a><a href="../">Buch &amp; Begleitwelt</a><a href="../../index.html#kontakt">Kontakt</a><a href="../../impressum.html">Impressum</a><a href="../../datenschutz.html">Datenschutz</a>
-        </nav>
+        <nav aria-label="Fußnavigation" class="footer-nav"><a href="./">Zur Faktencheck-Übersicht</a></nav>
       </div>
     </footer>
     <script type="module" src="../../script.js"></script>
-    <script type="module" src="journey.js?v=20261208-lernweg"></script>
+    <script type="module" src="review-index.mjs"></script>
   </body>
 </html>

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "anna",
+  "stage": 4,
+  "totalStages": 12,
+  "path": "Pfad 3 – Mental-strukturelle Ebene",
+  "title": "Anna – Wenn Wissen ausgebremst wird",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questions": [
+    {
+      "title": "Wenn Können und Selbstbild nicht zusammenpassen",
+      "prompt": "Anna kann zu Hause mathematische Zusammenhänge erklären. In der Schule hält sie sich mit ihren Antworten zurück.",
+      "question": "Welche Überlegungen passen zu Annas Geschichte?",
+      "options": [
+        "Vorhandenes Wissen und gezeigte Leistung können auseinanderfallen.",
+        "Annas Zurückhaltung belegt eine fachliche Wissenslücke.",
+        "Die eigene Selbsteinschätzung kann die schulische Leistung beeinflussen.",
+        "Annas innere Handbremse lässt sich allein durch mehr Fachunterricht lösen."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Anna verfügte bereits über Wissen und kognitive Flexibilität. Was ihr fehlte, war unter anderem ein realistischer Blick auf ihr eigenes Können. Genau hier setzte ihre Begleitung an.",
+      "source": "Annas Handbremse, S. 116–117."
+    },
+    {
+      "title": "Lieber noch einmal kontrollieren …",
+      "prompt": "Ein Kind radiert immer wieder, kontrolliert seine Lösungen und beginnt manche Aufgaben gar nicht erst.",
+      "question": "Welche Überlegungen sind im Sinne des Buches sinnvoll?",
+      "options": [
+        "Das Verhalten belegt eine fehlende Lernbereitschaft.",
+        "Hinter dem wiederholten Kontrollieren kann ein Bedürfnis nach Sicherheit stehen.",
+        "Die Erwartung, eine Aufgabe sofort perfekt zu lösen, kann blockierend wirken.",
+        "Das Verhalten kann ein Hinweis auf inneren Leistungsdruck sein."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Was von außen nach besonderer Gründlichkeit aussieht, kann für das Kind ein Versuch sein, Sicherheit zu gewinnen. Es lohnt sich, nach dem Warum hinter dem Verhalten zu fragen.",
+      "source": "Annas Handbremse, S. 117–118; Fachliche Learnings, S. 125."
+    },
+    {
+      "title": "Wenn Perfektionismus zum Schutzschild wird",
+      "prompt": "Anna glaubt, dass nichts Schlimmes passiert, wenn sie alles perfekt macht.",
+      "question": "Welche Funktionen kann ihr Perfektionismus erfüllen?",
+      "options": [
+        "Er kann vor dem Gefühl schützen, nicht zu genügen.",
+        "Er kann ein Gefühl von Kontrolle vermitteln.",
+        "Er dient vor allem dem Ausbau fachlicher Wissensbestände.",
+        "Er kann dem Versuch dienen, Enttäuschung zu vermeiden."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Annas Perfektionismus erfüllt eine Funktion. Er versucht, ihren Selbstwert zu schützen. Wer diese Funktion versteht, kann dort ansetzen, wo das Kind eigentlich Unterstützung braucht.",
+      "source": "Perfektionismus und sein Benefit, S. 118–120."
+    },
+    {
+      "title": "Ein Fehler – oder bin ich ein Fehler?",
+      "prompt": "Nach einer falschen Antwort sagt ein Kind: „Ich bin einfach zu blöd dafür.“",
+      "question": "Welche Ebene steht in dieser Aussage besonders im Vordergrund?",
+      "options": [
+        "Die Beschreibung des konkreten Rechenwegs.",
+        "Die sachliche Auswertung der Aufgabe.",
+        "Die Bewertung der eigenen Identität.",
+        "Die Auswahl einer passenden Lernstrategie."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": "Zwischen einem Fehler, den wir gemacht haben, und unserem Wert als Mensch liegt ein großer Unterschied. Für manche Kinder verschwimmt diese Grenze. Umso bedeutsamer ist unsere Kommunikation über Fehler.",
+      "source": "Deep Dive – Wenn Fehler zur Gefahr werden, S. 119–121."
+    },
+    {
+      "title": "Wenn das Nervensystem auf Fehler reagiert",
+      "prompt": "Im Buch beschreibt der neurowissenschaftliche Deep Dive mögliche Reaktionen bei perfektionistisch reagierenden Kindern.",
+      "question": "Welche Reaktionen werden dort genannt?",
+      "options": [
+        "Eine schnellere Reaktion der Amygdala auf Fehlersignale.",
+        "Eine seltenere Aktivierung der Stressachse.",
+        "Eine geringere Toleranz des Belohnungssystems gegenüber Fehlern.",
+        "Eine häufigere Aktivierung der HPA-Achse."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Der Deep Dive verdeutlicht, warum wir Perfektionismus nicht allein als Willensthema betrachten sollten. Sicherheit, Beziehung, Co-Regulation und ein fehlerfreundlicher Umgang können hier bedeutsam sein.",
+      "source": "Was Perfektionismus mit dem Nervensystem macht, S. 119."
+    },
+    {
+      "title": "Wohin schaut unser Warum-Tier?",
+      "prompt": "Ein Kind möchte jede Aufgabe perfekt lösen, um sich sicher zu fühlen.",
+      "question": "Welche Fragen helfen uns im Sinne des Buches weiter?",
+      "options": [
+        "Wie können wir den Perfektionismus möglichst schnell unterbinden?",
+        "Welche innere Not lindert das Verhalten möglicherweise?",
+        "Wie können wir den Bereich stabilisieren, in dem das Kind Sicherheit braucht?",
+        "Wie können wir durch höhere Anforderungen den Perfektionismus besser nutzen?"
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Der Perfektionismus kann selbst eine Lösung für ein anderes Problem sein. Unser Warum-Tier interessiert sich deshalb vor allem für die Funktion des Verhaltens und den Unterstützungsbedarf dahinter.",
+      "source": "Perfektionismus und sein Benefit, S. 120–121."
+    },
+    {
+      "title": "Unsere Worte machen einen Unterschied",
+      "prompt": "Ein Kind hat bei einer Matheaufgabe einen Fehler gemacht.",
+      "question": "Welche Formulierung bleibt auf der im Buch empfohlenen Sachebene?",
+      "options": [
+        "Du bist wirklich unaufmerksam.",
+        "Du kannst einfach nicht rechnen.",
+        "Du bist eben kein Mathekind.",
+        "Die Aufgabe ist schwierig. Lass uns gemeinsam den Rechenweg anschauen."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": "Die Rückmeldung bezieht sich auf die Aufgabe und nicht auf die Identität des Kindes. So bleibt der Fehler etwas, woran wir arbeiten können, statt zu einer Aussage über den Wert des Kindes zu werden.",
+      "source": "Was Eltern und PädagogInnen konkret tun können, S. 120–121."
+    },
+    {
+      "title": "Ich bin bei dir – egal, wie es ausgeht",
+      "prompt": "Ein Kind ist vor einer schulischen Aufgabe verunsichert und fürchtet, Fehler zu machen.",
+      "question": "Welche Reaktionen entsprechen der im Buch beschriebenen Haltung?",
+      "options": [
+        "Dem Kind unabhängig vom Ergebnis Unterstützung zusichern.",
+        "Auch von eigenen Fehlern erzählen und diese als menschlich betrachten.",
+        "Das Kind daran erinnern, dass es sich nur mehr anstrengen muss.",
+        "Sein Bemühen wahrnehmen und ihm vermitteln, dass noch nicht alles klappen muss."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Ein Kind darf erfahren, dass unsere Beziehung nicht davon abhängt, ob ihm etwas gelingt. Damit schaffen wir Raum für eine gesündere Fehlerkultur, statt den vorhandenen Leistungsdruck weiter zu erhöhen.",
+      "source": "Was Eltern und PädagogInnen konkret tun können, S. 120–121."
+    },
+    {
+      "title": "Ein anderer Werkzeugkoffer für Anna",
+      "prompt": "Annas Hilfeplanung unterschied sich von der Befunderhebung bei Delia und Livio.",
+      "question": "Welche Aussagen entsprechen ihrer Hilfeplanung?",
+      "options": [
+        "Eine gezielte Dyskalkuliediagnostik stand im Mittelpunkt.",
+        "Ein Lerntypentest gehörte zu den eingesetzten Werkzeugen.",
+        "Das Lernerfolgspuzzle (LEP) wurde eingesetzt.",
+        "Die eingesetzten Werkzeuge sollten Stärken und Hindernisse sichtbar machen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Anna brauchte einen anderen Werkzeugkoffer. Mit den Elementen des Lerncoachings wurden ihre Stärken und die Stellen sichtbar, an denen ihre innere Handbremse klemmte.",
+      "source": "Annas punktgenaue Hilfeplanung, S. 122."
+    },
+    {
+      "title": "Erst Aufgabe eins – das kann ich",
+      "prompt": "Anna lernt, sich nicht mehr ausschließlich auf die Bewältigung des gesamten Tests zu konzentrieren.",
+      "question": "Welche Kompetenzen werden in ihrem Lerncoaching aufgebaut?",
+      "options": [
+        "Das eigene Können realistisch einschätzen.",
+        "Kleine, erreichbare Ziele formulieren.",
+        "Schulstoff möglichst vollständig und fehlerfrei auswendig lernen.",
+        "Passende Lernstrategien für sich entdecken."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Anna lernt nicht einfach mehr Mathematik. Sie lernt, ihr eigenes Lernen zu gestalten. Kleine Ziele, eine realistische Selbsteinschätzung und passende Strategien gehören zu diesen Metakompetenzen.",
+      "source": "Annas punktgenaue Hilfeplanung, S. 122; Fachliche Learnings, S. 125."
+    },
+    {
+      "title": "Wenn Können und Selbstbild sich die Hand geben",
+      "prompt": "Anna entdeckt, dass sie bereits viel kann, obwohl sie das zuvor selbst kaum wahrgenommen hat.",
+      "question": "Was unterstützt laut Buch diesen Entwicklungsprozess?",
+      "options": [
+        "Eine grundsätzlich möglichst großzügige Einschätzung der eigenen Fähigkeiten.",
+        "Erfolgserlebnisse bewusst wahrnehmen.",
+        "Das eigene Denken und Lernen besser verstehen.",
+        "Regelmäßig reflektieren, wie sich das Selbstbild entwickelt."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Anna lernte, ihre Fähigkeiten realistischer wahrzunehmen und ihr Lernen selbst zu gestalten. So konnten vorhandenes Können und Selbstbild einander näherkommen und ihre Selbstwirksamkeit wachsen.",
+      "source": "Anna und die Selbstwirksamkeit, S. 123–124; Fachliche Learnings, S. 125."
+    },
+    {
+      "title": "Welcher Pfad passt zu Anna?",
+      "prompt": "Anna verfügt bereits über das notwendige Fachwissen. Sie braucht Unterstützung bei der Selbsteinschätzung, der Strukturierung ihrer Gedanken und der Anwendung ihres Wissens in Prüfungen.",
+      "question": "Welche Form der Begleitung steht in Annas Geschichte im Vordergrund?",
+      "options": [
+        "Lerncoaching mit dem Schwerpunkt Metakompetenzen.",
+        "Nachhilfe zum Schließen fachlicher Wissenslücken.",
+        "Lerntherapie zur Bearbeitung einer diagnostizierten Teilleistungsstörung.",
+        "Tiefenpsychologische Therapie zur Bearbeitung einer früheren Erfahrung."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Bei Anna stand die Schulung der Lernkompetenzen im Mittelpunkt. Das ist der entscheidende Unterschied zu Delia und Livio. Ihre Geschichte zeigt, warum wir erst verstehen sollten, wo die Handbremse sitzt, bevor wir eine Hilfe auswählen.",
+      "source": "Annas punktgenaue Hilfeplanung, S. 122; Fazit, S. 123–124."
+    }
+  ]
+}

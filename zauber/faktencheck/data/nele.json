@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "id": "nele",
+  "stage": 7,
+  "totalStages": 12,
+  "path": "Pfad 4 – Emotionen & Psyche",
+  "title": "Nele – Wenn Schulangst das Leben bestimmt",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questions": [
+    {
+      "title": "Wenn Schule längst mehr als Schule bedeutet",
+      "prompt": "Nele hat Befunde zu Legasthenie und Dyskalkulie. Dennoch verweigert sie selbst in der geschützten Praxis die Mitarbeit.",
+      "question": "Welche Überlegungen entsprechen Neles Geschichte?",
+      "options": [
+        "Die bekannten Lernstörungen erklären bereits ihren gesamten Hilfebedarf.",
+        "Hinter der Verweigerung können tiefergehende Ängste stehen.",
+        "Eine reine Lerntherapie kann hier zu kurz greifen.",
+        "Die Ursachen der Abwehr sollten genauer betrachtet werden."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Neles Befunde sind wichtig. Sie erklären jedoch nicht allein, warum selbst ein schulferner Raum so viel Angst auslöst. Unser Warum-Tier darf weiterforschen.",
+      "source": "Neles Schutzmauer; Nele verstehen, S. 155–156."
+    },
+    {
+      "title": "Wenn der Körper spricht",
+      "prompt": "Ein Kind klagt vor der Schule regelmäßig über Bauchschmerzen und Übelkeit.",
+      "question": "Welche Aussagen entsprechen dem Buch?",
+      "options": [
+        "Körperliche Beschwerden können Ausdruck seelischer Belastung sein.",
+        "Eine vermutete Schulangst macht eine medizinische Abklärung überflüssig.",
+        "Auch Schlafprobleme oder Herzrasen können mit Schulangst einhergehen.",
+        "Die Beschwerden sollten ernst genommen und organische Ursachen abgeklärt werden."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Körperliche Beschwerden sind ernst zu nehmen, auch wenn sie mit seelischen Belastungen zusammenhängen könnten. Das Buch betont ausdrücklich die medizinische Abklärung.",
+      "source": "Nele verstehen, S. 156; Fachliche Learnings, S. 185–186."
+    },
+    {
+      "title": "Eine Schutzmauer mit einer Funktion",
+      "prompt": "Ein Kind zieht sich zurück, vermeidet Aufgaben oder flüchtet aus einer belastenden Situation.",
+      "question": "Wie lassen sich solche Reaktionen im Sinne von Anna Freuds Abwehrmechanismen verstehen?",
+      "options": [
+        "Sie können dem Schutz vor innerer Überforderung dienen.",
+        "Sie sind ausschließlich bewusst geplante Verhaltensweisen.",
+        "Sie können kurzfristig entlasten.",
+        "Sie belegen, dass das Kind keine Unterstützung möchte."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Die Abwehr kann kurzfristig etwas Wertvolles leisten: Sie schützt vor einer Belastung, die das Kind gerade nicht anders bewältigen kann. Das Verhalten ist ein Hinweis, genauer hinzuschauen.",
+      "source": "Deep Dive – Anna Freud und die Schutzmechanismen, S. 156–158."
+    },
+    {
+      "title": "Was versteckt sich hinter dem Verhalten?",
+      "prompt": "Erinnern Sie sich an die Beispiele zu den Abwehrmechanismen?",
+      "question": "Welche Zuordnungen entsprechen den Beispielen im Buch?",
+      "options": [
+        "Ein Kind entzieht sich einer angstauslösenden Situation – Vermeidung.",
+        "Ein Kind spricht plötzlich wieder kleinkindhafter – Regression.",
+        "Ein Kind entlädt seinen Schulfrust zu Hause – Intellektualisierung.",
+        "Ein Kind lenkt durch Clownereien von einer drohenden Blamage ab – Kompensation."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Wenn Wut an einem anderen, sichereren Ort zum Ausdruck kommt, spricht die Tabelle von Verschiebung. Die Zuordnungen sind mögliche Erklärungen, keine Diagnose allein anhand des Verhaltens.",
+      "source": "Typische Abwehrstrategien, S. 157–160."
+    },
+    {
+      "title": "Ein Pflaster auf einem gebrochenen Bein",
+      "prompt": "Nele fühlt sich selbst in den freundlichen Praxisräumen nicht sicher genug für die klassische Lerntherapie.",
+      "question": "Wie wurde ihre Förderung zunächst angepasst?",
+      "options": [
+        "Schulische Inhalte wurden ausschließlich in der Praxis weitertrainiert.",
+        "Mathematische und orthographische Inhalte wurden online von zu Hause aus bearbeitet.",
+        "In Präsenz fanden Teilleistungsübungen und Interventionen gegen die Angst ohne Zahlen und Buchstaben statt.",
+        "Die Förderung wurde in Abstimmung mit dem Umfeld an Neles Belastung angepasst."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Das Team wollte die Angst von der schulischen Arbeit entkoppeln. Neles Förderung wurde deshalb an ihre aktuelle Belastbarkeit angepasst.",
+      "source": "Wie Angst Geborgenheit überdeckt, S. 162–163."
+    },
+    {
+      "title": "Erst verstehen, dann unterstützen",
+      "prompt": "Ein Kind blockiert angesichts einer belastenden schulischen Aufgabe.",
+      "question": "Welche Hilfen werden im Buch vorgeschlagen?",
+      "options": [
+        "Gefühle benennen und normalisieren.",
+        "Kleine, planbare Etappen ermöglichen.",
+        "Widerstand möglichst durch mehr Leistungsdruck überwinden.",
+        "Bei anhaltender starker Abwehr fachliche Unterstützung suchen."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Ein sicherer Rahmen und überschaubare Schritte können entlasten. Bei anhaltender starker Abwehr ist fachliche Unterstützung wichtig.",
+      "source": "Übung – Was tun, wenn Kinder blockieren?, S. 160–161."
+    },
+    {
+      "title": "Wenn Vergangenes plötzlich wieder da ist",
+      "prompt": "Im Gespräch mit Neles Mutter werden verschiedene Begriffe erklärt.",
+      "question": "Welche Zuordnungen entsprechen den Erläuterungen im Buch?",
+      "options": [
+        "Trauma – das ursprüngliche überwältigende Ereignis.",
+        "Traumatisierend – jede unangenehme Situation, unabhängig von ihrem Erleben.",
+        "Retraumatisierend – Auslöser, die frühere traumatische Erfahrungen erneut wachrufen können.",
+        "Intrusionen – ungewollt auftauchende Bilder, Gefühle oder Körperreaktionen."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Die Erläuterungen für Neles Mutter machen verständlich, wie Vergangenes im gegenwärtigen Erleben wieder wirksam werden kann. Die Begriffe werden hier im Sinne der Buchdarstellung verwendet.",
+      "source": "Worte für Neles Mama, S. 166–167."
+    },
+    {
+      "title": "Drei Bereiche einer Traumafolgestörung",
+      "prompt": "Das Buch beschreibt die drei klassischen Symptombereiche einer PTBS nach ICD-10.",
+      "question": "Welche gehören zu diesem Überblick?",
+      "options": [
+        "Wiedererleben.",
+        "Vermeidung.",
+        "Ein grundsätzlich erhöhter Wissensdurst.",
+        "Übererregung."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Wiedererleben, Vermeidung und Übererregung bilden den im Buch dargestellten Überblick. Einzelne Symptome genügen nicht zur Diagnose einer PTBS.",
+      "source": "Was Fachleute unter Trauma verstehen, S. 165–166; S. 174."
+    },
+    {
+      "title": "Dasselbe Erlebnis – unterschiedliche Folgen",
+      "prompt": "Zwei Menschen erleben eine schwere Belastung, entwickeln aber unterschiedliche Beschwerden.",
+      "question": "Welche Faktoren können laut Buch dabei eine Rolle spielen?",
+      "options": [
+        "Vorbelastungen und frühere Erfahrungen.",
+        "Soziale Unterstützung nach dem Ereignis.",
+        "Dauer und Intensität der Belastung.",
+        "Individuelle Bewältigungsstrategien und Resilienz."
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Nicht jedes potenziell traumatische Ereignis führt zu einer PTBS. Die weitere Entwicklung hängt von mehreren Faktoren ab.",
+      "source": "Wie Traumafolgen entstehen – oder manchmal nicht, S. 168."
+    },
+    {
+      "title": "Hummeln, Elefanten und Mammuts",
+      "prompt": "Erinnern Sie sich an den Trauma-Trichter? Eine Situation, die ein Kind stark belastet, kann für ein anderes gut zu bewältigen sein.",
+      "question": "Was möchte die Metapher verdeutlichen?",
+      "options": [
+        "Alltagsbelastungen können keine tiefen Spuren hinterlassen.",
+        "Das subjektive Erleben ist für die Belastungsreaktion bedeutsam.",
+        "Die äußere Größe eines Ereignisses erlaubt allein eine sichere Vorhersage der Reaktion.",
+        "Auch kleine, wiederkehrende Belastungen verdienen Aufmerksamkeit."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "feedback": "Nicht jede Hummel ist ein Mammut, aber auch kleine Belastungen dürfen ernst genommen werden. Die Metapher erklärt die Bedeutung des Erlebens; sie ist kein diagnostisches Kriterium für eine PTBS.",
+      "source": "Der Trauma-Trichter, S. 169–172."
+    },
+    {
+      "title": "Wenn eine harmlose Hummel Alarm auslöst",
+      "prompt": "Nele gerät beim Gedanken an Schule oder bei vertrauten Stimmen in Alarmbereitschaft.",
+      "question": "Welche Erklärung passt zum Buch?",
+      "options": [
+        "Der aktuelle Reiz muss objektiv gefährlich sein.",
+        "Ein ursprünglich harmloser Reiz kann mit einer früheren Bedrohung verknüpft worden sein.",
+        "Das Alarmsystem kann reagieren, obwohl die aktuelle Situation sicher ist.",
+        "Solche Reaktionen können unbewusst ablaufen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Ein Geräusch, ein Geruch oder ein Raum kann mit einer früheren Gefahr verknüpft sein. Das Alarmsystem versucht zu schützen, auch wenn gerade keine entsprechende Gefahr besteht.",
+      "source": "Wie das Gehirn jede Hummel zur Gefahr machen kann, S. 170–171."
+    },
+    {
+      "title": "Hinweise sind noch keine Diagnose",
+      "prompt": "Ein Kind zeigt Rückzug, Schreckhaftigkeit und Schwierigkeiten, Aufgaben zu beginnen.",
+      "question": "Welche Schlussfolgerung entspricht dem Abschnitt zur Detektivarbeit?",
+      "options": [
+        "Diese Beobachtungen beweisen eine Traumafolgestörung.",
+        "Sie können Anlass sein, genauer hinzuschauen.",
+        "Eine Befundung ist dadurch nicht ersetzt.",
+        "Lernblockaden sind unabhängig von der emotionalen Belastung zu betrachten."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Auffälligkeiten können wertvolle Wegweiser sein, sagen aber für sich allein noch nicht, was ihnen zugrunde liegt.",
+      "source": "Ihr Kind im Blick – Detektivarbeit, S. 173–174."
+    },
+    {
+      "title": "Nele sieht Rot",
+      "prompt": "Das übliche Launometer mit Zahlen passte nicht zu Nele. Sie beschrieb stattdessen Farben in ihrem Körper.",
+      "question": "Welche Aussagen entsprechen Neles Weg?",
+      "options": [
+        "Grün stand für Sicherheit und Ruhe.",
+        "Rot war für Nele mit zunehmender Angst verbunden.",
+        "Die Farbskala wurde als allgemeingültiger Test für alle Kinder eingesetzt.",
+        "Ihre eigenen Farbbeschreibungen ermöglichten einen individuellen Zugang zu ihrem Erleben."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Nele fand eine eigene Sprache für ihr inneres Erleben. Die Farben halfen dem Team, ihre Angst und ihr Sicherheitsempfinden besser zu verstehen.",
+      "source": "Nele sieht Rot – Sicherheit in Farben, S. 174–175."
+    },
+    {
+      "title": "Wind im Mobile",
+      "prompt": "Neles Angst beeinflusst auch die Menschen um sie herum.",
+      "question": "Welche Aussagen passen zur systemischen Betrachtung?",
+      "options": [
+        "Die Belastung bleibt auf das Kind beschränkt.",
+        "Eltern und Geschwister können mitbetroffen sein.",
+        "Auch Schule und Helfersysteme können unter Druck geraten.",
+        "Veränderungen in einem Teil des Systems können andere Teile beeinflussen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Wie bei einem Mobile kann die Bewegung eines einzelnen Teils das ganze System in Schwingung versetzen. Deshalb lohnt sich der Blick über das Kind hinaus.",
+      "source": "Wind im Mobile, S. 177–178, 182."
+    },
+    {
+      "title": "Wenn gute Absichten nicht das Gewünschte bewirken",
+      "prompt": "Neles Mutter hatte selbst erlebt, dass ihr die Konfrontation mit Angst geholfen hatte. Bei Nele führte dieses Vorgehen zur Überforderung.",
+      "question": "Welche Schlussfolgerungen entsprechen dem Buch?",
+      "options": [
+        "Eigene hilfreiche Erfahrungen lassen sich nicht zwangsläufig unverändert auf ein Kind übertragen.",
+        "Die Reaktion des Kindes beweist, dass seine Eltern ihm schaden wollen.",
+        "Gut gemeinte Unterstützung kann unbeabsichtigt Angst verstärken.",
+        "Ein Blick von außen durch Fachleute kann der Familie helfen."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Neles Mutter wollte helfen. Ihre Geschichte zeigt, warum wir die Wirkung einer Maßnahme beim einzelnen Kind betrachten sollten, statt Eltern vorschnell Schuld zuzuschreiben.",
+      "source": "Systemische Themen und die Zerrissenheit der Eltern, S. 178–179."
+    },
+    {
+      "title": "Wenn Loslassen sich bedrohlich anfühlt",
+      "prompt": "Nele klammert sich an ihre Mutter und erlebt das Alleinsein als äußerst bedrohlich.",
+      "question": "Welche Bedeutung kann dieses Verhalten in Neles Geschichte haben?",
+      "options": [
+        "Es beweist bewussten Trotz.",
+        "Es kann ein Versuch sein, Nähe und Halt zu sichern.",
+        "Es kann Ausdruck tiefer Verlustangst sein.",
+        "Es zeigt, dass Nele grundsätzlich keine Beziehung zu anderen Menschen aufbauen möchte."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Nähe zur Bezugsperson kann für Nele ein wichtiger Zugang zu Sicherheit sein. Das Buch beschreibt ihr Klammern als einen Versuch, Halt zu sichern.",
+      "source": "Verlustangst und Bindungsthema, S. 179–180."
+    },
+    {
+      "title": "Zwei unterschiedliche Formen des Krankheitsgewinns",
+      "prompt": "Neles Angst schützt sie einerseits vor einer belastenden Situation. Andererseits erhält sie durch ihre Angst zusätzliche Zuwendung.",
+      "question": "Welche Zuordnungen entsprechen dem Buch?",
+      "options": [
+        "Schutz vor innerer Überforderung – primärer Krankheitsgewinn.",
+        "Zusätzliche Zuwendung im Außen – sekundärer Krankheitsgewinn.",
+        "Sekundärer Krankheitsgewinn setzt eine bewusste Täuschungsabsicht voraus.",
+        "Primärer Krankheitsgewinn bezeichnet ausschließlich finanzielle Vorteile."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": "Primär geht es hier um inneren Schutz, sekundär um Vorteile im Umfeld. Beides kann unbewusst wirksam sein und sagt nichts gegen die Echtheit des Leidens aus.",
+      "source": "Deep Dive – Krankheitsgewinn, S. 180–182."
+    },
+    {
+      "title": "Ein Schlüssel, den Nele noch braucht",
+      "prompt": "Die Angst bringt Nele kurzfristig Schutz und Nähe, obwohl sie gleichzeitig unter ihr leidet.",
+      "question": "Welche Überlegungen entsprechen dem Fazit?",
+      "options": [
+        "Der kurzfristige Nutzen des Symptoms kann seine Überwindung erschweren.",
+        "Das Ziel ist, Sicherheit und Nähe auch unabhängig vom Symptom erfahrbar zu machen.",
+        "Der Krankheitsgewinn beweist, dass Nele gesund werden nicht möchte.",
+        "Bei solchen komplexen Zusammenhängen ist ein Netzwerk von Fachleuten wertvoll."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Neles Angst schützt und belastet sie zugleich. Die Aufgabe der Begleitung ist es, gemeinsam andere Zugänge zu Sicherheit und Nähe zu finden. Dafür braucht es ein gut abgestimmtes Netzwerk.",
+      "source": "Krankheitsgewinn; Komplexität braucht Fachbegleitung; Fazit, S. 181–183, 187."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "tessa-nele-simon",
+  "stage": 10,
+  "totalStages": 12,
+  "path": "Pfad 4 – Emotionen & Psyche",
+  "title": "Tessa, Nele und Simon – Gemeinsamkeiten und Unterschiede",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questions": [
+    {
+      "title": "Drei Kinder, drei Startpunkte",
+      "prompt": "Alle drei Kinder begegnen uns mit Schwierigkeiten beim Lernen.",
+      "question": "Welche Zuordnungen entsprechen den Fallgeschichten?",
+      "options": [
+        "Tessa: Unsicherheiten bei Mengen, Zahlenräumen und Rechenstrategien.",
+        "Nele: Schwierigkeiten in Mathematik und Deutsch.",
+        "Simon: mathematische Schwierigkeiten, die weitgehend unabhängig von seinem emotionalen Erleben waren.",
+        "Nele: Schwierigkeiten, verstandene Inhalte zu behalten."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Bei Tessa stehen mathematische Verarbeitungsprobleme im Vordergrund. Bei Nele betreffen die Schwierigkeiten mehrere Lernbereiche und das Behalten. Bei Simon überlagern starke Stressreaktionen die Rechenprozesse.",
+      "source": "Drei Kinder, drei Startpunkte; Intelligenz, Blockaden und Strategien, S. 254–255."
+    },
+    {
+      "title": "Wenn drei Kinder an derselben Rechenaufgabe scheitern …",
+      "prompt": "Drei Kinder können eine Aufgabe nicht lösen. Eines ist unsicher im Mengenverständnis, eines kann den Lösungsweg nicht behalten, eines gerät unter starken Stress.",
+      "question": "Welche Schlussfolgerungen sind berechtigt?",
+      "options": [
+        "Eine gleiche Fehlerzahl spricht für denselben Förderbedarf.",
+        "Die Beobachtungen geben Hinweise auf unterschiedliche Barrieren.",
+        "Mathematische Fähigkeiten lassen sich aus einer belasteten Einzelsituation nur eingeschränkt beurteilen.",
+        "Die drei Beobachtungen reichen aus, um die jeweilige Ursache eindeutig festzustellen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Dasselbe sichtbare Ergebnis kann ganz unterschiedliche Entstehungsbedingungen haben. Es lohnt sich, genauer hinzusehen und die Hypothesen mit weiteren Beobachtungen und geeigneter Diagnostik zu prüfen.",
+      "source": "Intelligenz, Blockaden und Strategien, S. 255–256."
+    },
+    {
+      "title": "Wenn Mathe nicht das einzige Thema ist",
+      "prompt": "Bei einem Kind treten Schwierigkeiten in Deutsch und Mathematik gemeinsam auf.",
+      "question": "Was lässt sich daraus unmittelbar ableiten?",
+      "options": [
+        "Das Kind hat sowohl eine Legasthenie als auch eine Dyskalkulie.",
+        "Die Schwierigkeiten beruhen auf einer gemeinsamen emotionalen Ursache.",
+        "Mehrere schulische Leistungsbereiche sind betroffen.",
+        "Eine fachbezogene Diagnostik ist bei emotionaler Belastung entbehrlich."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": "Die Beobachtung beschreibt zunächst die betroffenen Bereiche. Weder zwei Diagnosen noch eine gemeinsame Ursache lassen sich daraus ableiten. Neles Geschichte verdeutlicht, wie wichtig der Blick über einzelne Schulfächer hinaus ist.",
+      "source": "Drei Kinder, drei Startpunkte, S. 254–255."
+    },
+    {
+      "title": "Klug – und trotzdem blockiert",
+      "prompt": "Ein Kind kann im Gespräch komplexe Zusammenhänge erfassen, zeigt aber schwache Leistungen in der Schule.",
+      "question": "Welche Aussagen sind mit den drei Fallgeschichten vereinbar?",
+      "options": [
+        "Hohe kognitive Fähigkeiten schließen Lernschwierigkeiten nicht aus.",
+        "Angst kann den Zugriff auf vorhandenes Wissen erschweren.",
+        "Gute Leistungen im Gespräch belegen, dass schulische Fehler durch mangelnde Anstrengung entstehen.",
+        "Schulleistung und Intelligenz sind nicht gleichzusetzen."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Alle drei Kinder werden im Buch als intelligent beschrieben. Was sie unter bestimmten Bedingungen leisten können, spiegelt ihre Fähigkeiten nicht vollständig wider. Belastungen und spezifische Verarbeitungsprobleme können sich überlagern.",
+      "source": "Intelligenz, Blockaden und Strategien, S. 255."
+    },
+    {
+      "title": "Verstanden – und plötzlich nicht mehr verfügbar",
+      "prompt": "Ein Kind löst Aufgaben in ruhiger Atmosphäre, kann ähnliche Aufgaben unter Prüfungsdruck aber nicht bearbeiten.",
+      "question": "Welche Erklärungen sind denkbar?",
+      "options": [
+        "Stress beansprucht Ressourcen, die für das Arbeitsgedächtnis wichtig sind.",
+        "Die Leistungsschwankung beweist, dass keine fachliche Lernschwierigkeit vorliegt.",
+        "Die Situation kann als bedrohlich erlebt werden und Schutzreaktionen auslösen.",
+        "Das gelernte Wissen ist durch die Prüfungssituation dauerhaft gelöscht worden."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Unter Stress kann es schwerer fallen, Informationen verfügbar zu halten und sinnvoll zu verknüpfen. Eine schwankende Leistung allein verrät uns nicht, welche weiteren fachlichen Schwierigkeiten bestehen.",
+      "source": "Intelligenz, Blockaden und Strategien, S. 255–256; Faktencheck, S. 325."
+    },
+    {
+      "title": "Woher kommt der Druck?",
+      "prompt": "Die drei Geschichten zeigen unterschiedliche Schwerpunkte im Belastungserleben.",
+      "question": "Welche Zuordnungen treffen für die geschilderten Fälle zu?",
+      "options": [
+        "Tessa: vorwiegend Angst vor schulischen Reizen unabhängig von Erwartungen.",
+        "Nele: ihr eigenes Angstsystem prägt das Erleben von Schule als Bedrohung.",
+        "Simon: körperliche Stressreaktionen setzen sehr schnell ein.",
+        "Tessa: Erwartungen von außen und das Bedürfnis, ihnen zu entsprechen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Bei Tessa beschreibt das Buch besonders den Druck durch Erwartungen, bei Nele die innere Angst und bei Simon die rasch einsetzenden Körperreaktionen. Das sind Schwerpunkte der Fallgeschichten, keine starren Kategorien.",
+      "source": "Druck im Kessel, S. 256."
+    },
+    {
+      "title": "Wenn ein Kind besonders gut funktioniert …",
+      "prompt": "Ein Kind bemüht sich, allen Erwartungen zu entsprechen, obwohl es sich zunehmend überfordert fühlt.",
+      "question": "Welche Deutung sollte man besonders in Betracht ziehen?",
+      "options": [
+        "Anpassung kann dem Schutz vor Ablehnung dienen.",
+        "Das Kind ist emotional stabil, solange es die Erwartungen erfüllt.",
+        "Das Verhalten belegt eine bewusst geplante Täuschungsabsicht.",
+        "Die Anpassung macht weitere Unterstützung überflüssig."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Tessas Bemühen, mitzuhalten, wird im Buch als Schutzstrategie verstanden. Gerade angepasstes Verhalten kann verdecken, wie viel Kraft ein Kind für seinen Alltag aufwendet.",
+      "source": "Drei Kinder, drei Startpunkte; Überlebensstrategien, S. 254–256."
+    },
+    {
+      "title": "Drei Wege, sich zu schützen",
+      "prompt": "Anpassung, Ausweichen und Erstarren sehen von außen sehr unterschiedlich aus.",
+      "question": "Was können diese Reaktionen gemeinsam haben?",
+      "options": [
+        "Sie können kurzfristig helfen, Überforderung zu reduzieren.",
+        "Sie können entstehen, ohne dass das Kind sie bewusst plant.",
+        "Sie sind in jeder Situation langfristig hilfreiche Lösungsstrategien.",
+        "Sie geben Hinweise darauf, welche Situationen ein Kind als belastend erlebt."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Schutzstrategien können kurzfristig sinnvoll sein und langfristig das Lernen oder die Teilhabe erschweren. Entscheidend ist, ihre Funktion zu verstehen, ohne das Kind auf sein Verhalten zu reduzieren.",
+      "source": "Überlebensstrategien, S. 256."
+    },
+    {
+      "title": "Erst einmal wieder ankommen",
+      "prompt": "Ein Kind kommt nach einem anstrengenden Schultag zum Lernen und wirkt angespannt.",
+      "question": "Welche Handlungsoptionen passen zum Lernsetting des Buches?",
+      "options": [
+        "Eine kurze, freiwillige Ruhe- oder Bewegungsphase anbieten.",
+        "Die Zeit für Entspannung von der vereinbarten Pause abziehen.",
+        "Eine ruhige, reizärmere Arbeitsumgebung ermöglichen.",
+        "Mit dem Kind eine hilfreiche, gut überschaubare Einstiegsroutine entwickeln."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Mini-Resets und eine passende Umgebung können den Übergang zum Lernen erleichtern. Welche Form der Regulation guttut, ist individuell; eine Entspannungsübung sollte nicht zu einer weiteren Leistungsanforderung werden.",
+      "source": "Praxistipps für ein gesundes Lernsetting, S. 256–257."
+    },
+    {
+      "title": "Wenn Gefühle noch keine Worte haben",
+      "prompt": "Ein Kind zeigt Anspannung, kann aber nicht sagen, was gerade los ist.",
+      "question": "Welche Möglichkeiten können ihm helfen?",
+      "options": [
+        "Vor der nächsten Aufgabe eine genaue Erklärung für seine Gefühle einfordern.",
+        "Gefühlskarten anbieten, die auch ohne Worte genutzt werden können.",
+        "Einen Wort-Parkplatz anbieten, um belastende Gedanken vorübergehend abzulegen.",
+        "Die sichtbare Anspannung als Beleg für eine bestimmte psychische Diagnose werten."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Gefühle müssen nicht sofort erklärt werden können. Ein Symbol oder ein Wort-Parkplatz kann eine niedrigschwellige Möglichkeit sein, inneres Erleben sichtbar zu machen und sich zu entlasten.",
+      "source": "Praxistipps für ein gesundes Lernsetting, S. 257."
+    },
+    {
+      "title": "Wessen Stress ist das gerade?",
+      "prompt": "Ein Elternteil bemerkt beim gemeinsamen Lernen, dass die eigene Anspannung steigt.",
+      "question": "Welche Reaktion greift die Haltung des Buches am besten auf?",
+      "options": [
+        "„Du machst mich gerade nervös, also streng dich bitte mehr an.“",
+        "„Ich bin gerade angespannt. Wir machen kurz Pause.“",
+        "„Ich zeige meine Anspannung erst, wenn du deine Aufgabe gelöst hast.“",
+        "„Wenn du ruhig bleibst, habe ich auch keinen Stress.“"
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": "Die Ich-Botschaft macht deutlich, dass die eigenen Gefühle nicht in der Verantwortung des Kindes liegen. Eine Pause kann Erwachsenen und Kindern helfen, wieder handlungsfähig zu werden.",
+      "source": "Praxistipps für ein gesundes Lernsetting, S. 257."
+    },
+    {
+      "title": "Welcher Pfad ist jetzt gefragt?",
+      "prompt": "Ein Kind hat Schwierigkeiten beim Rechnen, verliert häufig den Überblick über Arbeitsaufträge und reagiert vor Klassenarbeiten mit Angst.",
+      "question": "Welche Überlegungen sind im Sinne des Vier-Pfade-Modells sinnvoll?",
+      "options": [
+        "Die mathematischen Verarbeitungsprozesse genauer betrachten.",
+        "Den Umgang mit Arbeitsaufträgen und mögliche Strukturhilfen betrachten.",
+        "Das emotionale Erleben und die Stressreaktionen einbeziehen.",
+        "Die Anforderungen und das Wissen der begleitenden Erwachsenen über die Lernschwierigkeiten prüfen."
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Die vier Pfade sind unterschiedliche Blickrichtungen auf ein Kind und sein Umfeld. Sie helfen, mögliche Zusammenhänge zu entdecken, statt vorschnell nur eine Erklärung oder eine Methode auszuwählen.",
+      "source": "Vergleichskapitel, S. 254–258; Wege, die hinausführen, S. 295–303."
+    },
+    {
+      "title": "Emotional entlastet – fachlich gefördert?",
+      "prompt": "Ein Kind traut sich nach einer Phase emotionaler Stabilisierung wieder an Mathematik heran. Schwierigkeiten beim Mengenverständnis bestehen weiterhin.",
+      "question": "Was folgt daraus für die weitere Begleitung?",
+      "options": [
+        "Die emotionale Entwicklung ist erst dann ein Erfolg, wenn die Rechenleistung normgerecht ist.",
+        "Die fachlichen Schwierigkeiten weiterhin gezielt fördern.",
+        "Die erreichte emotionale Entlastung als eigenständigen Entwicklungsschritt würdigen.",
+        "Das Fortbestehen der Schwierigkeiten beweist, dass die Emotionsarbeit ungeeignet war."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Emotionale Stabilisierung und fachliche Förderung können sich ergänzen. Ein Kind kann deutlich an Sicherheit und Zutrauen gewinnen, während es für bestimmte mathematische Kompetenzen weiterhin Unterstützung braucht.",
+      "source": "Intelligenz, Blockaden und Strategien, S. 255; Psychologisches: Kurzfazit, S. 258; Vier Pfade, S. 303."
+    },
+    {
+      "title": "Und welches Kind haben Sie gerade im Kopf?",
+      "prompt": "Ein Kind verhält sich beim Lernen anders als Tessa, Nele und Simon. Trotzdem erinnert Sie sein Verhalten an Aspekte ihrer Geschichten.",
+      "question": "Was nehmen Sie aus dem Vergleich für dieses Kind mit?",
+      "options": [
+        "Eine ähnliche Schutzreaktion erlaubt die Zuordnung zu derselben Ursache.",
+        "Ich frage mich, welche Funktion das Verhalten für dieses Kind haben könnte.",
+        "Ich suche gemeinsam mit dem Kind und seinem Umfeld nach hilfreichen Bedingungen.",
+        "Ich berücksichtige vorhandene Fähigkeiten und Schwierigkeiten, auch wenn sie nicht zum ersten Eindruck passen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Fallgeschichten sind keine Schablonen. Sie können unseren Blick für Zusammenhänge schärfen und uns helfen, mit Neugier und Wertschätzung nach dem individuellen Weg eines Kindes zu suchen.",
+      "source": "Ihr Kind im Hinterkopf, S. 254; Psychologisches: Kurzfazit, S. 258; Faktencheck, S. 325."
+    }
+  ],
+  "intro": "Drei Kinder, drei ganz unterschiedliche Geschichten – und doch ein roter Faden. Vielleicht haben Sie beim Lesen schon Ihr eigenes Kind oder eines der Kinder, die Sie begleiten, im Hinterkopf gehabt. Schauen wir gemeinsam genauer hin: Was unterscheidet Tessa, Nele und Simon? Und was können uns ihre Geschichten über das Lernen anderer Kinder erzählen?"
+}

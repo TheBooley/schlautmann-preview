@@ -1,0 +1,47 @@
+/* Private review states layered onto Delia's existing factscheck design. */
+.review-draft-note {
+  border-top: 1px solid var(--book-line);
+  padding-top: .8rem;
+  color: var(--book-ink);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.review-error {
+  margin: 1.25rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--book-red);
+  background: #fffdf9;
+  color: var(--book-ink);
+}
+
+.review-error[hidden] { display: none !important; }
+.review-error h2 { margin-top: 0; }
+.review-loading { padding: .8rem 0; }
+.review-intro-text { margin-bottom: 1rem; }
+.review-intro-text p { white-space: pre-line; }
+
+.path-status { min-width: 1.4rem; text-align: center; }
+.path-stops li>div { overflow-wrap: anywhere; }
+.path-stops li>div>a { font-weight: 600; }
+.review-stage-percent {
+  min-width: 4.2rem;
+  color: var(--book-gold);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.path-completed .review-stage-percent { color: var(--book-green); }
+.path-identity { border-color: #bca16c; }
+.path-group h2 { overflow-wrap: anywhere; }
+
+@media (max-width: 520px) {
+  .path-stops li { align-items: flex-start; }
+  .path-stops li>div { flex-basis: calc(100% - 6rem); }
+  .review-stage-percent { margin-left: 1.9rem; text-align: left; }
+  .path-action { margin-left: 1.9rem; }
+  .review-draft-note { line-height: 1.5; }
+}
+
+@font-face {font-family:"Newsreader";font-style:normal;font-weight:400 600;font-display:swap;src:url("../../assets/fonts/faktencheck-preview/Newsreader[opsz,wght].ttf") format("truetype");}
+@font-face {font-family:"Source Sans 3";font-style:normal;font-weight:400 700;font-display:swap;src:url("../../assets/fonts/faktencheck-preview/SourceSans3[wght].ttf") format("truetype");}

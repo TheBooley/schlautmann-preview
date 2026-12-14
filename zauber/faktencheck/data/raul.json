@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "raul",
+  "stage": 5,
+  "totalStages": 12,
+  "path": "Pfad 3 – Mental-strukturelle Ebene",
+  "title": "Raul – Wenn Wissen verloren geht",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questions": [
+    {
+      "title": "Ich will ja! Ich weiß nur nicht, wie!",
+      "prompt": "Rauls Eltern erleben ihren Sohn als lustlos und chaotisch. Raul selbst möchte lernen, weiß aber nicht, wie er anfangen soll.",
+      "question": "Welche Überlegungen entsprechen dem Buch?",
+      "options": [
+        "Raul fehlen möglicherweise Werkzeuge zur Selbststeuerung.",
+        "Sein Verhalten belegt mangelnde Motivation.",
+        "Scham und Überforderung können hinter scheinbarer Lernunlust stehen.",
+        "Sein Wunsch zu lernen und seine Schwierigkeiten können gleichzeitig bestehen."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Raul wollte lernen. Was ihm fehlte, war das Handwerkszeug dafür. Wer nur das äußere Chaos betrachtet, übersieht möglicherweise die Anstrengung und Ratlosigkeit dahinter.",
+      "source": "Rauls Chaos auf der Spur, S. 126–127; Fachliche Learnings, S. 146."
+    },
+    {
+      "title": "Wissen, das gar nicht erst ankommt",
+      "prompt": "Raul kann viele Inhalte verstehen, wenn sie ihm erklärt werden.",
+      "question": "Welche beiden Hauptprobleme beschreibt das Buch dennoch?",
+      "options": [
+        "Eine grundlegende Einschränkung seiner Intelligenz.",
+        "Schwierigkeiten, vorhandenes Wissen unter Stress abzurufen.",
+        "Fehlende Strategien zum Aufbau von Wissen.",
+        "Fehlendes Interesse an neuen Informationen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Bei Raul ging es sowohl um den Aufbau als auch um den Abruf von Wissen. Beide Bereiche brauchten eine verlässlichere innere Struktur.",
+      "source": "Rauls Plan – die Elemente eines Lerncoachings, S. 130–131."
+    },
+    {
+      "title": "Ein Besuch in der Chefetage",
+      "prompt": "Die exekutiven Funktionen helfen uns, unser Handeln zu steuern.",
+      "question": "Welche Zuordnungen sind korrekt?",
+      "options": [
+        "Initiierung – eine Aufgabe beginnen.",
+        "Arbeitsgedächtnis – Informationen im Kopf behalten.",
+        "Kognitive Flexibilität – alternative Wege finden.",
+        "Inhibition – den Ablauf einer Aufgabe im Voraus planen."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Die Planung kümmert sich um den Ablauf. Inhibition hilft dagegen, Impulse zu hemmen und bei der Sache zu bleiben. Alle diese Funktionen gehören zu unserer mentalen Chefetage.",
+      "source": "Exekutive Funktionen bei Kindern, S. 128–129; S. 142."
+    },
+    {
+      "title": "Eine Baustelle, die noch Baustelle sein darf",
+      "prompt": "Ein Jugendlicher handelt impulsiv und hat Schwierigkeiten mit der langfristigen Planung.",
+      "question": "Was lässt sich anhand des Buches einordnen?",
+      "options": [
+        "Die exekutiven Funktionen können im Jugendalter bereits als vollständig ausgereift vorausgesetzt werden.",
+        "Solche Schwierigkeiten belegen eine klinische Aufmerksamkeitsstörung.",
+        "Der präfrontale Cortex entwickelt sich noch bis ins junge Erwachsenenalter.",
+        "Die noch reifende mentale Chefetage kann unter Druck besonders störanfällig sein."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Die Chefetage eines Jugendlichen ist noch im Aufbau. Rauls Geschichte erinnert uns daran, dass wir Entwicklungsbedingungen berücksichtigen sollten, statt bereits die Selbststeuerung eines Erwachsenen vorauszusetzen.",
+      "source": "Exekutive Funktionen bei Kindern, S. 129."
+    },
+    {
+      "title": "Wenn der Chef kurz offline ist",
+      "prompt": "Ein Kind konnte gestern eine Aufgabe erklären. Unter hohem Leistungsdruck gelingt ihm das heute nicht mehr.",
+      "question": "Welche Vorgänge beschreibt der Deep Dive zu Stress und Lernen?",
+      "options": [
+        "Die Aktivität im präfrontalen Cortex kann sinken.",
+        "Das innere Alarmsystem kann stärker in den Vordergrund treten.",
+        "Das Denken wird unter Stress grundsätzlich flexibler.",
+        "Arbeitsgedächtnis, Planung und Wissensabruf können beeinträchtigt sein."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Was von außen wie fehlendes Wissen wirkt, kann ein erschwerter Zugang zu vorhandenem Wissen sein. Unter Stress ist zudem der stabile Aufbau neuen Wissens erschwert.",
+      "source": "Deep Dive – Stress und Funktionieren, S. 129–130."
+    },
+    {
+      "title": "Ein Werkzeugkoffer statt zusätzlicher Schulstunden",
+      "prompt": "Bei Raul fiel die Entscheidung zunächst auf Lerncoaching.",
+      "question": "Was steht dabei im Mittelpunkt?",
+      "options": [
+        "Das erneute Erklären des aktuellen Schulstoffs.",
+        "Der Aufbau von Fähigkeiten zum Planen, Speichern und Abrufen von Wissen.",
+        "Die Auswahl von Lernwerkzeugen entsprechend dem individuellen Bedarf.",
+        "Das Durchlaufen sämtlicher Lerncoaching-Elemente in einer festen Reihenfolge."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Raul braucht Werkzeuge, mit denen er sein Lernen selbst gestalten kann. Der Lerncoaching-Koffer bietet verschiedene Möglichkeiten; welche davon gebraucht werden, hängt vom jeweiligen Kind ab.",
+      "source": "Rauls Plan – die Elemente eines Lerncoachings, S. 130–133, 137."
+    },
+    {
+      "title": "Wenn ein Wochenplan zum eigenen System wird",
+      "prompt": "Raul lernt, seine Woche und seinen Lernstoff zu organisieren.",
+      "question": "Welche Aspekte wurden in seiner Begleitung berücksichtigt?",
+      "options": [
+        "Sein eigenes Zeitgefühl und sein Biorhythmus.",
+        "Die Aufteilung von Lernstoff in überschaubare Portionen.",
+        "Das Setzen von Prioritäten.",
+        "Seine Bedürfnisse ebenso wie die organisatorischen Vorgaben von außen."
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Raul sollte nicht einfach einem fremden Plan folgen. Indem seine Bedürfnisse und die Anforderungen seines Umfelds berücksichtigt wurden, konnte er sich mit seinem eigenen System identifizieren.",
+      "source": "Organisation & Zeitmanagement, S. 132."
+    },
+    {
+      "title": "Wir verschlingen ja auch keine Pizza am Stück",
+      "prompt": "Ein Kind soll eine große Menge neuer Informationen lernen.",
+      "question": "Was kennzeichnet Chunking?",
+      "options": [
+        "Informationen möglichst unverändert als einen großen Block aufnehmen.",
+        "Lernstoff in logisch zusammenhängende Einheiten aufteilen.",
+        "Die einzelnen Lernportionen bewusst immer weiter vergrößern.",
+        "Die Belastung des Arbeitsgedächtnisses durch kleinere Einheiten reduzieren."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "feedback": "Wie bei einer Pizza geht es darum, gut verdauliche Portionen zu schaffen. Raul nutzte dafür sogar Bewegung, Rhythmus und seine Stimme.",
+      "source": "Lernstrategie Chunking, S. 133–134."
+    },
+    {
+      "title": "Wenn Phantasie zur Lernstärke wird",
+      "prompt": "Ein Kind übersetzt einen Lerninhalt in Bilder, Farben und Skizzen.",
+      "question": "Welche Lernstrategie steht hier im Vordergrund?",
+      "options": [
+        "Visualisieren.",
+        "Elaborieren.",
+        "Zeitmanagement.",
+        "Selbsteinschätzung."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Visualisieren bedeutet, Lerninhalte in bildhafte Darstellungen zu übersetzen. Sie können äußere Ordnung schaffen, wenn das innere Ordnungssystem noch nicht zuverlässig arbeitet.",
+      "source": "Lernstrategie Visualisieren, S. 134."
+    },
+    {
+      "title": "Mit einer Landkarte durch den Lernstoff",
+      "prompt": "Ein Kind verliert bei umfangreichem Lernstoff schnell den Überblick.",
+      "question": "Welche Maßnahmen gehören besonders zur Strategie des Strukturierens?",
+      "options": [
+        "Lernstoff zeitlich ordnen.",
+        "Informationen nach Kategorien sortieren.",
+        "Auf Zwischenschritte verzichten.",
+        "Checklisten und sichtbare Lernwege nutzen."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Eine Landkarte hilft uns, uns nicht zu verirren. Durch systematische Ordnung werden Informationen überschaubarer und das Arbeitsgedächtnis kann entlastet werden.",
+      "source": "Strukturieren – mit einer Landkarte durch den Lernstoff, S. 134–135."
+    },
+    {
+      "title": "Wissensbrücken bauen",
+      "prompt": "Raul möchte neue Informationen mit dem verbinden, was er bereits weiß.",
+      "question": "Welche Fragen unterstützen die im Buch beschriebene Elaboration?",
+      "options": [
+        "Woran erinnert mich das?",
+        "Wie kann ich den Inhalt lernen, ohne ihn mit Bekanntem zu verbinden?",
+        "Wo begegnet mir das im Alltag?",
+        "Welche anderen Themen passen dazu?"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Elaborieren verbindet vorhandenes Wissen mit neuen Informationen. Solche Wissensbrücken können den späteren Abruf erleichtern und Transferleistungen unterstützen.",
+      "source": "Elaborieren – Wissensbrücken bauen, S. 135."
+    },
+    {
+      "title": "Viele Speicherwege führen nach Rom",
+      "prompt": "Raul verbindet beim Lernen Bewegung, Sprache, Raumgefühl und Rhythmus.",
+      "question": "Was ist das Besondere an dieser Mehrkanalcodierung?",
+      "options": [
+        "Informationen werden ausschließlich über den visuellen Kanal aufgenommen.",
+        "Verschiedene Wahrnehmungs- und Verarbeitungswege werden einbezogen.",
+        "Bewegung und Klang können bei Raul Teil des Lernwegs sein.",
+        "Es können mehrere Einstiegsmöglichkeiten für das spätere Erinnern entstehen."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Raul fand einen Lernweg, bei dem mehrere Kanäle zusammenspielten. Die Mehrkanalcodierung eröffnet ihm unterschiedliche Möglichkeiten, Informationen zu verarbeiten und wiederzufinden.",
+      "source": "Mehrkanalcodierung, S. 135–137."
+    },
+    {
+      "title": "Konzentration – mehr als ein Schalter",
+      "prompt": "Raul möchte sich konzentrieren, verliert aber trotzdem den Fokus.",
+      "question": "Welche Aussagen entsprechen dem Konzentrationsmodell des Buches?",
+      "options": [
+        "Konzentration entsteht allein durch Willenskraft.",
+        "Wahrnehmung und Reizfilterung sind an Konzentration beteiligt.",
+        "Aufmerksamkeitsnetzwerke und exekutive Funktionen wirken zusammen.",
+        "Auch die Dauer und die Intensität der Aufmerksamkeit sind bedeutsam."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Konzentration entsteht aus dem Zusammenspiel verschiedener Systeme. Ein Kind kann motiviert sein und trotzdem Schwierigkeiten haben, diese Systeme gut zu koordinieren.",
+      "source": "Der On-Off-Schalter der Konzentration – ein Mythos, S. 140–141."
+    },
+    {
+      "title": "Wer macht eigentlich was im Studio?",
+      "prompt": "Erinnern Sie sich an die verschiedenen Aufgaben bei der Produktion einer Live-Sendung?",
+      "question": "Welche Zuordnungen entsprechen der Buchmetapher?",
+      "options": [
+        "Der Türsteher – Reizfilterung.",
+        "Die Lichtregie – Aufmerksamkeitsnetzwerke.",
+        "Die Regie – Aufmerksamkeitsintensität.",
+        "Die Sendezeit – Aufmerksamkeitsspanne."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Die Regie steht für die exekutiven Funktionen. Sie plant und koordiniert den Ablauf. Die Intensität der Aufmerksamkeit wird dagegen mit der Bildqualität verglichen.",
+      "source": "Konzentration – die Live-Sendung im Kopf, S. 141–142."
+    },
+    {
+      "title": "Drei Regler für den richtigen Fokus",
+      "prompt": "Die Lichttechniker im metaphorischen Studio verfügen über drei Regler.",
+      "question": "Welcher Begriff bezeichnet die Grundwachheit, also den Hauptschalter?",
+      "options": [
+        "Orienting.",
+        "Executive Attention.",
+        "Alerting.",
+        "Aufmerksamkeitsspanne."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": "Alerting steht für die Grundwachheit. Orienting richtet den Fokus auf das Wichtige, Executive Attention hilft, ihn trotz Ablenkungen stabil zu halten.",
+      "source": "Die Aufmerksamkeitsnetzwerke – die Lichtregie, S. 142."
+    },
+    {
+      "title": "Konzentrier dich gefälligst!",
+      "prompt": "Ein Kind verliert während der Hausaufgaben immer wieder den Fokus.",
+      "question": "Welche Überlegungen helfen uns im Sinne des Buches weiter?",
+      "options": [
+        "Die Aufforderung, sich zu konzentrieren, vermittelt bereits ein konkretes Lernwerkzeug.",
+        "Die Ursache kann in Reizüberflutung, Überforderung oder emotionaler Belastung liegen.",
+        "Zusätzlicher Druck kann die Konzentration weiter erschweren.",
+        "Das beobachtete Verhalten allein erklärt noch nicht seine Ursache."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Wenn das Bild flimmert, lohnt sich ein Blick hinter die Kulissen. Statt nur mehr Konzentration zu fordern, können wir nach den Bedingungen suchen, die eine gute Zusammenarbeit der Studio-Crew ermöglichen. Bei einem AD(H)S-Verdacht verweist das Buch ausdrücklich an Fachpersonal.",
+      "source": "Warum Konzentrier dich keine wirksame Regieanweisung ist, S. 143–144."
+    },
+    {
+      "title": "Mein Kopf hat jetzt Schubladen",
+      "prompt": "Raul entwickelt eigene Lernrituale, nutzt Listen und entdeckt für sich passende Strategien.",
+      "question": "Was unterstützt laut Buch seine Lernfreude und Selbstwirksamkeit?",
+      "options": [
+        "Eine realistischere Einschätzung der eigenen Fähigkeiten.",
+        "Die bewusste Wahrnehmung erreichter Ziele und Lernerfolge.",
+        "Die Forderung, möglichst genauso zu lernen wie alle anderen.",
+        "Passende mentale Werkzeuge, mit denen Raul sein Lernen selbst steuern kann."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Raul durfte lernen, seine eigene Studioregie zu übernehmen. Nicht indem er sich verbog, sondern indem er seine Stärken und passende Werkzeuge kennen und nutzen lernte.",
+      "source": "Motivation, S. 137–138; Rauls neuer Weg und Prognose, S. 144–146."
+    }
+  ]
+}
