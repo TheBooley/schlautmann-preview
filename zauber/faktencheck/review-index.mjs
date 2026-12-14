@@ -96,16 +96,16 @@ function updateOverall(stages, progress) {
   const completed = stages.filter(stage => asEntry(progress, stage.id).completed === true).length;
   const percent = Math.round(completed / stages.length * 100);
   byId("journey-percent").textContent = `${percent} %`;
-  byId("journey-count").textContent = `${completed} von ${stages.length} Faktenchecks geschafft`;
+  byId("journey-count").textContent = `${completed} von ${stages.length} Faktenchecks erfolgreich abgeschlossen`;
   const bar = byId("journey-bar");
   bar.max = stages.length;
   bar.value = completed;
   const celebration = byId("journey-celebration");
   celebration.hidden = completed === 0;
   if (completed === stages.length && completed > 0) {
-    celebration.textContent = "✧ Sie haben alle zwölf Etappen geschafft. Schön, dass Sie diesen Weg mit mir gegangen sind!";
+    celebration.textContent = "✧ Wissen, das bleibt. Ihr neuer Blick auf Kinder darf jetzt im Alltag weiterwirken.";
   } else if (percent >= 51) {
-    celebration.textContent = "✧ Mehr als die Hälfte des Weges liegt hinter Ihnen. Ihr Ziel rückt näher!";
+    celebration.textContent = "✧ Vor Ihnen liegen weitere spannende Verbindungen. Lassen Sie Ihr Wissen weiterwachsen!";
   } else {
     celebration.textContent = "✧ Ein Stück des Weges ist geschafft!";
   }
