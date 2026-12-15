@@ -8,163 +8,163 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "fbc1dc3812a1176eec92d8618712d7f4cfa774f6379e71a6bdc4f893359e0d1a",
+  "questionVersion": "29280cecbb1ebeadea3b97019fda1ba2360b60797d51d1b588f11da883f76480",
   "questions": [
     {
       "title": "Zwei Lernwege, ein Arbeitsblatt",
-      "prompt": "Mila hat die Einführung in Brüche verpasst. Nach einer anschaulichen Erklärung löst sie auch neue Aufgaben selbstständig. Bei Ben bleibt der Erfolg auf die gemeinsam besprochenen Aufgaben beschränkt. Selbst bei einfachen Mengenvergleichen ohne Brüche treten Unsicherheiten auf.",
-      "question": "Welche erste Hilfeplanung ist anhand der unterschiedlichen Beobachtungen am besten begründet?",
+      "prompt": "Mila hat die Einführung in Brüche verpasst. Nach einer anschaulichen Erklärung löst sie auch neue Aufgaben selbstständig. Ben schafft nur die Aufgaben, die vorher gemeinsam besprochen wurden. Selbst einfache Mengenvergleiche fallen ihm schwer.",
+      "question": "Welche Hilfe passt am ehesten zu Mila und Ben?",
       "options": [
-        "Bei Mila und Ben zunächst die Lernvoraussetzungen diagnostizieren und danach einen gemeinsamen Aufbau des Bruchverständnisses planen.",
-        "Bei Mila die mentale Lernorganisation aufbauen; bei Ben die vorhandenen Rechenstrategien durch mehr Wiederholung festigen.",
-        "Bei Mila zunächst die Wissenslücke bearbeiten; bei Ben die fachlichen Grundlagen genauer untersuchen und die aktuelle Wissenslücke mitberücksichtigen.",
-        "Bei Mila und Ben zunächst am Wissenspfad arbeiten; die Wahl unterschiedlicher Erklärungen ist das wichtigste Unterscheidungsmerkmal."
+        "Bei beiden werden zuerst die Lernvoraussetzungen untersucht. Danach wird gemeinsam das Bruchrechnen aufgebaut.",
+        "Mila braucht zunächst Hilfe bei ihrer Lernorganisation. Ben sollte seine Rechenstrategien häufiger üben.",
+        "Mila braucht zunächst eine Erklärung des verpassten Stoffs. Bei Ben sollten zusätzlich die grundlegenden Rechenfähigkeiten untersucht werden.",
+        "Beide brauchen zunächst Hilfe auf dem Wissenspfad. Für jedes Kind wird eine andere Erklärung gesucht."
       ],
       "correct": [
         2
       ],
-      "feedback": "Mila überträgt die Erklärung auf neue Aufgaben; bei Ben bestehen Schwierigkeiten auch unterhalb des aktuellen Stoffs. Dies begründet eine differenzierte Abklärung auf Pfad 2 neben dem Wissensbedarf auf Pfad 1. Die Angaben erlauben noch keine Diagnose.",
+      "feedback": "Mila versteht die Erklärung und überträgt sie auf neue Aufgaben. Ben hat auch bei einfacheren Anforderungen Schwierigkeiten. Deshalb lohnt sich bei ihm ein genauerer Blick auf Pfad 2, zusätzlich zum Wissenspfad. Eine Diagnose ergibt sich daraus noch nicht.",
       "source": "Pfad 1 und Pfad 2, S. 296–298."
     },
     {
       "title": "Was liegt zwischen zwei Terminen?",
-      "prompt": "Ein Junge löst Aufgaben in der Lerntherapie mit visualisierten Handlungsschritten. Eine Woche später beginnt er zu Hause bei ähnlichen Aufgaben wieder ratlos. Bei gemeinsamer Planung erinnert er sich an den Lösungsweg.",
-      "question": "Welche Untersuchungsbedingungen trennen den Aufbau fachlicher Grundlagen am besten von der selbstständigen Lernsteuerung?",
+      "prompt": "Ein Junge löst Aufgaben in der Lerntherapie mithilfe einer bildlichen Anleitung. Eine Woche später weiß er zu Hause bei ähnlichen Aufgaben nicht, wie er anfangen soll. Bei gemeinsamer Planung erinnert er sich an den Lösungsweg.",
+      "question": "Wie lässt sich herausfinden, ob ihm fachliches Wissen oder Hilfe bei der Lernsteuerung fehlt?",
       "options": [
-        "Bei gleicher fachlicher Anforderung untersuchen, welche Schritte mit einem visuellen Hinweis und welche auch ohne ihn gelingen.",
-        "Gemeinsam gelöste Aufgaben mit unveränderten Hinweisen wiederholen und die Bearbeitungszeit vergleichen.",
-        "Die zu Hause entstandenen Fehler mit einer neuen, schwierigeren Aufgabenserie in der Praxis vergleichen.",
-        "Ähnliche Aufgaben zunächst ohne Hilfe, dann mit einer abgestuften Planungshilfe bearbeiten lassen und die benötigten Hinweise beobachten."
+        "Bei gleich schwierigen Aufgaben wird beobachtet, welche Schritte mit und ohne bildliche Hilfe gelingen.",
+        "Er wiederholt gemeinsam gelöste Aufgaben mit denselben Hinweisen. Die Bearbeitungszeit wird verglichen.",
+        "Seine Fehler zu Hause werden mit den Ergebnissen schwierigerer Aufgaben in der Praxis verglichen.",
+        "Er bearbeitet ähnliche Aufgaben erst ohne Hilfe und dann mit etwas Planungshilfe. Die nötige Unterstützung wird beobachtet."
       ],
       "correct": [
         0,
         3
       ],
-      "feedback": "Ein aussagekräftiger Vergleich variiert gezielt die Planungshilfe bei vergleichbarer fachlicher Anforderung. Die Leistungsbeobachtung zeigt, welche fachlichen Schritte verfügbar sind und wo selbstständige Steuerung Unterstützung benötigt. Mehr Schwierigkeit oder identische Hilfen trennen diese Aspekte weniger gut.",
+      "feedback": "Die Aufgaben sollten ähnlich anspruchsvoll bleiben. Verändert wird die Hilfe bei der Planung. So lässt sich besser unterscheiden, was der Junge fachlich beherrscht und wo er noch Unterstützung bei der Lernsteuerung braucht.",
       "source": "Pfad 2 und Pfad 3, S. 297–299; Anna und Raul, S. 148–150."
     },
     {
       "title": "Ein Blatt bleibt leer",
-      "prompt": "Lara erklärt den Stoff mündlich und radiert aus Angst vor Fehlern wiederholt richtige Ansätze aus. Jan beginnt mehrere Aufgaben, verliert aber Zwischenschritte und Zeit. Beide geben ihre Klassenarbeit nahezu leer ab. Die Lehrkraft bietet zusätzliche Bearbeitungszeit an.",
-      "question": "Welche Hypothesen und Prüfschritte gehen über den gemeinsamen Nachteilsausgleich hinaus?",
+      "prompt": "Lara kann den Stoff mündlich erklären. In der Klassenarbeit radiert sie aus Angst vor Fehlern sogar richtige Ansätze aus. Jan beginnt mehrere Aufgaben, verliert aber den Überblick über die Zwischenschritte. Beide geben fast leere Blätter ab. Die Lehrkraft gibt ihnen künftig mehr Zeit.",
+      "question": "Was wäre neben dem Nachteilsausgleich sinnvoll?",
       "options": [
-        "Bei Lara die Ablaufplanung, bei Jan die emotionale Fehlerbewertung als erste Erklärung prüfen.",
-        "Bei beiden die zusätzliche Bearbeitungszeit variieren, um den jeweiligen Grund für das leere Blatt zu bestimmen.",
-        "Bei Lara prüfen, wie sich geringerer Bewertungsdruck auf die Nutzung vorhandener Strategien auswirkt.",
-        "Bei Jan beobachten, ob ein selbst entwickelter Start- und Ablaufplan die eigenständige Bearbeitung verbessert."
+        "Bei Lara wird zuerst die Ablaufplanung überprüft, bei Jan die Angst vor Fehlern.",
+        "Bei beiden wird die zusätzliche Zeit variiert. Daraus soll die Ursache des leeren Blattes abgeleitet werden.",
+        "Bei Lara wird beobachtet, ob weniger Bewertungsdruck ihr hilft, vorhandene Strategien zu nutzen.",
+        "Bei Jan wird erprobt, ob ein selbst entwickelter Start- und Ablaufplan ihm beim Arbeiten hilft."
       ],
       "correct": [
         2,
         3
       ],
-      "feedback": "Die zusätzliche Zeit kann beiden helfen, unterscheidet aber nicht zwischen ihren jeweiligen Barrieren. Laras Ausradieren gibt Anlass, die Wirkung von Bewertung zu untersuchen; Jans verlorene Schritte verweisen auf Lernorganisation. Beide Hypothesen bleiben überprüfbar.",
+      "feedback": "Mehr Zeit kann beide Kinder entlasten. Bei Lara fällt aber die Angst vor Fehlern auf, bei Jan der Verlust des Überblicks. Diese unterschiedlichen Beobachtungen führen zu unterschiedlichen Fragen, die sich gezielt überprüfen lassen.",
       "source": "Anna und Raul im Vergleich, S. 148–149; Pfad 3, S. 298–299."
     },
     {
       "title": "Vom Rechnen zum Fernbleiben",
-      "prompt": "Ein Kind mit bekannten Schwierigkeiten im Zahlverständnis vermeidet nach wiederholten Misserfolgen Mathematikstunden. Es entwickelt Angst vor der Schule und verpasst dadurch weitere Unterrichtsinhalte.",
-      "question": "Welche Einordnung beschreibt die Wechselwirkung der Pfade am präzisesten?",
+      "prompt": "Ein Kind hat Schwierigkeiten mit dem Zahlverständnis. Nach vielen Misserfolgen meidet es den Matheunterricht. Es entwickelt Angst vor der Schule und verpasst immer mehr Unterrichtsstoff.",
+      "question": "Wie wirken die Pfade in diesem Beispiel zusammen?",
       "options": [
-        "Die zunehmende Angst verändert die ursprüngliche Zuordnung: Aus dem neurobiologischen Förderbedarf wird ein emotionaler.",
-        "Die Angst gehört zur emotional-psychischen Betrachtung; die daraus folgenden Fehlzeiten können den Wissensbedarf vergrößern.",
-        "Die versäumten Unterrichtsinhalte gehören zum Wissenspfad; die bekannten Schwierigkeiten im Zahlverständnis zum neurobiologischen Pfad.",
-        "Das fehlende Fachwissen nach den Fehlzeiten ist der mental-strukturellen Ebene zuzuordnen, weil das Kind vorhandene Strategien nicht ausreichend nutzt."
+        "Durch die Angst wird aus dem ursprünglichen neurobiologischen Förderbedarf ein emotionaler Förderbedarf.",
+        "Die Angst gehört zu Pfad 4. Durch die Fehlzeiten können weitere Wissenslücken entstehen.",
+        "Der verpasste Stoff gehört zu Pfad 1. Die Schwierigkeiten mit dem Zahlverständnis gehören zu Pfad 2.",
+        "Der verpasste Stoff gehört zu Pfad 3, weil das Kind vorhandene Lernstrategien nicht ausreichend nutzt."
       ],
       "correct": [
         1,
         2
       ],
-      "feedback": "Wissenslücken, basale Lernvoraussetzungen und emotionale Belastung sind unterscheidbar, auch wenn sie sich gegenseitig verstärken. Die spätere Entstehung der Angst hebt den früheren Förderbedarf nicht auf. Fehlende Inhalte sind von fehlenden Lernstrategien zu unterscheiden.",
+      "feedback": "Die Schwierigkeiten im Zahlverständnis, die Angst und die Wissenslücken können einander verstärken. Die Angst ersetzt den ursprünglichen Förderbedarf nicht. Und fehlender Unterrichtsstoff ist etwas anderes als eine fehlende Lernstrategie.",
       "source": "4 Pfade und die Luft, S. 303–304; Fachliche Learnings, S. 305–306."
     },
     {
       "title": "Was sagt der Test?",
-      "prompt": "Bei einer Untersuchung des Arbeitsgedächtnisses erzielt ein Kind schwache Werte. Es war sichtbar angespannt und berichtet von wenig Schlaf. In vertrauten Situationen bewältigt es ähnliche Anforderungen besser.",
-      "question": "Welche Schlüsse sind durch diese Beobachtungen gedeckt?",
+      "prompt": "Ein Kind erzielt beim Test des Arbeitsgedächtnisses schwache Werte. Es ist sichtbar angespannt und hat wenig geschlafen. Im vertrauten Alltag gelingen ihm ähnliche Aufgaben besser.",
+      "question": "Was lässt sich aus diesen Beobachtungen ableiten?",
       "options": [
-        "Die Werte beschreiben die Leistung im standardisierten Verfahren unter den gegebenen Bedingungen.",
-        "Die beobachtete Alltagsleistung lässt sich zur rechnerischen Korrektur des standardisierten Testergebnisses nutzen.",
-        "Die Abweichung zur Alltagsleistung ist als Messwert für den Anteil emotionaler Belastung am Gesamtergebnis geeignet.",
-        "Bei der weiteren Einordnung gehören Testbedingungen, Belastung und die Ergebnisse einzelner Aufgaben zusammen."
+        "Das Testergebnis beschreibt, wie das Kind unter den gegebenen Bedingungen im Test abgeschnitten hat.",
+        "Mithilfe der besseren Alltagsleistung lässt sich der standardisierte Testwert rechnerisch korrigieren.",
+        "Der Unterschied zur Alltagsleistung zeigt, wie groß der Anteil der emotionalen Belastung am Testergebnis ist.",
+        "Bei der Auswertung sind die Testbedingungen, die Belastung und die Ergebnisse einzelner Aufgaben wichtig."
       ],
       "correct": [
         0,
         3
       ],
-      "feedback": "Testwert und Alltagsbeobachtung liefern unterschiedliche Informationen. Die Differenz ist kein Messwert für einen bestimmten Ursachenanteil. Die Fachperson prüft die Aussagekraft des Ergebnisses und bei Bedarf geeignete ergänzende Erhebungen.",
+      "feedback": "Ein Testergebnis und Alltagsbeobachtungen liefern verschiedene Informationen. Der Unterschied lässt sich nicht einfach einer bestimmten Ursache zuschreiben. Eine Fachperson muss prüfen, wie aussagekräftig die Werte sind und ob weitere Untersuchungen sinnvoll sind.",
       "source": "Eva, IQ-Deep-Dive, S. 264–266; Pfad 2 und 4, S. 297–301."
     },
     {
       "title": "Zwei Förderstunden, zwei Zustände",
-      "prompt": "Während einer Einheit gerät ein Kind beim Lesen in einen starken Alarmzustand, zittert und reagiert kaum noch auf Aufgabenhinweise. An anderen Tagen gelingt ihm das vereinbarte Training.",
-      "question": "Was hat in diesem Moment Vorrang?",
+      "prompt": "Ein Kind gerät beim Lesen in einen starken Alarmzustand. Es zittert und reagiert kaum noch auf Hinweise. An anderen Tagen gelingt ihm das vereinbarte Lesetraining.",
+      "question": "Was ist in diesem Moment am wichtigsten?",
       "options": [
-        "Das Kind mit einer Erklärung der Stressreaktion auf den nächsten Leseschritt vorbereiten.",
-        "Die Aufgabe unterbrechen, sich an der aktuellen Reaktion orientieren und Sicherheit und Handlungsfähigkeit unterstützen.",
-        "Im Gespräch nach der früheren Erfahrung suchen, die mit der aktuellen Lesesituation verbunden sein könnte.",
-        "Die Leseanforderung reduzieren und mit einer vertrauten Aufgabe einen fachlichen Erfolg anbahnen."
+        "Die Fachkraft erklärt die Stressreaktion und bereitet das Kind damit auf den nächsten Leseschritt vor.",
+        "Die Fachkraft unterbricht das Lesen und unterstützt das Kind dabei, wieder Sicherheit und Handlungsmöglichkeiten zu erleben.",
+        "Die Fachkraft sucht im Gespräch nach einem früheren Erlebnis, das mit dem Lesen verbunden sein könnte.",
+        "Die Fachkraft wechselt zu einer einfacheren Leseaufgabe, damit das Kind noch einen fachlichen Erfolg erlebt."
       ],
       "correct": [
         1
       ],
-      "feedback": "Ein akuter Alarmzustand verändert, welche Anforderungen erreichbar sind. Zunächst stehen Sicherheit und Regulation im Vordergrund. Die Situation begründet weder eine Traumadiagnose noch eine eigenständige Traumabehandlung durch eine dafür nicht qualifizierte Person.",
+      "feedback": "Wenn ein Kind stark unter Stress steht, sind nicht alle Anforderungen erreichbar. Sicherheit und Regulation haben in diesem Moment Vorrang. Daraus lässt sich weder eine Traumadiagnose ableiten noch eine Traumabehandlung ohne entsprechende Qualifikation begründen.",
       "source": "Pfad 4, S. 300–301; Fachliche Learnings, S. 306."
     },
     {
       "title": "Der gute Plan und die volle Woche",
-      "prompt": "Ein Kind erhält Nachhilfe, Lerntherapie und Lerncoaching. Es hat mehrere Übungspläne, wird zu Hause zunehmend erschöpft und erreicht gemeinsame Absprachen kaum. Die einzelnen Fachkräfte halten ihre jeweilige Hilfe für sinnvoll.",
-      "question": "Welches Vorgehen entspricht der vernetzten Hilfeplanung am besten?",
+      "prompt": "Ein Kind bekommt Nachhilfe, Lerntherapie und Lerncoaching. Zu Hause soll es mehrere Übungspläne umsetzen. Es ist zunehmend erschöpft und hält Absprachen kaum noch ein. Jede Fachkraft findet ihre eigene Maßnahme sinnvoll.",
+      "question": "Wie lassen sich die Hilfen besser miteinander verbinden?",
       "options": [
-        "Mit dem Kind und den Beteiligten Ziele, Belastung und Prioritäten abstimmen, Überschneidungen reduzieren und die Wirkung überprüfen.",
-        "Die Maßnahmen nach der Größe des aktuellen Leistungsrückstands priorisieren und für den Bereich mit dem höchsten Rückstand mehr Übungszeit reservieren.",
-        "Die bisherige Übungsmenge beibehalten, aber mit dem Kind einen gemeinsamen Plan zur besseren Organisation aller Aufgaben erstellen.",
-        "Mit jeder Fachperson ein separates Wochenziel vereinbaren und die Übungszeiten für jede Hilfe gleichmäßig reduzieren."
+        "Alle Beteiligten besprechen mit dem Kind die Ziele und seine Belastung. Sie setzen Prioritäten, vermeiden doppelte Aufgaben und überprüfen die Wirkung.",
+        "Die Fachkräfte geben dem Bereich mit dem größten Leistungsrückstand mehr Übungszeit.",
+        "Die Übungsmenge bleibt gleich. Das Kind bekommt einen gemeinsamen Plan, um alle Aufgaben besser zu organisieren.",
+        "Jede Fachkraft vereinbart ein eigenes Wochenziel und reduziert ihre Übungszeit um denselben Anteil."
       ],
       "correct": [
         0
       ],
-      "feedback": "Jede Maßnahme kann für sich sinnvoll sein und dennoch zur Überlastung beitragen. Der integrative Ansatz stimmt Ziele, Zuständigkeiten, Umfang und Wirkung aufeinander ab. Eine gleichmäßige Kürzung oder ein besserer Kalender ersetzt die Priorisierung nach individuellem Bedarf nicht.",
+      "feedback": "Auch einzeln sinnvolle Hilfen können zusammen zu viel werden. Eine vernetzte Förderplanung stimmt Ziele, Umfang und Zuständigkeiten ab. Nicht jede Maßnahme muss gleich viel Raum einnehmen. Entscheidend ist, was das Kind gerade braucht.",
       "source": "Das große Ganze, S. 293–296; Maßanzug und Vernetzung, S. 303–306."
     },
     {
       "title": "Eine neue Erklärung für einen alten Stillstand",
-      "prompt": "Ein Kind arbeitet seit Monaten mit passenden Übungen zur Rechtschreibung. In ruhiger Einzelförderung verbessert es sich, in der Klasse bleibt es stark verunsichert und schreibt kaum. Die Förderkraft überlegt, die Methode zu wechseln.",
-      "question": "Welche Informationen helfen unmittelbar, zwischen einer ungeeigneten Fördermethode und Schwierigkeiten beim Transfer zu unterscheiden?",
+      "prompt": "Ein Kind übt seit Monaten Rechtschreibung. In ruhiger Einzelförderung verbessert es sich. In der Klasse bleibt es verunsichert und schreibt kaum. Die Förderkraft überlegt, die Methode zu wechseln.",
+      "question": "Woran lässt sich erkennen, ob die Methode nicht passt oder ob der Transfer in die Schule Schwierigkeiten bereitet?",
       "options": [
-        "Welche Strategien es in der Praxis selbstständig und welche es nur mit einem Hinweis nutzt.",
-        "Welche Anforderungen und Unterstützungsbedingungen beim Schreiben in der Klasse von der Fördersituation abweichen.",
-        "Wie sich sein Gesamtprozentrang seit Förderbeginn im Verhältnis zu einem anderen Kind mit LRS verändert hat.",
-        "Wie das Kind vergleichbare Schreibanforderungen in ruhiger Einzelförderung und im Klassenkontext bearbeitet."
+        "Es wird beobachtet, welche Strategien das Kind in der Praxis mit und ohne Hinweis nutzt.",
+        "Die Anforderungen und Hilfen in der Klasse werden mit denen in der Förderung verglichen.",
+        "Der Gesamtprozentrang des Kindes wird seit Förderbeginn mit dem eines anderen Kindes mit LRS verglichen.",
+        "Das Kind bearbeitet vergleichbare Schreibaufgaben in der ruhigen Praxis und im Unterricht."
       ],
       "correct": [
         0,
         1,
         3
       ],
-      "feedback": "Hier geht es um die Verfügbarkeit einer Strategie unter verschiedenen Bedingungen. Vergleichbare Aufgaben, der Umfang der benötigten Unterstützung und die schulische Situation helfen, den Transfer gezielt zu untersuchen. Der Vergleich mit einem anderen Kind beantwortet diese Frage nicht.",
+      "feedback": "Die Frage ist, ob eine gelernte Strategie unter anderen Bedingungen verfügbar bleibt. Ähnliche Aufgaben und ein genauer Blick auf die benötigte Hilfe und den Schulalltag helfen dabei. Der Vergleich mit einem anderen Kind beantwortet diese Frage nicht.",
       "source": "Pfad 2 und 3, S. 297–299; 4 Pfade und die Luft, S. 303–304."
     },
     {
       "title": "Ein Erfolg, der sich unterschiedlich anfühlt",
-      "prompt": "Zwei Kinder erreichen beim Lesen dieselbe Verbesserung. Das eine ist stolz auf seine Fortschritte. Das andere sagt, es müsse erst so gut sein wie seine Mitschüler, damit es mit sich zufrieden sei.",
-      "question": "Welche Aussagen treffen die Rolle der „Luft“ im Vier-Pfade-Modell?",
+      "prompt": "Zwei Kinder haben sich beim Lesen gleich stark verbessert. Das eine ist stolz auf seine Fortschritte. Das andere sagt: „Erst wenn ich so gut bin wie die anderen, bin ich mit mir zufrieden.“",
+      "question": "Was zeigt dieses Beispiel über die „Luft“ im Vier-Pfade-Modell?",
       "options": [
-        "Wie ein Kind seine Person unabhängig vom Lernergebnis erlebt, beeinflusst die Erfahrung auf verschiedenen Pfaden.",
-        "Die fachliche Verbesserung betrifft bei beiden einen Lernpfad; die Selbstdeutung des Erfolgs gehört zusätzlich zur inneren Atmosphäre.",
-        "Die Luft bezeichnet im Modell den Grad der Stressregulation und ist damit eine andere Bezeichnung für Pfad 4.",
-        "Die Luft ist derjenige Förderbereich, dessen Entwicklungsstand durch die Verbesserung auf einem Lernpfad mitbestimmt wird und deshalb am Lernzuwachs ablesbar ist."
+        "Wie ein Kind sich selbst erlebt, beeinflusst seine Erfahrungen auf den verschiedenen Pfaden.",
+        "Der fachliche Fortschritt betrifft einen Lernpfad. Wie das Kind den Erfolg für sich deutet, gehört auch zur inneren Atmosphäre.",
+        "Die Luft beschreibt den Umgang mit Stress und ist ein anderer Name für Pfad 4.",
+        "Wie sich die Luft entwickelt, lässt sich an der fachlichen Verbesserung auf einem Lernpfad ablesen."
       ],
       "correct": [
         0,
         1
       ],
-      "feedback": "Die Luft steht für die Ich-Identität und das innere Klima, nicht für einen zusätzlichen Pfad oder eine bloße Stressmessung. Erfahrungen auf den Pfaden können sie mitprägen. Ein fachlicher Lernzuwachs allein sagt jedoch nicht, wie das Kind sich als Person erlebt.",
+      "feedback": "Die Luft steht für die Ich-Identität und das innere Klima. Sie ist kein weiterer Förderpfad und nicht mit Stressregulation gleichzusetzen. Lernerfolge können dieses innere Klima beeinflussen. Sie zeigen aber nicht, wie wertvoll ein Kind sich erlebt.",
       "source": "Die Luft, S. 301–303; 4 Pfade und die Luft, S. 303–304."
     },
     {
       "title": "Worte nach einem Fehler",
-      "prompt": "Ein Kind schreibt ein Wort falsch und wird still. Vier mögliche Rückmeldungen stehen zur Wahl. Die bisherigen Fehler waren in der Förderung häufig Anlass für beschämende Rückmeldungen.",
-      "question": "Welche Formulierungen richten sich auf den konkreten Lernschritt und eröffnen zugleich einen sicheren Handlungsspielraum?",
+      "prompt": "Ein Kind schreibt ein Wort falsch und wird still. Früher haben Erwachsene es wegen solcher Fehler oft beschämt.",
+      "question": "Welche Rückmeldungen helfen ihm beim nächsten Lernschritt, ohne seine Person zu bewerten?",
       "options": [
         "„Du bist ein richtig mutiges Kind. Ich traue dir diese Aufgabe ganz ohne Hilfe zu.“",
         "„An welcher Stelle bist du beim Schreiben unsicher geworden? Wir schauen sie uns gemeinsam an.“",
@@ -175,145 +175,145 @@
         1,
         3
       ],
-      "feedback": "Die ausgewählten Sätze beziehen sich auf die konkrete Aufgabe und lassen Wahlmöglichkeiten. Lob und Ermutigung können wertvoll sein; hier binden die beiden anderen Formulierungen jedoch eine Eigenschaft oder eine Erwartung an den nächsten Lernversuch, statt die Unsicherheit zu erkunden und eine passende Hilfe anzubieten.",
+      "feedback": "Die beiden passenden Sätze bleiben bei der Aufgabe. Sie lassen dem Kind Raum, seine Unsicherheit zu zeigen oder eine Strategie zu wählen. Auch gut gemeintes Lob kann eine Eigenschaft oder eine Erwartung an das Kind knüpfen. Hier geht es stattdessen um konkrete Hilfe.",
       "source": "Anna, S. 119–121; Eva, S. 275–278; Die Luft, S. 302."
     },
     {
       "title": "Eine Entlastung mit Nebenwirkung",
-      "prompt": "Eine Schülerin erlebt in einer deutlich vereinfachten Lernumgebung weniger Druck. Sie beteiligt sich wieder, äußert aber den Wunsch nach anspruchsvolleren Aufgaben. Im früheren Unterricht hatte sie wegen häufiger Überforderung kaum Gelegenheiten zum eigenständigen Arbeiten.",
-      "question": "Welche Beobachtungen und Entscheidungen helfen, Schutz und Entwicklungsspielräume auszubalancieren?",
+      "prompt": "Eine Schülerin erlebt in einer einfacheren Lernumgebung weniger Druck. Sie beteiligt sich wieder und wünscht sich schwierigere Aufgaben. Im früheren Unterricht hatte sie wegen häufiger Überforderung kaum Gelegenheit, selbstständig zu arbeiten.",
+      "question": "Wie lässt sich Sicherheit mit neuen Entwicklungsmöglichkeiten verbinden?",
       "options": [
-        "Mit der Schülerin besprechen, welche Herausforderungen sie erproben möchte und welche Unterstützung ihr dabei Sicherheit gibt.",
-        "Untersuchen, welche Anforderungen die Schülerin in der neuen Umgebung selbstständig bewältigt.",
-        "Die Schülerin mit dem früheren Anforderungsniveau konfrontieren, um ihre Belastbarkeit in der alten Umgebung zu überprüfen.",
-        "Die Entlastung als Anhaltspunkt für einen passenden Bildungsgang nutzen und anspruchsvollere Lernziele erst nach einer erneuten IQ-Testung vereinbaren."
+        "Die Fachkraft bespricht mit ihr, welche Herausforderungen sie ausprobieren möchte und welche Hilfe ihr Sicherheit gibt.",
+        "Die Fachkraft beobachtet, welche Aufgaben sie in der neuen Umgebung selbstständig bewältigt.",
+        "Die Fachkraft stellt die früheren Anforderungen wieder her, um ihre Belastbarkeit in der alten Umgebung zu testen.",
+        "Die Entlastung spricht für den passenden Bildungsgang. Neue Lernziele werden erst nach einem weiteren IQ-Test vereinbart."
       ],
       "correct": [
         0,
         1
       ],
-      "feedback": "Ein Schutzraum soll Entwicklung ermöglichen. Aussagekräftig sind konkrete Fähigkeiten, passend abgestufte Hilfen und die Ziele der Schülerin. Weder eine neue IQ-Testung noch die Wiederherstellung der früheren Überforderungsbedingungen ist eine notwendige Voraussetzung, um geeignete Herausforderungen zu erproben.",
+      "feedback": "Ein Schutzraum soll Entwicklung ermöglichen. Dabei helfen eigene Ziele, passende Aufgaben und gut dosierte Unterstützung. Die Schülerin muss weder erneut überfordert werden noch einen neuen IQ-Test abwarten, um anspruchsvollere Aufgaben ausprobieren zu dürfen.",
       "source": "Eva, S. 262–265, 274, 288–289; Maßanzug, S. 303–304."
     },
     {
       "title": "Die Strategie, die zu Hause verschwindet",
-      "prompt": "Ein Kind hat im Coaching eine Lernstrategie entwickelt und nutzt sie in der Praxis. Zu Hause kontrolliert ein Elternteil jeden Schritt, weil Fehler möglichst früh vermieden werden sollen. Das Kind wartet zunehmend auf Bestätigung.",
-      "question": "Welche Veränderung erlaubt eine besonders aussagekräftige Verlaufsbeobachtung der eigenständigen Lernsteuerung?",
+      "prompt": "Ein Kind hat im Coaching eine Lernstrategie entwickelt und nutzt sie in der Praxis. Zu Hause kontrolliert ein Elternteil jeden Schritt, um Fehler früh zu vermeiden. Das Kind wartet immer häufiger auf Bestätigung.",
+      "question": "Wie lässt sich am besten beobachten, ob das Kind die Strategie selbstständig nutzen kann?",
       "options": [
-        "Die Strategie zu Hause durch eine dort besser umsetzbare Strategie ersetzen und die Zahl richtig bearbeiteter Aufgaben vergleichen.",
-        "Mit dem Kind und dem Elternteil einen überschaubaren Abschnitt ohne ständige Kontrolle vereinbaren und Art und Umfang benötigter Hilfe beobachten.",
-        "Die Strategie zunächst in weiteren Coachingeinheiten vertiefen und anschließend den bisherigen häuslichen Ablauf wieder aufnehmen.",
-        "Den Elternteil bitten, die Hinweise zu festen Zeitpunkten zu geben, damit die Anwendung vergleichbar wird."
+        "Zu Hause wird eine andere Strategie eingeführt. Dann wird die Anzahl richtig gelöster Aufgaben verglichen.",
+        "Das Kind darf einen vereinbarten Abschnitt ohne ständige Kontrolle bearbeiten. Dabei wird beobachtet, welche Hilfe es benötigt.",
+        "Die Strategie wird im Coaching vertieft. Anschließend gilt wieder der bisherige Ablauf zu Hause.",
+        "Der Elternteil gibt die Hinweise zu festen Zeitpunkten, damit die Anwendung vergleichbar wird."
       ],
       "correct": [
         1
       ],
-      "feedback": "Der Kern der Frage ist, ob das Kind die Strategie selbstständig nutzen kann. Eine abgestufte Veränderung der Unterstützung bei ansonsten vergleichbaren Anforderungen macht diesen Aspekt beobachtbar. Eine neue Strategie oder unverändert dichte Anleitung beantwortet die Frage weniger direkt.",
+      "feedback": "Die Fachaufgabe bleibt möglichst ähnlich. Was sich verändert, ist die Menge an Hilfe. So lässt sich erkennen, welche Schritte das Kind schon selbst steuern kann. Ein Wechsel der Strategie oder gleichbleibend enge Anleitung hilft hier weniger.",
       "source": "Anna und Raul, S. 148–150; Eva, S. 279–280, 288; Pfad 3, S. 298–299."
     },
     {
       "title": "Welche Hilfe gehört wohin?",
-      "prompt": "Ein Jugendlicher berichtet über starke belastungsbezogene Symptome, möchte aber zugleich seine Schulaufgaben wieder besser organisieren. Eine Kindercoachin begleitet ihn; eine lerntherapeutische Abklärung ist ebenfalls geplant.",
-      "question": "Welche Abstimmung berücksichtigt die unterschiedlichen Zuständigkeiten und verbindet die Hilfeformen fachlich sinnvoll?",
+      "prompt": "Ein Jugendlicher berichtet über starke psychische Beschwerden nach belastenden Erlebnissen. Gleichzeitig möchte er seine Schulaufgaben besser organisieren. Eine Kindercoachin begleitet ihn. Auch eine lerntherapeutische Abklärung ist geplant.",
+      "question": "Wie lassen sich die Aufgaben der verschiedenen Fachpersonen sinnvoll verteilen?",
       "options": [
-        "Die Lerntherapie klärt die Lernvoraussetzungen; psychotherapeutische Fachpersonen beurteilen die behandlungsbedürftigen psychischen Symptome.",
-        "Die Kindercoachin klärt ihre erreichbaren Alltagsziele und unterstützt die Vermittlung in eine fachlich geeignete psychotherapeutische Abklärung.",
-        "Die Kindercoachin nimmt die belastenden Erlebnisse in ihr bisheriges Angebot auf, da der Jugendliche die Hilfe ausdrücklich wünscht.",
-        "Die psychotherapeutische Fachperson ermittelt die emotionalen Ursachen und leitet daraus auch die notwendigen fachlichen Lernübungen ab."
+        "Die Lerntherapie klärt die Lernvoraussetzungen. Psychotherapeutische Fachpersonen beurteilen die psychischen Beschwerden.",
+        "Die Kindercoachin klärt mit ihm erreichbare Alltagsziele und unterstützt ihn bei der Suche nach geeigneter psychotherapeutischer Hilfe.",
+        "Die Kindercoachin bearbeitet auch die belastenden Erlebnisse, weil der Jugendliche sich das ausdrücklich wünscht.",
+        "Die psychotherapeutische Fachperson ermittelt die emotionalen Ursachen und leitet daraus auch die fachlichen Lernübungen ab."
       ],
       "correct": [
         0,
         1
       ],
-      "feedback": "Die verschiedenen Hilfen beantworten unterschiedliche Fragen. Zustimmung allein begründet keine psychotherapeutische Behandlungsbefugnis. Der vernetzte Ansatz nutzt die jeweilige Expertise, berücksichtigt Belastbarkeit und stimmt Aufgaben ab.",
+      "feedback": "Die Fachpersonen haben unterschiedliche Aufgaben und können sich gut ergänzen. Der Wunsch nach Hilfe macht aus Coaching noch keine Psychotherapie. Die beteiligten Personen sollten ihre Ziele abstimmen und die Belastbarkeit des Jugendlichen berücksichtigen.",
       "source": "Pfad 2–4, S. 297–301; Fachliche Learnings, S. 306; Eva, S. 289."
     },
     {
       "title": "Das erste Ziel ist noch nicht das letzte",
-      "prompt": "Ein Kind mit Rechenschwierigkeiten und starker Angst beginnt wieder, sich an Aufgaben heranzutrauen. Es nutzt eine vereinbarte Pause, fragt nach Hilfe und hat einzelne fachliche Lücken geschlossen. Die Klassenarbeitsnote bleibt zunächst unverändert.",
-      "question": "Welche Verlaufsindikatoren bilden die unterschiedlichen Förderziele differenziert ab?",
+      "prompt": "Ein Kind mit Rechenschwierigkeiten und starker Angst traut sich wieder an Aufgaben heran. Es nutzt eine vereinbarte Pause, fragt nach Hilfe und hat einige fachliche Lücken geschlossen. Die Klassenarbeitsnote bleibt gleich.",
+      "question": "Woran lässt sich erkennen, welche Fortschritte das Kind gemacht hat?",
       "options": [
-        "Den fachlichen Lernfortschritt anhand der neu bewältigten Aufgaben und der noch unsicheren Grundlagen erfassen.",
-        "Die eigenständige Nutzung einer Pause und das Einfordern von Hilfe als Hinweise auf zunehmende Handlungsfähigkeit betrachten.",
-        "Die Häufigkeit der vereinbarten Pausen als Maß für den Entwicklungsstand des Zahlverständnisses verwenden.",
-        "Die Note als einen Indikator der schulischen Leistung neben konkreten Lernstandsbeobachtungen berücksichtigen."
+        "Neu bewältigte Rechenaufgaben und noch unsichere Grundlagen geben Aufschluss über den fachlichen Lernfortschritt.",
+        "Dass das Kind selbst eine Pause nutzt und um Hilfe bittet, zeigt einen größeren Handlungsspielraum.",
+        "Wie häufig das Kind die Pause nutzt, zeigt, wie gut sich sein Zahlverständnis entwickelt hat.",
+        "Die Note ist eine Information über die schulische Leistung. Sie wird neben den konkreten Lernfortschritten betrachtet."
       ],
       "correct": [
         0,
         1,
         3
       ],
-      "feedback": "Die Indikatoren haben unterschiedliche Aussagekraft. Eine Pause zeigt gegebenenfalls gelingende Regulation oder Lernsteuerung, misst aber kein Zahlverständnis. Fachliche Leistung, Handlungsspielraum und emotionales Erleben sind differenziert zu betrachten.",
+      "feedback": "Eine Pause kann ein Zeichen dafür sein, dass das Kind sich besser reguliert oder sein Lernen besser steuert. Sie misst aber kein Zahlverständnis. Fachlicher Fortschritt, selbstständiges Handeln und emotionales Erleben verdienen jeweils einen eigenen Blick.",
       "source": "Die Luft, S. 302–303; Der Wendepunkt, S. 306; Eva, S. 284–287."
     },
     {
       "title": "Wenn die Erklärung nicht mehr trägt",
-      "prompt": "Ein Kind wurde bisher wegen fehlender Lernorganisation unterstützt. Inzwischen zeigt es einen stabilen Lernplan, verliert aber bei bestimmten sprachlichen Aufgaben trotz guter Vorbereitung regelmäßig den Faden.",
-      "question": "Welche Hypothese und welcher erste Prüfschritt greifen die neuen Beobachtungen am besten auf?",
+      "prompt": "Ein Kind erhielt Hilfe bei der Lernorganisation. Inzwischen hat es einen guten Lernplan. Trotzdem verliert es bei bestimmten sprachlichen Aufgaben immer wieder den Faden, auch wenn es sich gut vorbereitet hat.",
+      "question": "Welche Vermutung und welcher nächste Schritt passen am besten zu den neuen Beobachtungen?",
       "options": [
-        "Eine Wissenslücke als Ausgangspunkt annehmen: Den aktuellen Unterrichtsstoff wiederholen und die Leistung erneut erheben.",
-        "Eine instabile Lernorganisation annehmen: Planungshilfen für alle Fächer intensivieren und die Aufgabenerledigung beobachten.",
-        "Fehlende Motivation als Ausgangspunkt annehmen: Sprachaufgaben stärker an den Interessen des Kindes ausrichten.",
-        "Zusätzlichen Förderbedarf bei bestimmten sprachlichen Anforderungen prüfen: Fehlermuster, Grundlagen und Bedingungen gezielt untersuchen."
+        "Es fehlt vermutlich Unterrichtswissen. Der aktuelle Stoff wird wiederholt und der Lernstand danach erneut geprüft.",
+        "Die Lernorganisation ist vermutlich noch nicht stabil. Die Planungshilfen werden in allen Fächern verstärkt.",
+        "Es fehlt vermutlich an Motivation. Sprachaufgaben werden stärker an den Interessen des Kindes ausgerichtet.",
+        "Es gibt möglicherweise zusätzlichen Förderbedarf bei sprachlichen Aufgaben. Fehlermuster, Grundlagen und Bedingungen werden gezielt untersucht."
       ],
       "correct": [
         3
       ],
-      "feedback": "Eine bisher wirksame Hilfe erklärt nicht zwangsläufig neu sichtbar werdende Schwierigkeiten. Die konkreten sprachlichen Anforderungen müssen zunächst differenziert betrachtet werden; die Beobachtung allein entscheidet noch nicht über Pfad 1, 2, 3 oder 4. Bewährte Hilfen können erhalten bleiben.",
+      "feedback": "Eine bisher sinnvolle Hilfe erklärt nicht jede Schwierigkeit, die später sichtbar wird. Die sprachlichen Anforderungen brauchen jetzt einen genaueren Blick. Erst dann lässt sich entscheiden, welche Pfade zusätzlich wichtig sind. Bewährte Hilfen können erhalten bleiben.",
       "source": "Wege, S. 295–296; Pfad 2 und 3, S. 297–299; Passende Hilfe, S. 306."
     },
     {
       "title": "Zwei Stimmen im eigenen Kopf",
-      "prompt": "Eine Jugendliche wird in der Schule für ihre Zuverlässigkeit gelobt. In einer Beratung berichtet sie, dass sie sich vor allem dann als wertvoll erlebt, wenn sie den Erwartungen anderer entspricht. Sie möchte eigene Entscheidungen treffen.",
-      "question": "Welche Unterscheidung hilft zu verstehen, warum mehr Lob allein hier nicht ausreicht?",
+      "prompt": "Eine Jugendliche wird in der Schule für ihre Zuverlässigkeit gelobt. In einer Beratung erzählt sie, dass sie sich vor allem dann wertvoll fühlt, wenn sie die Erwartungen anderer erfüllt. Sie möchte eigene Entscheidungen treffen.",
+      "question": "Warum reicht mehr Lob in diesem Fall nicht aus?",
       "options": [
-        "Die Häufigkeit positiven Feedbacks ist ein geeigneter Indikator für die Stabilität der Ich-Identität.",
-        "Die besondere Zuverlässigkeit der Jugendlichen zeigt, dass ihr Selbstkonzept und ihre Ich-Identität in diesem Bereich übereinstimmen.",
-        "Zuverlässigkeit gehört zu den beschriebenen Fähigkeiten und Verhaltensweisen; das Erleben des eigenen Werts ist davon zu unterscheiden.",
-        "Gelegenheiten zu eigenen Entscheidungen bei fortbestehender Zugehörigkeit eröffnen neue Selbstwirksamkeitserfahrungen."
+        "Wie oft sie positives Feedback bekommt, zeigt, wie stabil ihre Ich-Identität ist.",
+        "Ihre Zuverlässigkeit zeigt, dass ihr Selbstkonzept und ihre Ich-Identität in diesem Bereich übereinstimmen.",
+        "Zuverlässigkeit beschreibt eine Fähigkeit oder Verhaltensweise. Das Gefühl, als Mensch wertvoll zu sein, ist etwas anderes.",
+        "Eigene Entscheidungen bei weiterhin sicherer Zugehörigkeit ermöglichen neue Erfahrungen von Selbstwirksamkeit."
       ],
       "correct": [
         2,
         3
       ],
-      "feedback": "Auch positive Zuschreibungen können ein Selbstbild auf die Erfüllung einer Rolle verengen. Die Ich-Identität betrifft mehr als die Einschätzung einer Fähigkeit. Eigene Entscheidungen und verlässliche Zugehörigkeit ermöglichen Erfahrungen, die über leistungsbezogenes Lob hinausgehen.",
+      "feedback": "Auch ein positives Etikett kann das Selbstbild auf eine bestimmte Rolle begrenzen. Die Jugendliche braucht nicht nur Lob für das, was sie leistet. Eigene Entscheidungen und das Gefühl, trotzdem dazuzugehören, können ihr neue Erfahrungen ermöglichen.",
       "source": "Eva, S. 275–283; Die Luft, S. 302–303."
     },
     {
       "title": "Ihr Kind im Hinterkopf",
-      "prompt": "Denken Sie an ein Kind, dessen Verhalten Sie schon einmal vorschnell erklärt haben. Stellen Sie sich vor, Sie könnten die Situation noch einmal beobachten. Ihre persönliche Erinnerung wird weder eingegeben noch bewertet.",
-      "question": "Welche Fragen würden eine erneute Betrachtung im Sinne des Vier-Pfade-Modells eröffnen?",
+      "prompt": "Denken Sie an ein Kind, dessen Verhalten Sie schon einmal vorschnell erklärt haben. Stellen Sie sich vor, Sie könnten die Situation noch einmal beobachten. Ihre Erinnerung bleibt bei Ihnen und wird nicht bewertet.",
+      "question": "Welche Fragen helfen Ihnen dabei, das Kind mit einem neuen Blick zu betrachten?",
       "options": [
-        "Unter welchen Anforderungen und Bedingungen tritt das Verhalten auf, und wann zeigt es sich anders?",
-        "Welcher Pfad erklärt das Verhalten anhand der Ähnlichkeit mit einem Buchfall?",
-        "Welche Fähigkeiten, Erfahrungen, eigenen Ziele und Rückmeldungen des Kindes ergänzen mein Bild?",
-        "Welche Beobachtung würde meine bisherige Vermutung bestätigen oder auch infrage stellen?"
+        "Wann tritt das Verhalten auf? Unter welchen Bedingungen verhält sich das Kind anders?",
+        "Welcher Pfad erklärt das Verhalten, weil es einem Kind aus dem Buch ähnelt?",
+        "Welche Fähigkeiten, Erfahrungen, Wünsche und Rückmeldungen des Kindes ergänzen mein Bild?",
+        "Welche Beobachtung würde meine Vermutung bestätigen oder infrage stellen?"
       ],
       "correct": [
         0,
         2,
         3
       ],
-      "feedback": "Der Transfer besteht darin, Hypothesen statt Etiketten zu bilden. Unterschiede zwischen Situationen, Ausnahmen und die Perspektive des Kindes liefern Informationen. Eigene Erinnerungen dienen hier der Reflexion, nicht der Prüfung persönlicher Erfahrungen.",
+      "feedback": "Die Geschichten im Buch helfen, neue Fragen zu stellen. Sie sind keine Schablonen für andere Kinder. Beobachtungen, Ausnahmen und die Perspektive des Kindes helfen, eine Vermutung zu überprüfen. Ihre eigene Erinnerung ist dabei kein Prüfungsgegenstand.",
       "source": "Das große Ganze, S. 292–295; 4 Pfade und die Luft, S. 303–304.",
       "anchor": "../../assets/zauber/faktencheck-preview/garten.webp"
     },
     {
       "title": "Was würden Sie miteinander verbinden?",
-      "prompt": "Ein Kind hat nach längeren Fehlzeiten Wissenslücken. Eine Diagnostik zeigt Schwierigkeiten in basalen Lernvoraussetzungen, beim Arbeiten fehlt ein Plan, vor Leistungsanforderungen steigt die Angst. Es erlebt sich als wenig wertvoll, wünscht sich aber, wieder mitlernen zu können.",
-      "question": "Welcher Förderentwurf bildet das Zusammenwirken der vier Pfade und der Luft am besten ab?",
+      "prompt": "Ein Kind hat nach längeren Fehlzeiten Wissenslücken. Eine Diagnostik zeigt Schwierigkeiten bei grundlegenden Lernvoraussetzungen. Beim Arbeiten fehlt ihm ein Plan. Leistungsanforderungen machen ihm Angst. Es fühlt sich wenig wertvoll, möchte aber wieder mitlernen können.",
+      "question": "Welcher Förderplan verbindet die vier Pfade und die Luft am besten?",
       "options": [
-        "Die Hilfen für Wissen, Lernvoraussetzungen, Lernorganisation und Angst an unterschiedliche Fachpersonen verteilen und die Ich-Identität als eigenen abschließenden Förderbereich aufnehmen.",
-        "Die emotionale Belastung bearbeiten und anschließend die Ich-Identität stabilisieren. Danach die fachlichen und mental-strukturellen Hilfen entsprechend der neu gewonnenen Sicherheit auswählen.",
-        "Die fachlichen Voraussetzungen klären, erreichbare Lernschritte und Strategien aufbauen, emotionale Belastung fachgerecht berücksichtigen und bei allen Hilfen eigene Ziele, Sicherheit und Selbstdeutung einbeziehen.",
-        "Die Wissenslücken schließen und die basalen Voraussetzungen fördern. Sobald das Kind mehr fachliche Erfolge erlebt, die Lernorganisation, Angst und Selbstdeutung anhand seiner Noten neu bewerten."
+        "Die vier Förderbereiche werden auf verschiedene Fachpersonen verteilt. Die Ich-Identität wird zum Abschluss als eigener Bereich bearbeitet.",
+        "Zuerst werden die Angst und die Ich-Identität bearbeitet. Danach wird entschieden, welche fachlichen und organisatorischen Hilfen das Kind braucht.",
+        "Die Fachpersonen klären die Lernvoraussetzungen, bauen passende Lernschritte und Strategien auf und berücksichtigen die Angst. Bei allen Hilfen achten sie auf die Ziele, Sicherheit und Selbstwahrnehmung des Kindes.",
+        "Zuerst werden Wissenslücken und grundlegende Lernschwierigkeiten bearbeitet. Danach wird anhand besserer Noten entschieden, ob Lernorganisation, Angst und Selbstbild weitere Hilfe brauchen."
       ],
       "correct": [
         2
       ],
-      "feedback": "Der Maßanzug ist die individuell begründete Kombination und Gewichtung der Wege. Die Luft ist dabei der durchgehende Kontext und kein fünfter Förderbereich, der vor oder nach allen anderen abgearbeitet wird. Fachliche, organisatorische und emotionale Hilfen benötigen Abstimmung; die Priorisierung richtet sich nach Bedarf und Belastbarkeit.",
+      "feedback": "Der Maßanzug verbindet die vier Pfade passend zum einzelnen Kind. Die Luft ist dabei kein fünfter Förderbereich, der vorher oder nachher abgearbeitet wird. Die Fachpersonen stimmen ihre Hilfen ab und entscheiden gemeinsam, was das Kind zu welchem Zeitpunkt braucht.",
       "source": "4 Pfade und die Luft, S. 302–304; Fachliche Learnings, S. 305–306."
     }
   ],
-  "intro": "Sie haben viele Kinder auf ihren ganz unterschiedlichen Wegen begleitet. Jetzt darf all das zusammenkommen. In den folgenden, frei entwickelten Fallbeispielen geht es nicht darum, einem Kind möglichst schnell einen Pfad zuzuordnen. Schauen Sie darauf, welche Hinweise Sie tatsächlich haben, welche Fragen offenbleiben und wie die einzelnen Wege ineinandergreifen. Vielleicht begegnet Ihnen dabei auch ein Kind aus Ihrem eigenen Alltag. Behalten Sie es gern im Hinterkopf – seine Geschichte bleibt bei Ihnen."
+  "intro": "Sie haben viele Kinder auf ihren ganz unterschiedlichen Wegen begleitet. Jetzt darf all das zusammenkommen. Die folgenden Fallbeispiele sind frei entwickelt. Es geht nicht darum, einem Kind möglichst schnell einen Pfad zuzuordnen. Welche Hinweise haben Sie? Was wissen Sie noch nicht? Wie greifen die Wege ineinander? Vielleicht begegnet Ihnen dabei auch ein Kind aus Ihrem eigenen Alltag. Behalten Sie es gern im Hinterkopf – seine Geschichte bleibt bei Ihnen."
 }
