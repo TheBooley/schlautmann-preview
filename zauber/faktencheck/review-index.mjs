@@ -4,7 +4,7 @@ const byId = id => document.getElementById(id);
 const formatPercent = value => new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 }).format(value);
 
 function stageHref(stage) {
-  return stage.id === "delia" ? "delia.html" : `stage.html?id=${encodeURIComponent(stage.id)}`;
+  return `stage.html?id=${encodeURIComponent(stage.id)}`;
 }
 
 function pathClass(path) {
@@ -24,6 +24,16 @@ function renderStages(stages, progress) {
   const loading = byId("journey-loading");
   loading?.remove();
   container.replaceChildren();
+
+  const knowledge = document.createElement("section");
+  knowledge.className = "path-group path-knowledge";
+  const knowledgeHeading = document.createElement("h2");
+  knowledgeHeading.textContent = "Pfad 1 – Wissen";
+  const knowledgeText = document.createElement("p");
+  knowledgeText.className = "quiz-small";
+  knowledgeText.textContent = "Wissen ist die Grundlage unseres Lernens. Die Faktenchecks richten den Blick auf die Voraussetzungen, die Kindern helfen, Wissen aufzunehmen und zu nutzen. Deshalb gibt es für diesen Pfad keinen eigenen Faktencheck.";
+  knowledge.append(knowledgeHeading, knowledgeText);
+  container.append(knowledge);
 
   const groups = [];
   const groupByPath = new Map();
@@ -50,7 +60,7 @@ function renderStages(stages, progress) {
     for (const stage of group.stages) {
       const entry = asEntry(progress, stage.id);
       const completed = entry.completed === true;
-      const draft = entry.draft && typeof entry.draft === "object";
+      const draft = entry.draft?.questionVersion === stage.questionVersion;
       const best = Number.isFinite(entry.best) ? Math.min(100, Math.max(0, entry.best)) : 0;
       const href = stageHref(stage);
       const item = document.createElement("li");
@@ -67,9 +77,7 @@ function renderStages(stages, progress) {
       title.textContent = stage.title;
       const detail = document.createElement("span");
       detail.className = "quiz-small";
-      const editorialStatus = stage.id === "delia"
-        ? "Bestehende Referenz"
-        : (stage.status === "redaktioneller-entwurf" ? "Redaktioneller Entwurf" : stage.status);
+      const editorialStatus = stage.status === "redaktioneller-entwurf" ? "Redaktioneller Entwurf" : stage.status;
       detail.textContent = `${stage.questionCount} Fragen · ${editorialStatus} · ${completed ? "Geschafft!" : (draft ? "Begonnen" : "Jetzt entdecken")}`;
       description.append(title, detail);
 
@@ -118,7 +126,7 @@ async function init() {
     const response = await fetch("./data/manifest.json", { cache: "no-store", credentials: "same-origin" });
     if (!response.ok) throw new Error("Die Etappenübersicht konnte nicht geladen werden.");
     const manifest = await response.json();
-    if (manifest.schemaVersion !== 1 || manifest.totalStages !== 12 || manifest.totalQuestions !== 178
+    if (manifest.schemaVersion !== 1 || manifest.totalStages !== 12 || manifest.totalQuestions !== 139
       || !Array.isArray(manifest.stages) || manifest.stages.length !== 12) {
       throw new Error("Die Review-Dateien sind unvollständig. Bitte die Vorschau später erneut öffnen.");
     }

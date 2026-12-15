@@ -7,321 +7,214 @@
   "title": "Simon und die Minions – Wie das „Warum-Tier“ Magie freisetzt",
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
-  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "5c35f85507f393a739ab30ab9510889da12093660cd2599ce902717282cb1d0d",
   "questions": [
     {
-      "title": "Wenn Mathe nur die Spitze des Eisbergs ist",
-      "prompt": "Simon konnte manche Rechenaufgaben lösen, verweigerte sie aber in der Lerntherapie immer häufiger.",
-      "question": "Welche Überlegungen sind angesichts dieses Verlaufs sinnvoll?",
+      "title": "Ein neuer Blick auf den Auftrag",
+      "prompt": "Simon versteht einzelne Rechenaufgaben, reagiert aber zunehmend mit Wut und Rückzug. Erst im erneuten Elterngespräch erfährt die Praxis von Panikattacken, Mobbing und Schulverweigerung.",
+      "question": "Welche Entscheidungen entsprechen dem Wendepunkt seiner Geschichte?",
       "options": [
-        "Die Dyskalkulie-Diagnose erklärt zwangsläufig sämtliche Verhaltensweisen.",
-        "Die beobachteten Rechenschwierigkeiten ernst nehmen und nach weiteren Einflussfaktoren fragen.",
-        "Wut und Vermeidung auch als mögliche Schutzreaktionen betrachten.",
-        "Prüfen, unter welchen Bedingungen Simon seine vorhandenen Fähigkeiten nutzen kann."
+        "Die zusätzlichen Informationen zum Anlass nehmen, das mathematische Leistungsprofil als nächsten Schritt unter unveränderten Bedingungen erneut zu erheben.",
+        "Den erweiterten Hilfebedarf mit Eltern und zuständigen Fachpersonen klären und den bisherigen Auftrag gegebenenfalls anpassen.",
+        "Die Relevanz der schulischen und emotionalen Beobachtungen auch dann gemeinsam erkunden, wenn sie außerhalb des ursprünglichen Förderauftrags liegen.",
+        "Die früheren Befunde unter der Annahme neu bewerten, dass Simons Schwierigkeiten vor allem emotional entstanden sind."
       ],
       "correct": [
         1,
-        2,
-        3
+        2
       ],
-      "feedback": "Simons mathematische Schwierigkeiten waren real, aber nicht die ganze Geschichte. Seine Fähigkeiten waren unter Belastung teilweise nicht verfügbar. Das Buch lädt dazu ein, hinter das sichtbare Symptom zu schauen, ohne die fachlichen Schwierigkeiten zu leugnen.",
-      "source": "Simons Start und Wendepunkt, S. 215–219; Fazit, S. 246."
+      "feedback": "Die neuen Informationen verändern den Blick auf Simons Bedarf. Ein umfassenderes Bild hilft, Grenzen der bisherigen Förderung zu erkennen und geeignete Hilfe abzustimmen. Die Rechenbefunde bleiben eigenständige Informationen.",
+      "source": "Wendepunkt, S. 217–220; Fazit, S. 246."
     },
     {
-      "title": "Was wir noch nicht wussten",
-      "prompt": "Simons Eltern berichteten erst spät von Panikattacken, Mobbing und Schulverweigerung. Sie hatten sich zuvor vor allem am lerntherapeutischen Auftrag orientiert.",
-      "question": "Was lässt sich aus dieser Situation für die Zusammenarbeit lernen?",
+      "title": "Ein Raum, in dem etwas anderes möglich wird",
+      "prompt": "Simon sitzt im grünen Ohrensessel und beschäftigt sich mit seinen eigenen Bildern und Figuren, statt Rechenaufgaben zu bearbeiten.",
+      "question": "Was steht bei diesem Einstieg im Vordergrund?",
       "options": [
-        "Fachpersonen sollten aktiv nach dem Alltag und dem Erleben des Kindes fragen.",
-        "Eltern sollten wichtige emotionale und schulische Beobachtungen auch dann mitteilen dürfen, wenn deren fachliche Relevanz zunächst unklar ist.",
-        "Das Zurückhalten von Informationen beweist, dass Eltern nicht helfen wollen.",
-        "Nur Beobachtungen, die ausdrücklich im ursprünglichen Förderauftrag genannt werden, sind für die weitere Planung relevant."
+        "Ein Rahmen, in dem die spontane Spielbeteiligung als Maß für seine Bereitschaft zur späteren mathematischen Mitarbeit dient.",
+        "Ein Beziehungsrahmen, in dem Simon Sicherheit erfahren und eigenes Erleben ausdrücken darf.",
+        "Ein Rahmen, in dem die Fachperson über das freie Spiel Simons kognitive Lernvoraussetzungen erhebt.",
+        "Ein spielerischer Rahmen zum Aufbau mathematischer Grundlagen, in dem schulische Arbeitsweisen vorerst in den Hintergrund treten."
       ],
       "correct": [
-        0,
         1
       ],
-      "feedback": "Die Familie wollte dem Auftrag gerecht werden. Gerade deshalb blieb ein Teil des Bildes lange unsichtbar. Offene Kommunikation hilft, den Bedarf besser einzuschätzen und gegebenenfalls geeignete weitere Unterstützung zu organisieren.",
-      "source": "Wendepunkt: Der Blick hinter die Kulissen, S. 217–220."
-    },
-    {
-      "title": "Drei Termine ohne Zahlen",
-      "prompt": "In den ersten Stunden bei Sandra saß Simon im grünen Ohrensessel und konnte sich mit seinen inneren Minions beschäftigen.",
-      "question": "Was stand bei diesem neuen Einstieg im Vordergrund?",
-      "options": [
-        "Seine Rechenleistung unter Zeitdruck erneut zu überprüfen.",
-        "Die bisherige mathematische Diagnostik für ungültig zu erklären.",
-        "Ihm zu zeigen, dass seine Schwierigkeiten durch mehr Willenskraft verschwinden.",
-        "Beziehung, Geborgenheit und Vertrauen aufzubauen."
-      ],
-      "correct": [
-        3
-      ],
-      "feedback": "Der Sessel war ein konkreter Ort äußerer Sicherheit. Simon durfte ankommen, sich verstanden fühlen und seine innere Welt erkunden. Damit wurde ein anderer Zugang zu ihm möglich.",
+      "feedback": "Der sichere Raum eröffnet eine neue Beziehungserfahrung. Die ersten Termine waren bewusst zahlenfrei. Die Veränderung der Anforderungen ist Teil des individuell angepassten Förderwegs, keine weitere mathematische Testung.",
       "source": "In Sicherheit: Simon und seine inneren Minions, S. 221–223."
     },
     {
-      "title": "Wenn ein Mammut vor dem Matheheft steht",
-      "prompt": "Ein Kind erlebt schon beim Anblick einer Rechenaufgabe eine ausgeprägte körperliche Alarmreaktion.",
-      "question": "Welche Aussagen passen zur Mammutmetapher?",
+      "title": "Weg von und hin zu",
+      "prompt": "Eine Familie sucht Hilfe für ein Kind mit anhaltenden Panikattacken. Zugleich möchte das Kind im Alltag selbstständiger werden und wieder seinen Interessen nachgehen.",
+      "question": "Welche Aussagen greifen die im Buch erläuterte Abgrenzung von Therapie und Coaching auf?",
       "options": [
-        "Unter hoher Belastung kann der Zugriff auf vorhandenes Wissen erschwert sein.",
-        "Eine starke Alarmreaktion beweist, dass eine objektive Lebensgefahr besteht.",
-        "Auch objektiv ungefährliche Reize können aufgrund früherer Erfahrungen als bedrohlich erlebt werden.",
-        "Die Amygdala ist an der Verarbeitung von Bedrohung und der Auslösung von Schutzreaktionen beteiligt."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Die Mammutmetapher macht verständlich, dass subjektiv erlebte Gefahr körperliche und emotionale Schutzreaktionen auslösen kann. Solche Reaktionen können Lernen erschweren. Sie beweisen für sich genommen keine Traumadiagnose.",
-      "source": "Deep Dive: Mammuts in Simons Gehirn, S. 228–232."
-    },
-    {
-      "title": "Vier Wege, sich zu schützen",
-      "prompt": "Das Buch beschreibt vier Schutzmuster, die sich auch im schulischen Alltag zeigen können.",
-      "question": "Welche Zuordnungen entsprechen den Beispielen des Buches?",
-      "options": [
-        "Schreien oder aggressives Auftreten – Angriff.",
-        "Eine gefürchtete Situation verlassen – Flucht.",
-        "Ein Blackout unter Druck – Erstarrung.",
-        "Sich widerstandslos fügen und innerlich aufgeben – Unterwerfung."
+        "Die Verbindung beider Arbeitsweisen setzt eine für die jeweilige Tätigkeit geeignete Qualifikation und Berechtigung voraus.",
+        "Coaching-Elemente unterstützen etwa die Entwicklung von Ressourcen und selbst formulierten Zielen.",
+        "Die Ausrichtung auf persönliche Ziele macht die Bearbeitung einer psychischen Erkrankung zu Coaching.",
+        "Psychotherapeutische Arbeit richtet sich unter anderem auf die Behandlung belastender krankheitswertiger Symptome."
       ],
       "correct": [
         0,
         1,
-        2,
         3
       ],
-      "feedback": "Angriff, Flucht, Erstarrung und Unterwerfung sind im Buch als mögliche Schutzmuster beschrieben. Die Beispiele dienen dem Verstehen, nicht der eindeutigen diagnostischen Zuordnung eines einzelnen Verhaltens.",
-      "source": "Die vier Reaktionen unserer Amygdala, S. 229."
-    },
-    {
-      "title": "Der rote Ordner mit Ausrufezeichen",
-      "prompt": "Ein Kind gerät in Alarm, sobald es eine Situation erlebt, die es an frühere belastende Erfahrungen erinnert.",
-      "question": "Wofür steht der rote Ordner in der Metapher des Buches?",
-      "options": [
-        "Für einen Hinweis darauf, dass frühere emotional bedeutsame Erlebnisse spätere Alarmreaktionen beeinflussen können.",
-        "Für eine bewusst angelegte Liste schlechter Schulnoten.",
-        "Für einen unveränderlichen Speicher, dessen Inhalte nie neu eingeordnet werden können.",
-        "Für eine absichtliche Entscheidung des Kindes, sich unangemessen zu verhalten."
-      ],
-      "correct": [
-        0
-      ],
-      "feedback": "Der rote Ordner steht bildlich für besonders bedeutsame Erfahrungen, auf die das Gehirn schnell mit Schutz reagieren kann. Das erklärt mögliche Zusammenhänge, ohne aus einer Reaktion sicher auf ein bestimmtes früheres Ereignis zu schließen.",
-      "source": "Deep Dive: Mammuts in Simons Gehirn, S. 230–232."
-    },
-    {
-      "title": "Weg vom Schmerz – hin zu Lebensqualität",
-      "prompt": "Sandra bezeichnet ihre Verbindung therapeutischer und coachender Elemente als Trauma-Coaching.",
-      "question": "Welche Aussagen entsprechen dieser Begriffserklärung?",
-      "options": [
-        "Die Bezeichnung Coaching allein berechtigt zur Behandlung psychischer Erkrankungen.",
-        "Coaching-Elemente dienen grundsätzlich der Behandlung akuter psychischer Erkrankungen.",
-        "Die Kombination therapeutischer und coachender Arbeit setzt geeignete fachliche Qualifikation und Berechtigung voraus.",
-        "Therapeutische Arbeit kann auf die Linderung belastender Symptome ausgerichtet sein."
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "feedback": "Sandra beschreibt ihren eigenen Ansatz als Verbindung von Entlastung und ressourcenorientierter Entwicklung. Die unterschiedlichen Tätigkeitsfelder und ihre fachlichen Grenzen bleiben dabei bedeutsam. Der Name einer Methode ersetzt keine Qualifikation.",
+      "feedback": "Das Buch unterscheidet therapeutische und coachende Schwerpunkte. Sandra verwendet Trauma-Coaching als Bezeichnung für ihre qualifizierte Kombination. Entscheidend sind tatsächlicher Auftrag und Befugnis, nicht allein die Wortwahl.",
       "source": "Deep Dive: Psychotherapie, Emotionscoaching, Trauma-Coaching, S. 223–227."
     },
     {
-      "title": "Wenn das Spiel eine andere Sprache spricht",
-      "prompt": "Simon stellt im Spiel eine bedrohliche Situation nach und findet nach und nach Verbündete und neue Möglichkeiten, sie zu bewältigen.",
-      "question": "Welche Funktionen kann das Spiel in diesem therapeutischen Rahmen erfüllen?",
+      "title": "Das Mammut und der rote Ordner",
+      "prompt": "Ein Kind reagiert beim Anblick eines Aufgabenblatts körperlich angespannt, obwohl es sich in einem ruhigen Raum befindet. Eine ähnliche Aufgabe konnte es am Vortag lösen.",
+      "question": "Welche Erklärungen passen zu den beiden Metaphern?",
       "options": [
-        "In einem sicheren Rahmen neue Handlungsmöglichkeiten erproben.",
-        "Jede dargestellte Spielszene als wörtlichen Beweis für ein tatsächlich geschehenes Ereignis interpretieren.",
-        "Erleben ausdrücken, auch wenn passende Worte fehlen.",
-        "Sich als mitgestaltend und handlungsfähig erleben."
+        "Die Alarmreaktion steht möglicherweise mit früheren emotional bedeutsamen Erfahrungen in Verbindung.",
+        "Unter ausgeprägter Belastung stehen erarbeitete Fähigkeiten weniger zuverlässig zur Verfügung.",
+        "Der rote Ordner steht für die bewusste Auswahl einer Lernstrategie.",
+        "Die Amygdala bewertet im Zusammenspiel mit weiteren Hirnsystemen die Bedeutung von Reizen für mögliche Bedrohungen."
       ],
       "correct": [
         0,
-        2,
+        1,
         3
       ],
-      "feedback": "Das Spiel eröffnet einen Ausdrucksraum, in dem Kinder Erfahrungen und Gefühle darstellen und verändern können. Simon erlebte sich zunehmend als Gestalter. Spielinhalte sind dabei nicht automatisch Tatsachenberichte.",
-      "source": "Die Magie des Spiels, S. 233."
+      "feedback": "Die Metaphern beschreiben, wie emotional bedeutsame Erfahrungen und Alarmreaktionen zusammenhängen können. Die Amygdala ist Teil eines Netzwerks. Der rote Ordner ist ein Bild, kein anatomischer Speicherort. Die Beobachtung begründet keine Traumadiagnose.",
+      "source": "Mammuts in Simons Gehirn, S. 228–232."
     },
     {
-      "title": "Sicherheit spüren statt nur verstehen",
-      "prompt": "Ein Kind weiß, dass es in einem Raum sicher ist, fühlt sich körperlich jedoch weiterhin angespannt.",
-      "question": "Welche Ansätze beschreibt das Buch im Zusammenhang mit Simons körperorientierter Begleitung?",
+      "title": "Schutzreaktionen im Klassenzimmer",
+      "prompt": "Vier Kinder reagieren unter erheblichem Druck unterschiedlich: Sie werden laut, verlassen den Raum, erleben einen Blackout oder fügen sich äußerlich bei innerem Rückzug.",
+      "question": "Welche Zuordnungen entsprechen den im Buch dargestellten Schutzmustern?",
       "options": [
-        "Eine starke Belastungsreaktion sollte möglichst provoziert werden, um sie schnell loszuwerden.",
-        "Körperliche Signale können wahrgenommen und in einem sicheren fachlichen Rahmen reguliert werden.",
-        "Eine ruhige, zugewandte Bezugsperson kann Co-Regulation unterstützen.",
-        "Dieselbe Bewegungsübung ist unabhängig vom individuellen Erleben für jedes Kind geeignet."
+        "Lautes Abwehren – Angriff.",
+        "Äußerliches Sich-Fügen bei innerem Aufgeben – Unterwerfung.",
+        "Blackout – Erstarrung.",
+        "Verlassen des Raumes – Erstarrung."
       ],
       "correct": [
+        0,
         1,
         2
       ],
-      "feedback": "Bei Simon wurden körperbezogene Erfahrungen, ein sicherer Ort und Co-Regulation genutzt. Die Arbeit orientierte sich an seinem Erleben und seinen Grenzen. Belastende Situationen sollen nicht eigenständig provoziert oder nachgestellt werden.",
-      "source": "Der Körper als Schlüssel, S. 233–235."
+      "feedback": "Das Verlassen einer gefürchteten Situation wird in der Metapher als Flucht beschrieben. Angriff, Flucht, Erstarrung und Unterwerfung sind mögliche Schutzmuster. Ihre Funktion lässt sich nicht allein am sichtbaren Verhalten bestimmen.",
+      "source": "Die vier Reaktionen unserer Amygdala, S. 229."
+    },
+    {
+      "title": "Die Geschichte im Spiel",
+      "prompt": "Im fachlich begleiteten Spiel gestaltet Simon eine belastende Situation mit eigenen Figuren. Er entdeckt darin neue Handlungsmöglichkeiten.",
+      "question": "Welche Bedeutung hat das Spiel in diesem therapeutischen Rahmen?",
+      "options": [
+        "Die dargestellten Spielszenen ermöglichen die Rekonstruktion des tatsächlichen Ereignisablaufs.",
+        "Die Spielgeschichte ersetzt die ursprüngliche Erinnerung durch eine neue.",
+        "Die kindliche Ausdrucksform eröffnet Möglichkeiten, Erleben mitzuteilen, auch wenn passende Worte fehlen.",
+        "Das Erproben verschiedener Handlungsalternativen unterstützt das Erleben eigener Einflussmöglichkeiten."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Spiel eröffnet symbolische Ausdrucks- und Handlungsmöglichkeiten. Es ist kein Beweis für einen tatsächlichen Ereignisablauf. Bei belastenden Erlebnissen ist der sichere fachliche Rahmen wesentlich.",
+      "source": "Die Magie des Spiels, S. 233."
     },
     {
       "title": "Wenn das Warum-Tier eine Pause braucht",
-      "prompt": "Ein Kind ist gerade stark aufgewühlt. Eine erwachsene Person möchte sofort ergründen, warum es so reagiert.",
-      "question": "Was hat in diesem Moment nach Simons Geschichte Vorrang?",
+      "prompt": "Ein Kind ist während einer Lernaufgabe plötzlich stark aufgewühlt. Es antwortet kaum auf Fragen und findet seinen Lösungsweg nicht wieder.",
+      "question": "Welcher erste Schritt greift den Wechsel vom Warum zum Wie in Simons Geschichte auf?",
       "options": [
-        "Gemeinsam einen Weg suchen, wie es jetzt wieder mehr Sicherheit und Handlungsfähigkeit erleben kann.",
-        "Die genaue Ursache vollständig analysieren, bevor das Kind Unterstützung erhält.",
-        "Die Ursachenfrage für alle späteren Gespräche grundsätzlich ausschließen.",
-        "Das Kind zur ausführlichen Erklärung seiner Gefühle auffordern."
+        "Die Anforderungen unterbrechen und mit dem Kind erkunden, welche Orientierung und Unterstützung ihm jetzt mehr Sicherheit geben.",
+        "Mit dem Kind den vorausgehenden Lernschritt und den möglichen Auslöser besprechen, um den Grund der Reaktion zu verstehen.",
+        "Eine einfachere Rechenaufgabe als Erfolgserlebnis anbieten und danach zur ursprünglichen Aufgabe zurückkehren.",
+        "Die vertrauten Erklärungen zur Stressreaktion nutzen, um das Kind in diesem Moment kognitiv anzuleiten."
       ],
       "correct": [
         0
       ],
-      "feedback": "Das Warum bleibt wichtig. In einer akuten Alarmreaktion kann aber zunächst das Wie entscheidend sein: Wie lässt sich die Situation sicherer gestalten? Ursachen können später in einem passenden Rahmen weiter erkundet werden.",
-      "source": "Warum das Warum-Tier bei Simon mal Pause hat, S. 235–237."
+      "feedback": "Die akute Situation verlangt zunächst Sicherheit und Regulation. Die Frage nach dem Warum bleibt wertvoll, kann jedoch zu einem späteren Zeitpunkt besser bearbeitet werden. Der Wechsel zum Wie ermöglicht unmittelbare Unterstützung.",
+      "source": "Der Körper als Schlüssel, S. 233–235; Warum das Warum-Tier Pause hat, S. 235–237."
     },
     {
-      "title": "Minions, Rohre und Datenautobahnen",
-      "prompt": "Simon beschreibt seine inneren Vorgänge mit Figuren und Bildern, die er selbst aus seiner Lebenswelt kennt.",
-      "question": "Was ist an dieser Vorgehensweise besonders bedeutsam?",
+      "title": "Sicherheit erleben und verstehen",
+      "prompt": "Simon kann erklären, weshalb sein Körper auf Mathe mit Alarm reagiert. Dennoch erlebt er in bestimmten Situationen Anspannung. Im sicheren Rahmen lernt er, seine Körperreaktionen wahrzunehmen.",
+      "question": "Welche Aussagen verbinden die unterschiedlichen Ebenen seiner Begleitung?",
       "options": [
-        "Kindgerechte Bilder können die fachliche Abklärung grundsätzlich ersetzen.",
-        "Die Bilder machen schwer beschreibbare innere Vorgänge besprechbar.",
-        "Die Bilder stellen die anatomische Funktionsweise seines Gehirns exakt dar.",
-        "Sie greifen Simons eigene Interessen und Vorstellungen auf."
+        "Die emotionale Sicherheit anhand der Qualität der rationalen Erklärung der eigenen Reaktionen erfassen.",
+        "Beziehung, Körpersignale und individuell passende Aktivitäten spielen in der beschriebenen körperorientierten Begleitung eine Rolle.",
+        "Ein besseres Verständnis der Reaktion und eine spürbare Sicherheitserfahrung sind unterscheidbare Entwicklungsziele.",
+        "Das Verstehen der Funktion der Amygdala als Maß für die Fähigkeit zur Regulation heranziehen."
       ],
       "correct": [
-        1,
-        3
-      ],
-      "feedback": "Die Metaphern waren keine anatomischen Beschreibungen, sondern Simons eigene verständliche Bilder. Sie erleichterten den Zugang zu seinem Erleben und ermöglichten, über mögliche Veränderungen zu sprechen.",
-      "source": "In Sicherheit, S. 221–222; Simon und die Hypnotherapie, S. 237–238."
-    },
-    {
-      "title": "Hypnose – was geschieht mit der eigenen Kontrolle?",
-      "prompt": "Ein Elternteil befürchtet, dass sein Kind in einer therapeutischen Hypnose bewusstlos wird und dem Gegenüber ausgeliefert ist.",
-      "question": "Welche Aussagen entsprechen der Aufklärung im Buch?",
-      "options": [
-        "Zustimmung und Kooperation sind für die therapeutische Arbeit wesentlich.",
-        "Hypnose ist zwangsläufig mit Bewusstlosigkeit verbunden.",
-        "Das Kind darf Grenzen setzen und entscheiden, was es mitteilen möchte.",
-        "Hypnose bedeutet nicht automatisch, die eigene Kontrolle abzugeben."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Hypnose wird im Buch als kooperative Methode beschrieben, nicht als erzwungene Fremdsteuerung. Ein sicherer Rahmen, geeignete Qualifikation und freiwillige Mitwirkung sind wichtig. Individuelles Erleben und Wirkung können unterschiedlich sein.",
-      "source": "Deep Dive: Hypnotherapie – ein FAQ, S. 238–242."
-    },
-    {
-      "title": "Ein Teil von mir hat Angst",
-      "prompt": "Simon lernt, seine Angst vor Mathematik als Erleben eines inneren Anteils zu beschreiben, statt sich insgesamt als schlecht in Mathe zu definieren.",
-      "question": "Was kann diese Unterscheidung ermöglichen?",
-      "options": [
-        "Alle unangenehmen Anteile als unerwünscht abspalten oder beseitigen.",
-        "Die Angst wahrnehmen, ohne die gesamte Person mit ihr gleichzusetzen.",
-        "Auch andere Bedürfnisse, Stärken und Ressourcen im eigenen Erleben entdecken.",
-        "Die schützende Absicht innerer Anteile besser verstehen."
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "feedback": "Die Ego-State-Arbeit nutzt das Bild innerer Anteile, um unterschiedliche Bedürfnisse und Gefühle zugänglich zu machen. Simon konnte sich als mehr als seine Schwierigkeiten erleben und nach einer besseren Zusammenarbeit der Anteile suchen.",
-      "source": "Simon und die Ego-State-Therapie, S. 242–244."
-    },
-    {
-      "title": "Geheimwerkzeuge für die Minions",
-      "prompt": "Simon übt spielerisch, Gefühle zu benennen und in schwierigen Situationen anders zu reagieren.",
-      "question": "Welche Ziele passen zu diesem Teil seiner Begleitung?",
-      "options": [
-        "Alternative Handlungsweisen entwickeln.",
-        "Verlangen, dass er nie wieder Wut oder Angst empfindet.",
-        "Erleben, dass er selbst etwas zur Regulation beitragen kann.",
-        "Vorhandene Stärken und eigene Handlungsmöglichkeiten entdecken."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Die Geheimwerkzeuge stehen für Selbstwirksamkeit und neue Handlungsmöglichkeiten. Auch kognitive und verhaltenstherapeutische Elemente gehörten zu Simons Begleitung. Gefühle sollen nicht verboten werden; der Umgang mit ihnen kann sich verändern.",
-      "source": "Simon und sein Pfiff, S. 245; Fachliche Learnings, S. 252."
-    },
-    {
-      "title": "Erst regulieren oder erst rechnen?",
-      "prompt": "Simon kann eine Aufgabe an ruhigen Tagen bewältigen, verliert aber unter starkem Stress den Zugang zu seinem Wissen.",
-      "question": "Welche Folgerungen sind für die Förderung sinnvoll?",
-      "options": [
-        "Neue Sicherheitserfahrungen und geeignete Lernangebote können sich ergänzen.",
-        "Lernanforderungen sollten unabhängig von der aktuellen Belastbarkeit unverändert bleiben.",
-        "Fachliche Förderung ist grundsätzlich unnötig, sobald eine emotionale Belastung erkennbar ist.",
-        "Emotionale Regulation kann den Zugang zu vorhandenen Fähigkeiten verbessern."
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "feedback": "Simons Verlauf zeigt, dass eine Entlastung emotionaler Blockaden schulisches Lernen unterstützen kann. Das ersetzt nicht grundsätzlich fachliche Förderung. Die einzelnen Schritte richten sich nach dem tatsächlichen Bedarf.",
-      "source": "Fazit, S. 245–247; Fachliche Learnings, S. 252."
-    },
-    {
-      "title": "Eine neue Schule – neue Möglichkeiten",
-      "prompt": "Simon wechselt die Schule und erlebt eine verständnisvollere Lehrkraft.",
-      "question": "Welche Aussagen lassen sich aus seinem Verlauf ableiten?",
-      "options": [
-        "Die Beziehung zur Lehrkraft kann Sicherheit und Lernbereitschaft beeinflussen.",
-        "Eine Verbesserung der äußeren Bedingungen kann die weitere innere Entwicklung unterstützen.",
-        "Ein veränderter schulischer Kontext kann bisherige Auslöser von Angst reduzieren.",
-        "Jedes Kind mit Schulangst braucht zwingend einen Schulwechsel."
-      ],
-      "correct": [
-        0,
         1,
         2
       ],
-      "feedback": "Der Schulwechsel war für Simon ein wichtiger Teil der Veränderung. Entscheidend waren die neuen Beziehungserfahrungen und die größere Sicherheit. Ein Wechsel ist keine pauschale Lösung für jedes Kind.",
-      "source": "Simon und die Ego-State-Therapie, S. 244–245; Prognose, S. 248–249."
+      "feedback": "Die körperorientierte Begleitung und die verständliche Erklärung der eigenen Reaktion ergänzen sich. In Simons Geschichte werden körperliche Sicherheit, eigene Handlungsmöglichkeiten und später auch die kognitive Reflexion berücksichtigt.",
+      "source": "Der Körper als Schlüssel, S. 233–235; Simon und sein Pfiff, S. 245."
     },
     {
-      "title": "Worte, die Türen öffnen",
-      "prompt": "Simon reagiert positiver auf das Wort Training als auf Therapie, weil er Training mit Sport verbindet.",
-      "question": "Welche Schlüsse entsprechen dem sprachbewussten Vorgehen im Buch?",
+      "title": "Die eigenen Bilder und die eigene Entscheidung",
+      "prompt": "Ein Kind interessiert sich für seine inneren Bilder. Die Eltern möchten wissen, was bei einer fachlich angeleiteten Hypnose geschieht und welche Rolle das Kind dabei hat.",
+      "question": "Welche Aussagen entsprechen der Aufklärung im Buch?",
       "options": [
-        "Durch Umbenennen einer Therapie in Coaching entfallen die fachlichen Anforderungen.",
-        "Eine passendere Bezeichnung kann helfen, Scham oder Vorbehalte zu verringern.",
-        "Die Sprache kann beeinflussen, wie ein Kind die Hilfe und sich selbst erlebt.",
-        "Die Wortwahl sollte an den Bedeutungen und Erfahrungen des Kindes anknüpfen."
+        "Die Möglichkeit, eigene Grenzen zu setzen, ist auf leichte Trance beschränkt.",
+        "Das Kind darf selbst bestimmen, welche persönlichen Inhalte es mitteilt.",
+        "Konzentrierte Aufmerksamkeit und das bewusste Wahrnehmen der Umgebung sind mit hypnotischem Erleben vereinbar.",
+        "Hypnose beruht in diesem Rahmen auf Zusammenarbeit und Zustimmung."
       ],
       "correct": [
         1,
         2,
         3
       ],
-      "feedback": "Worte können mit sehr persönlichen Bedeutungen verbunden sein. Bei Simon erleichterte eine vertraute Sprache den Zugang zur Hilfe. Fachliche Transparenz und Zuständigkeit bleiben unabhängig von der Wortwahl bestehen.",
-      "source": "Deep Dive: Psychotherapie, Emotionscoaching, Trauma-Coaching, S. 223–224; Fachliche Learnings, S. 252–253."
+      "feedback": "Hypnotisches Erleben wird im Buch von Bewusstlosigkeit und Kontrollabgabe unterschieden. Zustimmung und die Achtung von Grenzen gehören zur verantwortungsvollen Arbeit. Die Methode erfordert eine geeignete Qualifikation; individuelle Reaktionen unterscheiden sich.",
+      "source": "Deep Dive: Hypnotherapie – ein FAQ, S. 238–242."
     },
     {
-      "title": "Wenn der Zauber wiederkommt",
-      "prompt": "Simon fühlt sich in der Schule sicherer, beteiligt sich mehr und entwickelt wieder Freude an Mathematik. Weitere fachliche Empfehlungen bleiben bestehen.",
-      "question": "Welche Haltung fasst seinen Weg am besten zusammen?",
+      "title": "Viele Anteile, eine Person",
+      "prompt": "Simon beschreibt einen Minion, der bei Mathe Angst hat, und einen anderen, der sich für spannende Aufgaben interessiert.",
+      "question": "Welche Deutung entspricht dem Ego-State-Gedanken im Buch am besten?",
       "options": [
-        "Das Kind als ganzen Menschen wahrnehmen und Unterstützung an seinen individuellen Entwicklungsmöglichkeiten ausrichten.",
-        "Eine einzelne Methode erklärt den gesamten Erfolg und sollte bei jedem vergleichbaren Kind angewendet werden.",
-        "Die ursprünglichen Rechenschwierigkeiten rückblickend grundsätzlich als eingebildet bewerten.",
-        "Fachliche Schwierigkeiten, emotionale Belastungen, Beziehungen und schulische Bedingungen gemeinsam betrachten."
+        "Die Anteile sind ein Modell, mit dessen Hilfe unterschiedliche Bedürfnisse, Schutzfunktionen und Ressourcen verstanden werden können.",
+        "Die Anteile sind ein diagnostisches Modell, das verschiedene Persönlichkeiten eines Kindes voneinander unterscheidet.",
+        "Die Zusammenarbeit wird gefördert, indem die Anteile ihre unterschiedlichen Bedürfnisse zugunsten eines gemeinsamen Verhaltens aufgeben.",
+        "Die Anteile werden nach ihren günstigen oder ungünstigen Wirkungen unterschieden, mit dem Ziel, die belastenden durch stärkende zu ersetzen."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Die Teilearbeit betrachtet unterschiedliche innere Erfahrungen und Bedürfnisse. Im Buch geht es darum, ihre Funktionen zu verstehen und ein konstruktiveres Zusammenwirken zu ermöglichen. Die Person ist mehr als ein einzelner Anteil oder ein Lernproblem.",
+      "source": "Simon und die Ego-State-Therapie, S. 242–244."
+    },
+    {
+      "title": "Geheimwerkzeuge für den Alltag",
+      "prompt": "Simon erkennt zunehmend, wann er wütend oder ängstlich wird. In ruhigeren Momenten bespricht und erprobt er andere Reaktionsmöglichkeiten.",
+      "question": "Welche Ziele verbinden die Teilearbeit mit den kognitiv-verhaltenstherapeutischen und spielerischen Elementen seiner Begleitung?",
+      "options": [
+        "Die erprobten Reaktionen als einheitliches Verhaltensschema festlegen, das Simon bei unterschiedlichen Gefühlen anwendet.",
+        "An konkreten Situationen alternative Handlungen ausprobieren und deren Nutzen reflektieren.",
+        "Ein Verständnis der eigenen Signale und der dazugehörigen Bedürfnisse entwickeln.",
+        "Den Erfolg anhand der Verringerung der Häufigkeit unangenehmer Gefühle beurteilen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Simon lernt, Gefühle zu verstehen, zu regulieren und eigene Handlungsmöglichkeiten zu entwickeln. Die Gefühle selbst sind dabei nicht das zu beseitigende Problem. Die kognitiven und spielerischen Elemente unterstützen Selbststeuerung und Selbstakzeptanz.",
+      "source": "Simon und die Ego-State-Therapie, S. 244–245; Fachliche Learnings, S. 252."
+    },
+    {
+      "title": "Ein Erfolg mit mehreren Wurzeln",
+      "prompt": "Nach veränderter therapeutischer Begleitung und einem Schulwechsel beteiligt Simon sich stärker am Unterricht. Seine mathematischen Leistungen verbessern sich. Die Familie erhält weitere Förderempfehlungen.",
+      "question": "Welche Folgerungen berücksichtigt die Gesamtdarstellung seines Verlaufs?",
+      "options": [
+        "Die verbleibenden fachlichen Förderziele sind anhand seines aktuellen Entwicklungsstands zu betrachten.",
+        "Aus dem gemeinsamen zeitlichen Verlauf der Maßnahmen den Anteil der einzelnen therapeutischen Methode an der Verbesserung bestimmen.",
+        "Die veränderte schulische Beziehung und die höhere emotionale Sicherheit gehören zu den Bedingungen, unter denen seine Fähigkeiten verfügbarer werden.",
+        "Die Veränderung der schulischen Noten als Maß für die Entwicklung der numerischen Lernvoraussetzungen verwenden."
       ],
       "correct": [
         0,
-        3
+        2
       ],
-      "feedback": "Simons Entwicklung entstand im Zusammenspiel mehrerer Veränderungen. Das Buch ermutigt, hinter Symptome zu schauen und passende Hilfe gemeinsam zu gestalten. Sein Verlauf ist ein Fallbeispiel, keine Erfolgsgarantie für andere Kinder.",
-      "source": "Fazit und Prognose, S. 245–250; Faktencheck, S. 322–324."
+      "feedback": "Simons Verlauf zeigt das Zusammenspiel mehrerer Hilfen und veränderter Bedingungen. Er erlaubt keine eindeutige Zuschreibung des Erfolgs zu einer Methode. Der weitere fachliche Bedarf bleibt ein eigenes Thema.",
+      "source": "Fazit und Prognose, S. 245–250; Fachliche Learnings, S. 251–253."
     }
   ],
-  "intro": "Erinnern Sie sich an Simons Mammut und an die Minions, die in seiner inneren Welt manchmal ganz schön durcheinanderwirbelten?\n\nSeine Geschichte lädt uns ein, hinter das sichtbare Problem zu schauen. Manchmal braucht ein Kind andere Unterstützung, als es seine schulischen Schwierigkeiten zunächst vermuten lassen.\n\nUnser Warum-Tier darf uns dabei begleiten. Aber vielleicht erinnern Sie sich auch an den Moment, in dem es eine kleine Pause brauchte. Schauen wir gemeinsam, warum – und wie."
+  "intro": "Bei Simon wartet ein Mammut vor dem Matheheft. Und ein paar Minions bringen seine innere Welt gehörig durcheinander. Seine Geschichte zeigt uns, wie bedeutsam die Frage nach dem Warum ist – und wann uns eine andere Frage weiterbringt. Kommen Sie mit in Simons Welt."
 }

@@ -7,287 +7,216 @@
   "title": "Eva – Das „Ich“ in der falschen Schublade",
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
-  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "a2efe69be94472e49c57a33ac754b5260ea0b32705bb219a5158f4b9d848557a",
   "questions": [
     {
-      "title": "Wenn eine Schublade zu klein wird",
-      "prompt": "Ein junger Mensch hat im Laufe seiner Schulzeit mehrere Diagnosen erhalten und wird zunehmend auf seine Einschränkungen reduziert.",
-      "question": "Welche Schlussfolgerungen sind berechtigt?",
+      "title": "Eine Zahl und ihre Geschichte",
+      "prompt": "Eine 17-Jährige erzielt einen niedrigen IQ-Gesamtwert. Im Bericht fallen starke Unterschiede zwischen den Untertests auf. Im Alltag organisiert sie vertraute Aufgaben selbstständig, bei Zeitdruck gerät sie ins Stocken.",
+      "question": "Welche Konsequenzen entsprechen der differenzierten Betrachtung im Eva-Kapitel?",
       "options": [
-        "Diagnosen können hilfreiche Hinweise auf Unterstützungsbedarf geben.",
-        "Mehrere Diagnosen ergeben zusammen eine vollständige Beschreibung der Persönlichkeit.",
-        "Auch gut gemeinte Einordnungen können Entwicklungsmöglichkeiten begrenzen.",
-        "Eine bisherige Einordnung darf bei neuen Erkenntnissen hinterfragt werden."
+        "Die günstigsten Untertestwerte zur Schätzung des allgemeinen Intelligenzniveaus verwenden.",
+        "Den Gesamtwert durch den Mittelwert der im Alltag beobachteten Fähigkeiten ersetzen.",
+        "Unterschiede zwischen den Teilfunktionen und die Testbedingungen für die Förderplanung auswerten.",
+        "Alltagskompetenzen zusätzlich zum Testprofil erfassen und bei der Planung berücksichtigen."
       ],
       "correct": [
-        0,
         2,
         3
       ],
-      "feedback": "Diagnosen können Orientierung geben. Problematisch wird es, wenn aus einzelnen Befunden ein Urteil über die gesamte Person und ihre Zukunft entsteht. Auch verantwortungsvoll getroffene Entscheidungen dürfen später überprüft werden.",
-      "source": "Evas Weg – und ihr System, S. 262–263; Fachliche Learnings, S. 288."
+      "feedback": "Ein standardisierter Test beschreibt Leistungen unter bestimmten Bedingungen. Teilfunktionen, Belastung und Alltagskompetenzen liefern unterschiedliche Informationen. Alltagseindrücke ersetzen keinen normierten Wert, und einzelne starke Untertests erlauben keinen neuen Gesamtwert.",
+      "source": "IQ-Deep-Dive, S. 263–267; Fachliche Learnings, S. 288."
     },
     {
-      "title": "Was verrät uns eigentlich ein IQ-Test?",
-      "prompt": "Ein standardisierter Intelligenztest liefert einen Gesamtwert und Ergebnisse einzelner Leistungsbereiche.",
-      "question": "Was erfasst er unmittelbar?",
+      "title": "Schutzraum oder Entwicklungsraum?",
+      "prompt": "Ein Schulwechsel reduziert die Überforderung einer Jugendlichen. In der neuen Umgebung werden ihr jedoch über längere Zeit Aufgaben und Entscheidungen abgenommen, die sie mit abgestufter Unterstützung bewältigen würde.",
+      "question": "Welche Aspekte sind für die weitere Planung besonders bedeutsam?",
       "options": [
-        "Die langfristig erreichbare Selbstständigkeit.",
-        "Bestimmte kognitive Leistungen unter standardisierten Bedingungen.",
-        "Den Wert und die Würde eines Menschen.",
-        "Die persönliche Identität des getesteten Menschen."
-      ],
-      "correct": [
-        1
-      ],
-      "feedback": "Intelligenztests erfassen bestimmte kognitive Leistungen, etwa Schlussfolgern oder Arbeitsgedächtnis. Sie können wichtige diagnostische Hinweise liefern, sind aber weder ein Persönlichkeitsprofil noch eine abschließende Prognose.",
-      "source": "Deep Dive: IQ – genug für den eigenen Zauber?, S. 263–265."
-    },
-    {
-      "title": "Ein Ergebnis ist noch kein Lebensentwurf",
-      "prompt": "Eine junge Erwachsene erzielt einen niedrigen IQ-Testwert. Über ihre Fähigkeiten im Alltag ist bislang wenig bekannt.",
-      "question": "Was sollte bei der weiteren Einordnung berücksichtigt werden?",
-      "options": [
-        "Ihre tatsächlichen Fähigkeiten und ihr Unterstützungsbedarf im Alltag.",
-        "Dass der Testwert allein den künftigen Grad ihrer Selbstständigkeit festlegt.",
-        "Mögliche Einflüsse von Angst, Stress oder erschwerten Testbedingungen.",
-        "Dass sich Menschen mit kognitiven Einschränkungen ebenfalls weiterentwickeln können."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Ein Testwert gehört in einen größeren diagnostischen Zusammenhang. Insbesondere alltagspraktische Fähigkeiten und die individuellen Bedingungen sind wichtig. Ein niedriger Wert begründet für sich allein keine abschließende Aussage über Selbstständigkeit oder Entwicklungsmöglichkeiten.",
-      "source": "Deep Dive: IQ, S. 264–265; Fachliche Learnings, S. 288; Faktencheck, S. 326–328."
-    },
-    {
-      "title": "Hilfe oder Festschreibung?",
-      "prompt": "Eine Jugendliche erhält wegen ihrer Schwierigkeiten einen vereinfachten Lernauftrag.",
-      "question": "Was unterscheidet hilfreiche Unterstützung von einer entwicklungsbegrenzenden Zuschreibung?",
-      "options": [
-        "Hilfreiche Unterstützung orientiert sich am tatsächlichen Bedarf und bleibt überprüfbar.",
-        "Unterstützung kann Wahlmöglichkeiten und eigene Handlungsspielräume erhalten.",
-        "Eine einmal gewählte Vereinfachung sollte unabhängig von Fortschritten beibehalten werden.",
-        "Wer Entwicklung ermöglichen möchte, verzichtet grundsätzlich auf Diagnostik."
+        "Die Entlastung durch den Schulwechsel und die kognitiven Fähigkeiten getrennt betrachten.",
+        "Passende Aufgaben mit abgestufter Unterstützung und eigenen Entscheidungsmöglichkeiten erproben.",
+        "Die veränderten Anforderungen als Ursache eines niedrigeren Intelligenzniveaus verstehen.",
+        "Die Entlastung als Bestätigung des fachlich niedrigeren Anforderungsniveaus werten."
       ],
       "correct": [
         0,
         1
       ],
-      "feedback": "Passende Hilfen können Entwicklung eröffnen. Entscheidend ist, dass sie auf beobachteten Bedürfnissen beruhen und sich mit dem Menschen verändern dürfen. Diagnostik und Zutrauen schließen sich nicht aus.",
-      "source": "Evas Weg – und ihr System, S. 262–263; Fachliche Learnings, S. 288."
+      "feedback": "Eva suchte Schutz. Dass weniger Druck entlastet, beantwortet nicht die Frage, welche Anforderungen jemand bewältigen kann. Förderbedarf und Entwicklungsmöglichkeiten sind anhand konkreter Fähigkeiten und eigener Ziele zu betrachten.",
+      "source": "Evas Weg, S. 262–263, 274; Fachliche Learnings, S. 288."
     },
     {
-      "title": "Vier Begriffe, vier innere Fragen",
-      "prompt": "Im Buch werden Selbstwert, Selbstbewusstsein, Selbstkonzept und Ich-Identität voneinander unterschieden.",
-      "question": "Welche Zuordnungen entsprechen dieser Begriffsklärung?",
+      "title": "Vom fremden Blick zum eigenen Bild",
+      "prompt": "Eine Lehrkraft hält einen Schüler für wenig belastbar. Sie lässt ihn seltener anspruchsvolle Aufgaben übernehmen und hilft sehr früh. Der Schüler erklärt schließlich: „Für solche Aufgaben bin ich eben nicht der Richtige.“",
+      "question": "Welche Schritte bilden den im Buch beschriebenen Zusammenhang zwischen Rosenthal-Effekt und Ich-Identität ab?",
       "options": [
-        "Selbstwert: Wie wertvoll erlebe ich mich?",
-        "Selbstbewusstsein: Wie sicher trete ich auf?",
-        "Selbstkonzept: Was denke ich über meine Eigenschaften und Fähigkeiten?",
-        "Ich-Identität: Wer bin ich – auch jenseits meiner Leistungen?"
+        "Die Selbstaussage des Schülers bildet die Kompetenz ab, die der Erwartung der Lehrkraft zugrunde lag.",
+        "Die Erwartung der Lehrkraft beeinflusst die Gelegenheiten, sich an anspruchsvollen Aufgaben zu erproben.",
+        "Wiederkehrende Erfahrungen beeinflussen, welche Möglichkeiten der Schüler sich selbst zutraut.",
+        "Aus einer Fremdzuschreibung entwickelt sich eine Überzeugung über die eigene Person."
       ],
       "correct": [
-        0,
         1,
         2,
         3
       ],
-      "feedback": "Die vier Begriffe sind miteinander verbunden, aber nicht deckungsgleich. In der Begriffsklärung des Buches beschreibt Ich-Identität das grundlegende Erleben innerer Stimmigkeit und Kontinuität.",
-      "source": "Begriffsklärung: von Selbstwert bis Ich-Identität, S. 277–278."
+      "feedback": "Erwartungen wirken unter anderem über veränderte Gelegenheiten, Geduld und Rückmeldungen. Durch wiederkehrende Erfahrungen werden Fremdzuschreibungen unter Umständen verinnerlicht. Das Buch unterscheidet den beobachtbaren Erwartungseffekt von seiner langfristigen Bedeutung für die Identität.",
+      "source": "Rosenthal-Effekt, S. 267–268, 282; Introjekte, S. 274–275."
     },
     {
-      "title": "Ein Fehler oder ein fehlerhafter Mensch?",
-      "prompt": "Zwei Kinder schreiben eine schlechte Arbeit. Eines denkt: Ich habe etwas falsch gemacht. Das andere erlebt den Misserfolg als Urteil über sich selbst.",
-      "question": "Welche Unterscheidung ist hier besonders wichtig?",
+      "title": "Vier innere Fragen",
+      "prompt": "Eine Jugendliche beschreibt vier Erfahrungen: Sie hält sich für sprachbegabt; sie fühlt sich nach Kritik weniger wertvoll; sie spricht vor der Gruppe souverän; sie erlebt sich auch bei Veränderungen als dieselbe Person.",
+      "question": "Welche Zuordnungen folgen der Begriffsklärung des Buches?",
       "options": [
-        "Eine schlechte Note ist bei beiden Kindern ein Beleg für eine fragile Identität.",
-        "Eine stabile Ich-Identität verhindert schulische Enttäuschungen.",
-        "Ein konkreter Misserfolg kann vom grundsätzlichen Erleben der eigenen Person unterschieden werden.",
-        "Wer enttäuscht ist, verfügt noch nicht über Selbstbewusstsein."
-      ],
-      "correct": [
-        2
-      ],
-      "feedback": "Ein Mensch kann scheitern, enttäuscht sein und trotzdem ein grundsätzlich stimmiges Gefühl seiner selbst behalten. Im Buch steht gerade diese Unterscheidung zwischen einer Handlung und dem eigenen Sein im Mittelpunkt.",
-      "source": "Von Gleichheit und Kontinuität, S. 275–276."
-    },
-    {
-      "title": "Die frisch gestrichene Fassade",
-      "prompt": "Ein Kind tritt nach einem Selbstbewusstseinstraining sicherer auf. In schwierigen Situationen erlebt es sich weiterhin als grundsätzlich unzulänglich.",
-      "question": "Welche Aussagen passen zur Hausmetapher des Buches?",
-      "options": [
-        "Sicheres Auftreten ist nicht automatisch Ausdruck einer stabilen Ich-Identität.",
-        "Ein positiveres Auftreten beweist, dass tiefere Selbstzweifel überwunden sind.",
-        "Wohlwollende Beziehungen und eigene Erfahrungen können zur Stabilisierung beitragen.",
-        "Lob kann hilfreich sein, ersetzt aber nicht jede Form von Identitätsarbeit."
+        "Das Erleben von Kontinuität trotz Veränderung – Ich-Identität.",
+        "Das sichere Auftreten vor der Gruppe – Selbstwert.",
+        "Das schwankende Empfinden des eigenen Werts – Selbstwert.",
+        "Die Einschätzung der sprachlichen Fähigkeiten – Selbstkonzept."
       ],
       "correct": [
         0,
         2,
         3
       ],
-      "feedback": "Das sichtbare Auftreten und das tiefere Erleben der eigenen Person können sich unterschiedlich entwickeln. Das Bild vom Haus verdeutlicht, warum eine schöne Fassade allein kein stabiles Tragwerk garantiert.",
-      "source": "Begriffsklärung und Hausmetapher, S. 278; Neuroplastizität, S. 276–277."
+      "feedback": "Im Buch wird Selbstkonzept als beschreibendes Wissen über sich selbst, Selbstwert als Wertempfinden, Selbstbewusstsein als sicheres Auftreten und Ich-Identität als tragendes Erleben von Stimmigkeit unterschieden. Das sind die Begriffsverwendungen des Buches; sie sind nicht mit sämtlichen psychologischen Definitionen gleichzusetzen.",
+      "source": "Begriffsklärung, S. 277–278; Erikson, S. 275–276."
     },
     {
-      "title": "Wenn aus einem Du ein Ich wird",
-      "prompt": "Ein Kind hört wiederholt, dass ihm bestimmte Aufgaben ohnehin zu schwer seien.",
-      "question": "Welche Entwicklungen sind möglich?",
+      "title": "Was trägt das Haus?",
+      "prompt": "Ein Kind tritt nach einem Rhetoriktraining selbstsicherer auf. Bei einer schlechten Note erlebt es sich jedoch weiterhin als grundsätzlich unzulänglich. Seine Bezugspersonen wollen die Entwicklung einschätzen.",
+      "question": "Welche Aussagen greifen die Hausmetapher differenziert auf?",
       "options": [
-        "Es kann fremde Einschätzungen als eigene Überzeugungen übernehmen.",
-        "Die Erwartungen können beeinflussen, welche Aufgaben ihm angeboten werden.",
-        "Die wiederholte Aussage beweist, dass die Fähigkeit tatsächlich fehlt.",
-        "Es kann sich weniger zutrauen und Gelegenheiten zum Ausprobieren meiden."
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "feedback": "Wiederholte Zuschreibungen können verinnerlicht werden. Erwartungen wirken auch über das Verhalten der Erwachsenen und die Handlungsmöglichkeiten des Kindes. Das ist keine zwangsläufige Entwicklung, aber ein wichtiger Mechanismus im Buch.",
-      "source": "Deep Dive: Ich-Identität, S. 274–275; Rosenthal-Effekt, S. 282."
-    },
-    {
-      "title": "Etwas selbst hinbekommen",
-      "prompt": "Ein Schulkind ist stolz darauf, ein schwieriges Modell eigenständig gebaut zu haben, und sucht Anerkennung für sein Tun.",
-      "question": "Welches Spannungsfeld beschreibt Erikson für diese Phase besonders?",
-      "options": [
-        "Identität versus Rollenkonfusion.",
-        "Werksinn versus Minderwertigkeitsgefühl.",
-        "Urvertrauen versus Urmisstrauen.",
-        "Die Aufgabe, sich von allen Bezugspersonen unabhängig zu machen."
-      ],
-      "correct": [
-        1
-      ],
-      "feedback": "Im Schulalter ist nach Erikson das Erleben eigener Kompetenz besonders bedeutsam. Gelingen, Anerkennung und Gelegenheiten zum Handeln können den Werksinn stärken; wiederholte entmutigende Erfahrungen können Minderwertigkeitsgefühle begünstigen.",
-      "source": "Die Phase des Werksinns, S. 279–280."
-    },
-    {
-      "title": "Das eigene Haus neu einrichten",
-      "prompt": "Ein Jugendlicher stellt Regeln, Werte und frühere Zuschreibungen seiner Familie zunehmend infrage.",
-      "question": "Welche Deutungen passen zur im Buch beschriebenen Adoleszenz?",
-      "options": [
-        "Das Hinterfragen kann Teil der Entwicklung einer eigenen Identität sein.",
-        "Abgrenzung kann helfen, eigene Werte und Entscheidungen zu entwickeln.",
-        "Widerspruch beweist, dass die bisherige Erziehung gescheitert ist.",
-        "Eine stabile Ich-Identität entsteht vor allem dadurch, dass frühere Erwartungen unverändert übernommen werden."
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "feedback": "In der Adoleszenz können übernommene Vorstellungen neu geprüft werden. Abgrenzung bedeutet nicht automatisch Ablehnung der Bezugspersonen; sie kann zum Aufbau einer eigenständigen Identität gehören.",
-      "source": "Jugendalter (Adoleszenz): Der große Umbau, S. 280–282."
-    },
-    {
-      "title": "Ist es irgendwann zu spät?",
-      "prompt": "Eine Erwachsene hat über viele Jahre gelernt, sich selbst wenig zuzutrauen.",
-      "question": "Welche Aussagen passen zur Erklärung der Neuroplastizität im Buch?",
-      "options": [
-        "Das Gehirn kann sich auch im Erwachsenenalter durch Erfahrungen verändern.",
-        "Neue Erfahrungen löschen früh erworbene Muster zuverlässig und vollständig.",
-        "Früh entstandene Muster können durch neue Erfahrungen relativiert werden.",
-        "Identitätsentwicklung bleibt auch nach der Jugend möglich."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Neuroplastizität beschreibt die fortbestehende Veränderungsfähigkeit des Gehirns. Sie ist kein Versprechen, dass jede Einschränkung verschwindet. Neue Erfahrungen können aber alte Muster verändern und zusätzliche Handlungsmöglichkeiten eröffnen.",
-      "source": "Neuroplastizität – Warum Entwicklung kein Verfallsdatum hat, S. 276–277."
-    },
-    {
-      "title": "Gut zugeredet – und trotzdem Angst",
-      "prompt": "Eine junge Frau weiß, dass sie in einer Situation sicher ist, erlebt aber weiterhin starke Angst.",
-      "question": "Welche Schlussfolgerungen sind angemessen?",
-      "options": [
-        "Die Angst ist absichtlich aufrechterhalten, wenn sie die Situation rational versteht.",
-        "Rationales Wissen und emotionales Erleben können sich unterscheiden.",
-        "Wiederholte, passende Sicherheitserfahrungen können Veränderung unterstützen.",
-        "Eine einmalige Erklärung sollte ausreichen, um ein tief verankertes Muster zu verändern."
+        "Die Fassade beschreibt das von Leistung unabhängige Gefühl innerer Stimmigkeit.",
+        "Die Selbstabwertung lenkt den Blick auf das Verhältnis zwischen Leistung und dem eigenen Sein.",
+        "Das sicherere Auftreten beschreibt zunächst eine Entwicklung des Selbstbewusstseins.",
+        "Das Tragwerk entspricht im Modell dem kognitiven Inventar der eigenen Fähigkeiten."
       ],
       "correct": [
         1,
         2
       ],
-      "feedback": "Verstehen ist wertvoll, reicht jedoch nicht in jeder Situation aus, um eingeübte emotionale Reaktionen zu verändern. Sichere Beziehungen, passende Erfahrungen und gegebenenfalls fachliche Unterstützung können zusätzliche Zugänge schaffen.",
-      "source": "Neuroplastizität und korrigierende emotionale Erfahrungen, S. 276–277."
+      "feedback": "Die Fassade steht im Buch für Selbstbewusstsein und Selbstwert, das Tragwerk für Ich-Identität. Das Selbstkonzept beschreibt das Wissen über sich selbst. Sichereres Auftreten ist eine Entwicklung, sagt aber noch wenig darüber aus, ob der eigene Wert unabhängig von Leistung erlebt wird.",
+      "source": "Hausmetapher, S. 278; Gleichheit und Kontinuität, S. 275–276."
     },
     {
-      "title": "Was braucht Eva auf ihrem Weg?",
-      "prompt": "Eine junge Erwachsene wünscht sich mehr Selbstständigkeit, hat aber fachliche Unsicherheiten, Schwierigkeiten bei der Alltagsorganisation und belastende Erfahrungen.",
-      "question": "Welche Überlegungen entsprechen dem Zusammenspiel der Arbeitsfelder im Buch?",
+      "title": "Der eigene Werkplatz",
+      "prompt": "Ein Grundschulkind wartet bei Bastelaufgaben auf jeden einzelnen Hinweis. Die Fachkraft weiß, dass es viele Teilschritte bereits beherrscht. Nach Erikson befindet es sich im Spannungsfeld von Werksinn und Minderwertigkeitsgefühl.",
+      "question": "Welche Entscheidungen knüpfen unmittelbar an diese Entwicklungsaufgabe an?",
       "options": [
-        "Lerntherapeutische Arbeit kann helfen, Fähigkeiten und Förderbedarf realistisch einzuschätzen.",
-        "Lerncoaching kann Selbststeuerung und Handlungsspielräume stärken.",
-        "Psychotherapeutische Arbeit kann bei entsprechender Indikation helfen, belastende Erfahrungen zu bearbeiten.",
-        "Die eigenen Wünsche und Ziele der jungen Frau gehören in die Hilfeplanung."
+        "Mit dem Kind erörtern, welche familiären Werte es als seine eigenen übernehmen möchte.",
+        "Das Kind für seine Mitarbeit anerkennen, während die Fachkraft die entscheidenden Arbeitsschritte ausführt.",
+        "Anforderungen schrittweise erweitern und eigene Erfahrungen beim Bewältigen ermöglichen.",
+        "Dem Kind einen bewältigbaren Abschnitt überlassen und seinen eigenen Anteil am Ergebnis sichtbar machen."
       ],
       "correct": [
-        0,
-        1,
         2,
         3
       ],
-      "feedback": "Die Arbeitsfelder haben unterschiedliche Aufgaben und können sich bedarfsgerecht ergänzen. Im Mittelpunkt stehen die Person, ihre Ziele, ihre Zustimmung und ihr tatsächlicher Unterstützungsbedarf; nicht jede Person benötigt alle Angebote.",
-      "source": "Fachliche Learnings und Kurzfazit, S. 288–289."
+      "feedback": "Der Werksinn betrifft das Erleben, etwas selbst zu erschaffen und zu bewältigen. Anerkennung, passende Herausforderungen und eigene Handlungserfahrungen unterstützen ihn. Die Übernahme aller schwierigen Schritte verhindert gerade solche Erfahrungen; Ablösung und eigene Werte stehen stärker in der Adoleszenz im Vordergrund.",
+      "source": "Phase des Werksinns, S. 279–280."
+    },
+    {
+      "title": "Das Haus neu einrichten",
+      "prompt": "Ein Jugendlicher übernimmt in seiner Clique die Rolle des Klassenclowns. Er erzählt, dass er in der Schule bislang vor allem als derjenige galt, der stört oder etwas falsch macht.",
+      "question": "Welche Deutungen passen zur Darstellung der Adoleszenz im Eva-Kapitel?",
+      "options": [
+        "Die Rolle lässt sich als vorläufiges Identitätsangebot betrachten, das neben anderen Ressourcen steht.",
+        "Das zentrale Entwicklungsziel ist hier die Bewältigung von Aufgaben, an deren Ergebnis sich sein Werksinn zeigt.",
+        "Identität entsteht in dieser Phase durch die Festigung der in der Kindheit erworbenen Rollen.",
+        "Die Rolle in der Clique bietet dem Jugendlichen möglicherweise Zugehörigkeit und Selbstdefinition."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "feedback": "Erikson stellt in der Adoleszenz Identität und Rollenkonfusion gegenüber. Das Buch beschreibt, wie eine negativ bewertete Rolle bei wenigen positiv erlebten Ressourcen Zugehörigkeit bieten kann. Werksinn ist eine andere Entwicklungsaufgabe. Jugendliche können frühere Rollen und Werte neu verhandeln.",
+      "source": "Adoleszenz und negative Identität, S. 280–282."
+    },
+    {
+      "title": "Eine neue Erfahrung neben der alten",
+      "prompt": "Eine Erwachsene weiß, dass ihre heutigen Kolleginnen sie ernst nehmen. Bei einer sachlichen Rückmeldung erlebt sie dennoch Angst und schämt sich. Später gelingt es ihr in ähnlichen Situationen zunehmend, eine Rückfrage zu stellen.",
+      "question": "Welche Einordnung entspricht der Darstellung von Neuroplastizität und Identitätsentwicklung?",
+      "options": [
+        "Die neuen Handlungsmöglichkeiten können die Bedeutung früher erworbener Muster im Alltag verändern.",
+        "Die Entwicklung neuer Reaktionen setzt eine zutreffende Rekonstruktion der ursprünglichen Zuschreibung voraus.",
+        "Rationales Wissen und emotional erlebte Sicherheit sind unterschiedliche Aspekte der Veränderung.",
+        "Das Wiederauftreten der Scham zeigt, dass die neuen Erfahrungen noch keine Veränderung bewirkt haben."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Neuroplastizität bleibt über die Lebensspanne möglich. Alte Muster müssen nicht ausgelöscht werden; neue Erfahrungen erweitern Reaktionsmöglichkeiten. Wissen über Sicherheit ist von erlebter Sicherheit zu unterscheiden.",
+      "source": "Neuroplastizität, S. 276–277; Entwicklung durch’s Tun, S. 284–285."
+    },
+    {
+      "title": "Wer bestimmt den nächsten Schritt?",
+      "prompt": "Eine junge Erwachsene möchte beruflich eigenständiger werden. Ihre Eltern wünschen sich vor allem Sicherheit. Fachliche Unsicherheiten, Schwierigkeiten bei Planung und belastende Beziehungserfahrungen sind bekannt.",
+      "question": "Welche Fragen gehören im Sinne von Evas Hilfeplanung in die gemeinsame Auftragsklärung?",
+      "options": [
+        "Welche belastenden Erfahrungen und Sicherheitsbedürfnisse gehören in die qualifizierte therapeutische Abklärung?",
+        "Welcher im IQ-Profil ausgewiesene Wert bestimmt den Umfang ihrer persönlichen Entscheidungsfreiheit?",
+        "Welche Fähigkeiten und Alltagsschritte benötigen Lerntherapie beziehungsweise Lerncoaching?",
+        "Welche beruflichen und persönlichen Ziele formuliert die junge Frau selbst?"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Lerntherapie, Lerncoaching und psychotherapeutische Begleitung haben verschiedene Aufgaben und können sich ergänzen. Selbst formulierte Ziele sowie individuelle Unterstützung stehen im Mittelpunkt. Ein diagnostischer Befund legt die Person und ihre Entscheidungsrechte nicht fest.",
+      "source": "Evas erster Termin, S. 261; Fachliche Learnings und Kurzfazit, S. 288–289."
     },
     {
       "title": "Ein etwas unbequemes Ergebnis",
       "prompt": "Eltern wünschen sich, dass ihr Kind selbstbewusster wird. Einige Wochen später ärgern sie sich darüber, dass es häufiger widerspricht und eigene Grenzen formuliert.",
-      "question": "Welche Deutung greift den Gedanken des Praxisbeispiels am besten auf?",
+      "question": "Welche Folgerungen greifen das Praxisbeispiel auf, ohne jeden Widerspruch als Entwicklungserfolg zu deuten?",
       "options": [
-        "Die Arbeit ist gescheitert, weil das Kind weniger angepasst ist.",
-        "Das Kind sollte lernen, eigene Grenzen nur dann zu vertreten, wenn die Eltern zustimmen.",
-        "Die neue Abgrenzung kann Ausdruck zunehmender Eigenständigkeit sein.",
-        "Jeder Widerspruch ist ein sicherer Nachweis für eine gefestigte Ich-Identität."
+        "Den Wunsch nach mehr Selbstbewusstsein als Auftrag verstehen, selbstsicherer aufzutreten und die bisherige Rollenverteilung zu erhalten.",
+        "Mit dem Kind und den Eltern erkunden, welche Spielräume für Eigenständigkeit im Familienalltag entstehen sollen.",
+        "Die Entwicklung daran messen, wie sicher das Kind die gemeinsam vereinbarten Regeln vertritt, auch wenn es eigene Anliegen zurückstellt.",
+        "Zwischen dem Vertreten eigener Grenzen und der Form unterscheiden, in der diese ausgehandelt werden."
       ],
       "correct": [
-        2
-      ],
-      "feedback": "Wer Eigenständigkeit stärkt, stärkt nicht automatisch Anpassung. Ein Kind darf seine Bedürfnisse und Grenzen äußern lernen. Gleichzeitig bleiben gegenseitige Rücksicht und ein respektvoller Umgang bedeutsam.",
-      "source": "Ein Augenzwinkern aus der Praxis – Augen auf bei der Bestellung, S. 283."
-    },
-    {
-      "title": "Das Gummiband wird länger",
-      "prompt": "Eva beschreibt ihre Entwicklung mit dem Bild eines Gummibands: Belastungen können es weiterhin dehnen, aber es hält mehr aus als früher.",
-      "question": "Welche Aussagen treffen den Gedanken der Metapher?",
-      "options": [
-        "Fortschritt kann sich in einem größeren Handlungsspielraum zeigen.",
-        "Entwicklung ist erst abgeschlossen, wenn keine Belastungsreaktionen mehr auftreten.",
-        "Auch Rückschritte können mit einem längerfristigen Entwicklungsprozess vereinbar sein.",
-        "Zunehmende Selbstwirksamkeit ist ein bedeutsamer Erfolg, auch ohne Perfektion."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Entwicklung zeigt sich nicht nur darin, dass Schwierigkeiten verschwinden. Eva gewinnt mehr Spielraum im Umgang mit ihnen. Das Bild des Gummibands erinnert daran, Fortschritte am eigenen Weg statt an einem Idealmaß zu erkennen.",
-      "source": "Entwicklung durch’s Tun, S. 284–285; Faktencheck, S. 328."
-    },
-    {
-      "title": "Was hätten wir früher anders machen können?",
-      "prompt": "Eltern fragen sich, ob sie durch frühere Entscheidungen den Weg ihres Kindes erschwert haben.",
-      "question": "Welche Haltung eröffnet ihnen nach Evas Geschichte einen konstruktiven Blick nach vorn?",
-      "options": [
-        "Frühere Entscheidungen im damaligen Wissens- und Handlungskontext betrachten.",
-        "Verantwortung für heutige Möglichkeiten übernehmen, ohne sich auf Schuld festzulegen.",
-        "Neue Hilfe erst dann suchen, wenn alle früheren Fehler eindeutig geklärt sind.",
-        "Das Kind oder den jungen Erwachsenen an Entscheidungen über seinen weiteren Weg beteiligen."
-      ],
-      "correct": [
-        0,
         1,
         3
       ],
-      "feedback": "Evas Kapitel möchte Eltern entlasten, ohne Schwierigkeiten zu leugnen. Frühere Entscheidungen können reflektiert werden; neue Erkenntnisse und die Wünsche der betroffenen Person können den weiteren Weg prägen. Entwicklung kennt kein Verfallsdatum.",
-      "source": "Entwicklung ohne Verfallsdatum, S. 260; Evas Weg, S. 262; Faktencheck, S. 328."
+      "feedback": "Die von den Eltern gewünschte Eigenständigkeit kann ihre bisherigen Erwartungen infrage stellen. Das Ziel ist weder ein selbstsicherer wirkendes angepasstes Kind noch möglichst häufiger Widerspruch. Eigene Grenzen und respektvolles Aushandeln gehören zusammen.",
+      "source": "Augenzwinkern aus der Praxis, S. 283; Adoleszenz, S. 280–281."
+    },
+    {
+      "title": "Das längere Gummiband",
+      "prompt": "Eva beschreibt ihr Gummiband als länger und belastbarer. Stellen Sie sich eine vergleichbare Person vor, die bei Kritik weiterhin empfindlich reagiert, ihre Grenze aber zunehmend in Worte fassen und danach weiterarbeiten kann.",
+      "question": "Welche Beobachtungen zeigen unter vergleichbaren Belastungsbedingungen Entwicklung im Sinne der Gummiband-Metapher?",
+      "options": [
+        "Eine unveränderte äußere Leistung, die durch das Unterdrücken eigener Bedürfnisse erreicht wird.",
+        "Der größere Handlungsspielraum bei einer weiterhin vergleichbaren Belastung.",
+        "Die wachsende Fähigkeit, eigene Bedürfnisse zu formulieren und passende Unterstützung einzufordern.",
+        "Eine kürzere Zeitspanne, in der belastende Situationen im Alltag überhaupt auftreten."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Das längere Gummiband steht für Flexibilität und größere Belastbarkeit. Hier geht es um Entwicklung unter vergleichbarer Belastung, nicht lediglich weniger Kontakt zu belastenden Situationen oder ein angepasstes äußeres Verhalten. Eigene Bedürfnisse und Handlungsspielräume sind zentrale Hinweise.",
+      "source": "Entwicklung durch’s Tun, S. 284–285; Evas Prognose, S. 287."
+    },
+    {
+      "title": "Ein Blick in die eigenen Spiegel",
+      "prompt": "Denken Sie an ein Kind oder an sich selbst in einer früheren Lernphase. Vielleicht fällt Ihnen eine Zuschreibung ein, die lange wirksam war. Sie brauchen diese Erinnerung niemandem mitzuteilen.",
+      "question": "Welche Fragen helfen, aus einer solchen Erinnerung im Sinne des Buches eine fachlich begründete Perspektive für die Gegenwart zu entwickeln?",
+      "options": [
+        "Welche neue positive Eigenschaftszuschreibung sollte an die Stelle der bisherigen Selbstbeschreibung treten?",
+        "Welche Erinnerung lässt sich als Ursprung der heutigen Einschätzung festlegen, damit ich den Förderweg daraus ableiten kann?",
+        "Welche konkreten Erfahrungen stützen die bisherige Einschätzung, und wo zeigen sich Ausnahmen?",
+        "Welche heutigen Handlungsmöglichkeiten lassen sich erproben, ohne den Wert der Person an das Ergebnis zu binden?"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Die Reflexion richtet den Blick auf Zuschreibungen, ihre Entstehungsbedingungen und neue Erfahrungen. Eine wertschätzende, realistische Perspektive eröffnet Spielräume; eine bloß positive Etikettierung oder die Suche nach Schuldigen reicht nicht aus.",
+      "source": "Selbstvergebung, S. 269; Introjekte und Neuroplastizität, S. 274–277; Kurzfazit, S. 289."
     }
   ],
-  "intro": "Vielleicht hat Evas Geschichte Sie an jemanden erinnert. Vielleicht auch ein kleines bisschen an sich selbst? Dieses Mal schauen wir über die einzelnen Pfade hinaus: auf die Bilder, die wir von uns selbst entwickeln, auf das, was andere uns zutrauen, und darauf, was auch viele Jahre später noch wachsen darf."
+  "intro": "Mit Eva verlassen wir den vertrauten Schulalltag und schauen auf das, was ein Mensch im Laufe seines Lebens über sich selbst gelernt hat. Vielleicht ist Ihnen beim Lesen jemand begegnet, den Sie in Gedanken mit hierherbringen. Nehmen Sie sich Zeit für die Unterschiede zwischen Können, Selbstbild und dem Erleben der eigenen Person – gerade dort, wo sie sich nicht auf den ersten Blick erschließen."
 }

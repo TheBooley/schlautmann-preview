@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "delia",
+  "stage": 1,
+  "totalStages": 12,
+  "path": "Pfad 2 – Neurobiologisches",
+  "title": "Delia und die Legasthenie",
+  "passPercent": 80,
+  "status": "redaktioneller-entwurf",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "b466a83d09e5ff66397b619c4c1db6018e3ab560c8116628d445de6bb02743bd",
+  "questions": [
+    {
+      "title": "Was erzählt uns eine wechselnde Schreibweise?",
+      "prompt": "Ein Kind schreibt ein Wort in einem Text dreimal unterschiedlich. Beim Vorlesen erkennt es das Wort sicher.",
+      "question": "Welche Schritte liefern besonders nützliche Informationen für die Förderplanung?",
+      "options": [
+        "Prüfen, wie stabil Lautanalyse, Verschriftung und gespeicherte Wortbilder beim Schreiben verfügbar sind.",
+        "Die wechselnde Schreibweise als Folge eines instabilen Abrufs orthographischer Regeln behandeln.",
+        "Aus sicherer Worterkennung auf sichere Laut-Buchstaben-Zuordnung beim Schreiben schließen.",
+        "Die verwendeten Rechtschreibstrategien und die Fehlerstellen qualitativ untersuchen."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "feedback": "Das wechselnde Schriftbild gibt Anlass, die beteiligten Strategien zu untersuchen. Sichere Leseleistung und Schwierigkeiten beim Schreiben sind miteinander vereinbar. Ein einzelnes Fehlermuster begründet keine Diagnose.",
+      "source": "Deep Dive: Legastheniesymptome erkennen, ab S. 56; Delias Befunderhebung, S. 40–41."
+    },
+    {
+      "title": "Zwei Ebenen eines Problems",
+      "prompt": "Ein Kind schreibt nach längerer Förderung deutlich sicherer. Es vermeidet schriftliche Aufgaben in der Schule weiterhin und erwartet, dass es sich dabei blamiert.",
+      "question": "Welche Einordnung greift den Zusammenhang von Primär- und Sekundärsymptomatik auf?",
+      "options": [
+        "Die Entwicklung der emotionalen Belastung als Maß für den Erwerb von Rechtschreibstrategien verwenden.",
+        "Die Vermeidung verringert Lerngelegenheiten und ist deshalb für den weiteren fachlichen Verlauf relevant.",
+        "Die Erwartung des Scheiterns verdient neben der fachlichen Leistung einen eigenen Blick.",
+        "Die Sekundärsymptomatik in die Verlaufskontrolle aufnehmen, ihre Bearbeitung aber bis zum Erreichen normgerechter Schreibwerte zurückstellen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Sekundäre Belastungen entstehen im Zusammenhang mit den ursprünglichen Schwierigkeiten. Sie können fortbestehen, Lerngelegenheiten einschränken und eigenen Unterstützungsbedarf entwickeln. Die zeitliche Reihenfolge der Beobachtung allein klärt ihre Entstehung nicht.",
+      "source": "Deep Dive: Sekundärsymptomatik, ab S. 58; Fachliche Learnings, S. 71–72."
+    },
+    {
+      "title": "Was bedeutet die Bezeichnung?",
+      "prompt": "Bei einem Kind sind die Leseleistungen unauffällig, während standardisierte Schreibtests erhebliche Schwierigkeiten zeigen. In den Unterlagen finden sich unterschiedliche Bezeichnungen für LRS.",
+      "question": "Welche Aussagen sind mit der Begriffsklärung des Buches vereinbar?",
+      "options": [
+        "Die ICD-11 führt Lernentwicklungsstörungen im Bereich der neuronalen Entwicklungsstörungen.",
+        "Eine isolierte Beeinträchtigung der Rechtschreibung ist auch bei unauffälligen Leseleistungen zu berücksichtigen.",
+        "LRS bezeichnet im Buch die neurobiologische Ursache einer Lernschwierigkeit.",
+        "Die Einteilung in Lese- und Rechtschreibprobleme orientiert sich an einem gemeinsamen schriftsprachlichen Gesamtwert."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": "Die Bezeichnungen werden nicht einheitlich verwendet. Die ICD-11 differenziert nach beeinträchtigten Lernbereichen. Für die individuelle Hilfe ist entscheidend, welche Schwierigkeiten vorliegen und wie sie eingeordnet werden.",
+      "source": "Legasthenie / LRS: Was ist das überhaupt?, S. 30–36; Befunderhebung, S. 41."
+    },
+    {
+      "title": "Der Wert und der Aufwand",
+      "prompt": "Ein Kind erreicht in einem Rechtschreibtest PR 35. Es benötigt für schriftliche Aufgaben viel Zeit, klagt vor der Schule über Bauchweh und berichtet von großer Anstrengung.",
+      "question": "Welche Aussagen sind anhand dieser Angaben fachlich begründet?",
+      "options": [
+        "Der Prozentrang beschreibt den Anteil der im Test korrekt geschriebenen Wörter.",
+        "Der hohe berichtete Aufwand ist ein zusätzlicher Anhaltspunkt für die Hilfeplanung.",
+        "Der Prozentrang beschreibt die Stellung des Testergebnisses in einer Vergleichsgruppe.",
+        "Die zeitliche Verbindung mit Schule liefert eine gesicherte ätiologische Einordnung des Bauchwehs."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "feedback": "Testwert, Kompensationsaufwand und Belastungserleben sind unterschiedliche Informationen. Die Bedeutung der körperlichen Beschwerden und ihre Ursachen sind gesondert zu klären.",
+      "source": "Was ist ein Prozentrang?, S. 50–51; Fachliche Learnings, S. 71."
+    },
+    {
+      "title": "Gleiches Testergebnis, verschiedene Strategien",
+      "prompt": "Zwei Kinder erreichen in der Hamburger Schreibprobe einen vergleichbaren Gesamtwert. Eines schreibt viele lautgetreue Wörter richtig, das andere kennt einige Regeln, verschriftet einfache Lautfolgen aber unsicher.",
+      "question": "Was liefert die qualitative Strategieauswertung unmittelbar?",
+      "options": [
+        "Eine Einordnung des jeweils erforderlichen Aufwands beim Bearbeiten der Aufgaben.",
+        "Eine Einordnung der Leseflüssigkeit im Verhältnis zur Rechtschreibleistung.",
+        "Eine Messung der akustischen und optischen Wahrnehmungsverarbeitung.",
+        "Ein differenziertes Profil der beim Schreiben eingesetzten Rechtschreibstrategien."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": "Die HSP ermöglicht neben der quantitativen Einordnung eine differenzierte Betrachtung der Rechtschreibstrategien. Wahrnehmungsverarbeitung, Leseflüssigkeit und Belastung benötigen zusätzliche Informationen.",
+      "source": "Symptome: Delias Lese-Rechtschreibtest, S. 48–51."
+    },
+    {
+      "title": "Ein Blick in Delias Urwald",
+      "prompt": "Ein Kind hört eine Lautfolge und soll sie später in Buchstaben umsetzen. Seine Hör- und Sehorgane sind medizinisch unauffällig.",
+      "question": "Welche Zuordnungen beschreiben unterschiedliche Anforderungen in diesem Prozess zutreffend?",
+      "options": [
+        "Die gehörte Information bis zur Verschriftung verfügbar halten – akustisches Gedächtnis beziehungsweise Arbeitsgedächtnis.",
+        "Die Abfolge gehörter Laute erfassen – akustische Serialität.",
+        "Ähnlich klingende Laute wie k und g auseinanderhalten – akustische Differenzierung.",
+        "Das Bild eines zuvor gesehenen Wortes behalten – optische Differenzierung."
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "feedback": "Unterscheiden, Reihenfolgen erfassen und Informationen behalten sind unterschiedliche Anforderungen. Gesunde Sinnesorgane sind nicht gleichbedeutend mit einer sicheren Weiterverarbeitung jedes Reizes.",
+      "source": "Deep Dive: Teilleistungen bei LRS, S. 41–45.",
+      "anchor": "../../assets/zauber/urwaldmetapher.png"
+    },
+    {
+      "title": "Der Eisbecher und seine Zutaten",
+      "prompt": "Ein Kind schreibt einfache lautgetreue Wörter unsicher. Bei bekannten Wörtern wendet es gelegentlich die Großschreibungsregel an und erkennt einzelne Wortbausteine.",
+      "question": "Welche Folgerungen verbinden die drei Rechtschreibstrategien mit der Förderplanung?",
+      "options": [
+        "Die Großschreibung als orthographische Strategie bildet das Fundament, auf dem die lautgetreue Verschriftung aufbaut.",
+        "Das Erkennen von Wortbausteinen ist der alphabetischen Strategie zuzuordnen, da es die Lautfolge eines Wortes erschließt.",
+        "Die alphabetische Strategie verdient besondere Aufmerksamkeit, obwohl das Kind einzelne Regeln anwenden kann.",
+        "Die Entwicklung alphabetischer, orthographischer und morphematischer Strategien ist getrennt zu beobachten und sinnvoll aufeinander abzustimmen."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Im Eisbecher steht das Eis für die alphabetische, die Sahne für die orthographische und die Mokkabohne für die morphematische Strategie. Ein Kind zeigt unter Umständen ein ungleich entwickeltes Profil. Förderung knüpft an den konkreten Lernstand an.",
+      "source": "Rechtschreibstrategien, S. 51–54; Fachliche Learnings, S. 72."
+    },
+    {
+      "title": "Wo beginnt die Förderung?",
+      "prompt": "Zwei Kinder machen ähnliche Rechtschreibfehler. Ein Kind hat die Regel in der Schule verpasst; es nutzt sie nach der Erklärung auch bei neuen Wörtern. Das andere zeigt anhaltende Schwierigkeiten bei der Lautanalyse und der lautgetreuen Verschriftung.",
+      "question": "Welche Förderentscheidungen sind durch die Beobachtungen besonders gut begründet?",
+      "options": [
+        "Aus der ähnlichen Fehlerzahl einen vergleichbaren Entwicklungsstand der alphabetischen Strategie ableiten.",
+        "Beim zweiten Kind verdienen die Grundlagen des Schriftspracherwerbs eine differenzierte lerntherapeutische Abklärung.",
+        "Bei beiden zunächst den Erwerb der orthographischen Regel prüfen und denselben regelbezogenen Übungsplan erproben.",
+        "Für das erste Kind ist eine verständliche Vermittlung und Erprobung der fehlenden Regel ein passender Ansatz."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "feedback": "Der Wissenspfad und der neurobiologische Pfad unterscheiden sich darin, wo die Hilfe ansetzt. Ähnliche Fehler können unterschiedliche Lernvoraussetzungen haben. Eine Diagnostik berücksichtigt mehrere Informationsquellen.",
+      "source": "Delias Befunderhebung, S. 40–41; Pfad 1 und Pfad 2, S. 296–298."
+    },
+    {
+      "title": "Ein Lernfortschritt und eine offene Frage",
+      "prompt": "Ein Kind entwickelt tragfähige Schreibstrategien, reagiert aber weiterhin mit starker Anspannung auf schriftliche Leistungssituationen.",
+      "question": "Welche nächsten Schritte entsprechen der vernetzten Begleitung im Buch?",
+      "options": [
+        "Die Angst bei entsprechender Indikation im Rahmen qualifizierter psychotherapeutischer Begleitung bearbeiten lassen.",
+        "Die emotionale Entwicklung anhand der Fehlerquote in den zunehmend erfolgreich bearbeiteten Schreibaufgaben einschätzen.",
+        "Die fachliche Unterstützung anhand ihres bisherigen Verlaufs überprüfen und weiter an den noch offenen Lernzielen ausrichten.",
+        "Gemeinsam klären, in welchen Situationen die Angst auftritt und welche zusätzliche Unterstützung angezeigt ist."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Lerntherapeutische und emotionale Entwicklungsziele können gleichzeitig bestehen. Die weitere Unterstützung wird nach Bedarf abgestimmt; eine Fachperson bleibt dabei innerhalb ihrer fachlichen Zuständigkeit.",
+      "source": "Warum legasthene Kinder oft (auch) Anderes brauchen, ab S. 62; Fachliche Learnings, S. 72."
+    },
+    {
+      "title": "Zwei Lernorte, ein Kind",
+      "prompt": "Die Lerntherapeutin beobachtet im Einzelsetting sichere Schreibstrategien. Die Lehrkraft berichtet, dass das Kind im Diktat weiterhin Fehler macht und den Anschluss verliert.",
+      "question": "Welche Beobachtungen helfen, die unterschiedliche Verfügbarkeit der Schreibstrategien in den beiden Situationen zu verstehen und den Transfer zu prüfen?",
+      "options": [
+        "Unterschiede in den Anforderungen und Unterstützungsbedingungen der beiden Situationen erfassen.",
+        "Erproben und beobachten, wie erarbeitete Strategien in den schulischen Alltag übertragen werden.",
+        "Aus den unterschiedlichen Ergebnissen die wirksamere der beiden Methoden bestimmen.",
+        "Die Anzahl bearbeiteter Wörter als Maß für den Entwicklungsstand der Schreibstrategien vergleichen."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": "Vergleichbare Anforderungen und der jeweilige Hilfebedarf sind bedeutsam. Die Anzahl bearbeiteter Wörter misst den Stand einer Schreibstrategie nicht unmittelbar. Aus zwei verschiedenartigen Lernbedingungen lässt sich keine überlegene Methode ableiten. Der Austausch dient dem Verständnis des Lernprozesses und dem gezielten Transfer.",
+      "source": "Fachliche Learnings, S. 72."
+    },
+    {
+      "title": "Zeit als Unterstützung",
+      "prompt": "Ein Kind nutzt bei schriftlichen Aufgaben mehr Bearbeitungszeit als seine Mitschüler. Unter diesen Bedingungen kann es erarbeitete Strategien besser einsetzen.",
+      "question": "Welche Aussage unterscheidet den Nachteilsausgleich von der lerntherapeutischen Förderung am präzisesten?",
+      "options": [
+        "Beide Maßnahmen gleichen die Lernvoraussetzungen auf vergleichbare Weise aus; sie unterscheiden sich vor allem im Lernort.",
+        "Die zusätzliche Zeit verändert die Bedingungen der Leistungsdarstellung; die Förderung arbeitet gezielt am Erwerb und an der Nutzung von Lernstrategien.",
+        "Zusätzliche Bearbeitungszeit ist eine Form des Trainings, bei der dieselbe Lernanforderung länger auf die Teilleistungen einwirkt.",
+        "Nachteilsausgleich dient der Veränderung der fachlichen Anforderung, während Lerntherapie dieselbe Anforderung mit mehr Zeit bearbeitet."
+      ],
+      "correct": [
+        1
+      ],
+      "feedback": "Ein Nachteilsausgleich soll erschwerte Bedingungen der Leistungsdarstellung ausgleichen. Er ist von der gezielten Förderung zu unterscheiden; beide Maßnahmen können sich ergänzen.",
+      "source": "System Schule und Nachteilsausgleich, Fachliche Learnings, S. 72."
+    },
+    {
+      "title": "Delias Befunde zusammendenken",
+      "prompt": "Delias Anamnese war unauffällig. Die Lesetestung war unauffällig, die Rechtschreibleistung deutlich unterdurchschnittlich. Der Teilleistungstest wies Schwierigkeiten in akustischer Differenzierung, Serialität und optischem Gedächtnis aus.",
+      "question": "Welche Folgerungen entsprechen der im Buch beschriebenen diagnostischen Vorgehensweise?",
+      "options": [
+        "Symptomtest und Teilleistungstest beantworten unterschiedliche Fragen für die Förderplanung.",
+        "Die Lesetestung eignet sich in diesem Fall als Ersatz für die ergänzende Untersuchung der schriftsprachlichen Wahrnehmungsverarbeitung.",
+        "Der Teilleistungstest bildet das individuelle Profil der alphabetischen, orthographischen und morphematischen Strategien ab.",
+        "Die unauffällige Anamnese ist ein Teilbefund; die beobachteten Lernschwierigkeiten verdienen dennoch eine gezielte Untersuchung."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "feedback": "Die Anamnese, Symptomtestung, qualitative Analyse und Betrachtung der Lernvoraussetzungen ergänzen einander. Das Gesamtbild hilft bei der individuellen Förderung; Einzelbefunde werden nicht isoliert als vollständige Ursachenklärung behandelt.",
+      "source": "Diagnose – Delias Befunderhebung, S. 40–41; Symptome, S. 48–51."
+    },
+    {
+      "title": "Was kostet eine Förderstunde eigentlich?",
+      "prompt": "Zwei lerntherapeutische Praxen bieten eine vergleichbare Monatspauschale an. Sind die Angebote deshalb auch vergleichbar?",
+      "question": "Welche Informationen fehlen uns für einen sinnvollen Vergleich?",
+      "options": [
+        "Die Ferien- und Ausfallregelungen.",
+        "Die enthaltenen Zusatzleistungen.",
+        "Die vereinbarte Vertragslaufzeit.",
+        "Der Umfang der vereinbarten Förderzeit."
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feedback": "Eine Monatspauschale allein verrät uns erstaunlich wenig darüber, welche Leistungen eine Familie dafür erhält. Förderzeit, Ferienregelungen, Elterngespräche, Berichte und weitere Leistungen können einen erheblichen Unterschied machen. Auch die Vertragslaufzeit lohnt einen Blick: Wie lange bindet sich die Familie an das Angebot?",
+      "source": "Delias Start als Privatzahler, S. 28–30; Checkliste Anbieter – Vergleich, ab S. 342."
+    }
+  ],
+  "intro": "Schön, dass Sie sich mit mir auf den Weg machen! Erinnern Sie sich an Delia und ihren Urwald? Gemeinsam schauen wir noch einmal genauer darauf, wie ein Kind Schrift erwirbt, wie wir seine Schwierigkeiten verstehen und warum passende Hilfe so viel mehr bedeutet als zusätzliche Rechtschreibübungen."
+}

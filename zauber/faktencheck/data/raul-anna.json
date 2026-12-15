@@ -3,153 +3,151 @@
   "id": "raul-anna",
   "stage": 6,
   "totalStages": 12,
-  "path": "Pfad 3 – Mental-strukturelle Ebene",
+  "path": "Pfad 3 – Mental-Strukturelles",
   "title": "Raul und Anna – Gemeinsamkeiten und Unterschiede",
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
-  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "eaaafccb365135000e6f1302d528d0eab5851a7423654210d1bbbb6a9eed6259",
   "questions": [
     {
-      "title": "Zwei kluge Köpfe geraten ins Straucheln",
-      "prompt": "Anna und Raul verstehen Lerninhalte und können Zusammenhänge erfassen. Dennoch zeigen beide schulische Schwierigkeiten.",
-      "question": "Was verbindet die beiden auf der mental-strukturellen Ebene?",
+      "title": "Was beide verbindet",
+      "prompt": "Anna und Raul verstehen Inhalte, wenn sie mit ihnen arbeiten. Trotzdem geraten beide beim eigenständigen Lernen ins Straucheln.",
+      "question": "Welche gemeinsame Erklärung trägt das Vergleichskapitel?",
       "options": [
-        "Ihre innere Lernsteuerung funktioniert nicht zuverlässig.",
-        "Ihnen fehlt grundsätzlich die Fähigkeit, Lerninhalte zu verstehen.",
-        "Der Zugang zu ihrem Wissen kann unter Belastung erschwert sein.",
-        "Ihr vorhandenes Potenzial zeigt sich nicht zuverlässig in ihrer schulischen Leistung."
+        "Beide zeigen fehlende fachliche Grundlagen, die im Vergleich als gemeinsamer Kern der Schwierigkeiten beschrieben werden.",
+        "Beide Fälle haben im Buch ihren Schwerpunkt auf der Bearbeitung früherer traumatisierender Erlebnisse.",
+        "Beide zeigen eine Diskrepanz zwischen grundsätzlichem Potenzial und dessen Nutzung im Schulalltag.",
+        "Bei beiden ist die Verfügbarkeit von Wissen mit der Zuverlässigkeit der inneren Lernsteuerung verbunden."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Das gemeinsame Thema ist die mental-strukturelle Steuerung von Wissen. Ihre jeweiligen Hindernisse unterscheiden sich jedoch.",
+      "source": "Gemeinsamkeiten, S. 147–148."
+    },
+    {
+      "title": "Welche Beobachtung macht den Unterschied?",
+      "prompt": "Zwei Kinder bearbeiten eine Aufgabe unter Anleitung. Das erste findet bei geringem Bewertungsdruck eigenständig einen Lösungsweg. Das zweite benötigt auch dann Hilfen bei der Reihenfolge und der Auswahl der nächsten Schritte.",
+      "question": "Welche Hypothese folgt dem Vergleich von Anna und Raul am ehesten?",
+      "options": [
+        "Beim ersten Kind spricht die Beobachtung eher für unter Druck erschwerten Zugang zu vorhandenen Strukturen; beim zweiten eher für noch aufzubauende Lernwerkzeuge.",
+        "Beim ersten Kind steht die fehlende Lernarchitektur im Vordergrund; beim zweiten die emotionale Überlagerung vorhandener Strukturen.",
+        "Bei beiden Kindern ist der Aufbau von Lernwerkzeugen der gemeinsame Schwerpunkt; die unterschiedliche Reaktion auf Bewertungsdruck ist dafür weniger bedeutsam.",
+        "Beim ersten Kind spricht die Entlastung für fehlende Fachkenntnisse, beim zweiten die hilfreiche Anleitung für einen Schwerpunkt auf der Wissensebene."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Der Vergleich unterscheidet blockierte vorhandene Strukturen von Lernwerkzeugen, die erst aufgebaut werden müssen. Die beschriebenen Beobachtungen begründen Hypothesen, keine abschließende Zuordnung.",
+      "source": "Unterschiede, S. 148–149."
+    },
+    {
+      "title": "Ein gleiches Werkzeug mit zwei Aufgaben",
+      "prompt": "Eine Lerncoachin nutzt bei zwei Kindern eine kurze sichtbare Schrittfolge. Ein Kind erinnert sich dadurch in einer Prüfung an sein Vorgehen, das andere lernt überhaupt erst, wie man Aufgaben eigenständig vorbereitet.",
+      "question": "Welche Deutungen passen zur Verbindung von Anna und Raul?",
+      "options": [
+        "Die Schrittfolge dient bei beiden dem Aufbau einer neuen Strategie.",
+        "Beim ersten Kind unterstützt es die Verfügbarkeit einer vorhandenen Struktur unter Belastung.",
+        "Beim zweiten Kind unterstützt es den Aufbau eines bislang fehlenden selbstständigen Vorgehens.",
+        "Die unterschiedliche Funktion macht es sinnvoll, Verlauf und Selbstständigkeit bei beiden Kindern gesondert zu betrachten."
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "feedback": "Gleiche Werkzeuge können unterschiedliche Lernziele unterstützen. Entscheidend ist, welcher Bedarf besteht und ob sich die jeweilige Fähigkeit entwickelt.",
+      "source": "Annas Hilfeplanung, S. 122–124; Rauls Plan, S. 130–133; Vergleich, S. 148–150."
+    },
+    {
+      "title": "Zwei Kinder beginnen nicht",
+      "prompt": "Ein Kind fürchtet sich davor, die erste Lösung falsch zu wählen. Das andere sitzt vor mehreren Aufgaben und weiß nicht, welche zuerst zu bearbeiten ist.",
+      "question": "Welche ersten Förderimpulse passen zu den jeweils beschriebenen Hindernissen?",
+      "options": [
+        "Beim ersten Kind einen bewertungsarmen Versuch ermöglichen und die persönliche Bedeutung eines Fehlers erkunden.",
+        "Beim zweiten Kind einen klaren Startpunkt gemeinsam entwickeln und die Auswahl begründen lassen.",
+        "Beim ersten Kind einen klaren Startpunkt entwickeln und dessen Einhaltung als Maß für die Bewältigung der Fehlerangst nutzen.",
+        "Beim zweiten Kind über eine Entlastung seiner Leistungsmaßstäbe den selbstständigen Aufgabenbeginn anbahnen."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "feedback": "Bei einem Anna-ähnlichen Hindernis stehen Fehlerentlastung und Zugang zu vorhandenen Fähigkeiten im Vordergrund. Bei einem Raul-ähnlichen Hindernis ist der Aufbau von Lernorganisation zentral. Weitere Beobachtungen klären, was tatsächlich benötigt wird.",
+      "source": "Unterschiede, S. 148–149."
+    },
+    {
+      "title": "Die Aufgabe gelingt mit Hilfe",
+      "prompt": "Zwei Kinder lösen dieselbe Aufgabe mit einer erwachsenen Person. Die Fachkraft möchte verstehen, welche mentalen Werkzeuge bereits eigenständig verfügbar sind.",
+      "question": "Welche Vorgehensweisen helfen bei der Differenzierung?",
+      "options": [
+        "Die Bearbeitungszeit bei unterschiedlichen fachlichen Aufgaben vergleichen und daraus die emotionale Belastbarkeit ableiten.",
+        "Die Zahl richtig gelöster Aufgaben unter unveränderter Anleitung als Maß für die selbstständige Lernsteuerung heranziehen.",
+        "Die Aufgaben unter ruhigen und unter üblichen schulischen Bedingungen vergleichen.",
+        "Die Menge und Art benötigter Hinweise beobachten und gezielt verändern."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "feedback": "Die Bedingungen und der Hilfebedarf sind bedeutsam. Der Vergleich von Situationen und abgestufter Unterstützung hilft, vorhandene Kompetenzen von noch fehlenden Lernwerkzeugen zu unterscheiden.",
+      "source": "Gemeinsamkeiten und Unterschiede, S. 147–149."
+    },
+    {
+      "title": "Die Regie braucht Ruhe und Struktur",
+      "prompt": "Bei einem Kind zerfällt unter Zeitdruck ein vertrauter Lösungsweg. Ein anderes hat auch ohne Druck Mühe, einen Aufgabenberg zu ordnen.",
+      "question": "Welche Förderprinzipien aus der Checkliste sind für beide Fälle relevant, wenn auch mit unterschiedlichen Schwerpunkten?",
+      "options": [
+        "Sichtbare und nachvollziehbare Lernstrategien, deren eigenständige Nutzung erprobt wird.",
+        "Systematisch steigende Anforderungsdichte als gemeinsames Training der Selbststeuerung.",
+        "Ein Umgang mit Fehlern, der weiteres Erproben ermöglicht.",
+        "Überschaubare Schritte und klare Startpunkte."
       ],
       "correct": [
         0,
         2,
         3
       ],
-      "feedback": "Anna und Raul fehlt es aus unterschiedlichen Gründen an einer verlässlichen inneren Lernsteuerung. Ihr Können allein reicht nicht aus, um Wissen zuverlässig aufzubauen und verfügbar zu halten.",
-      "source": "Gemeinsamkeiten – Wenn Lernen an Steuerung scheitert, S. 147–148."
+      "feedback": "Stressreduktion, Struktur, Fehlerentlastung und das Training exekutiver Funktionen können in beiden Fällen unterstützen. Ihre Gewichtung muss dem individuellen Hindernis entsprechen.",
+      "source": "Checkliste für die Studioregie, S. 149–150."
     },
     {
-      "title": "Wenn die Handbremse vorhandene Strukturen blockiert",
-      "prompt": "Anna weiß grundsätzlich, wie sie eine Aufgabe angehen kann. Unter Leistungsdruck verliert sie jedoch zunehmend den Zugang zu ihren Fähigkeiten.",
-      "question": "Was steht bei Anna im Vordergrund?",
+      "title": "Zwei Ziele, zwei Verlaufsbeobachtungen",
+      "prompt": "Eine Fachkraft begleitet ein Kind mit Anna-ähnlichem Leistungsdruck und ein Kind mit Raul-ähnlichen Organisationsproblemen.",
+      "question": "Welche Verlaufsbeobachtungen passen besonders gut zu den unterschiedlichen Förderschwerpunkten?",
       "options": [
-        "Eine fehlende grundlegende Fähigkeit zum Verstehen von Lerninhalten.",
-        "Hohe Erwartungen an sich selbst und Angst vor Fehlern.",
-        "Die Überlagerung vorhandener Lernstrukturen durch inneren Druck.",
-        "Eine noch nie aufgebaute Lernarchitektur als primäre Herausforderung."
+        "Beim zweiten Kind die Verbesserung des Selbstwertempfindens als Maß für die selbstständige Lernorganisation nutzen.",
+        "Das zweite Kind zerlegt eine neue Aufgabe zunehmend selbstständig in sinnvolle Arbeitsschritte.",
+        "Das erste Kind wagt bei einer bewerteten Aufgabe einen eigenen Lösungsversuch und kann nach einem Fehler weiterarbeiten.",
+        "Beim ersten Kind die Anzahl selbst erstellter Lernpläne als Maß für die Verringerung seiner Fehlerangst nutzen."
       ],
       "correct": [
         1,
         2
       ],
-      "feedback": "Annas grundlegende Lernstrukturen sind vorhanden. Unter innerem Druck greifen sie jedoch nicht zuverlässig. Ihre Handbremse sitzt somit an einer anderen Stelle als Rauls.",
-      "source": "Anna – Wenn Emotionen Struktur überlagern, S. 148–149."
+      "feedback": "Fortschritte zeigen sich passend zum Bedarf: Zugang zu vorhandenen Fähigkeiten trotz Belastung einerseits, eigenständige Lernorganisation andererseits. Beide Entwicklungsbereiche können sich wechselseitig unterstützen.",
+      "source": "Anna, S. 123–125; Raul, S. 144–146; Vergleich, S. 148–151."
     },
     {
-      "title": "Wenn die Schubladen noch fehlen",
-      "prompt": "Raul hat viele Ideen, weiß aber häufig nicht, wie er aus ihnen einen geordneten Lernprozess machen kann.",
-      "question": "Welche Schwierigkeiten stehen bei ihm besonders im Vordergrund?",
+      "title": "Zwei Wege, Potenzial zu entfalten",
+      "prompt": "Denken Sie an ein Kind, das Sie beim Lernen erlebt haben. Vielleicht erinnert es Sie an Anna, an Raul oder an beide. Ihre persönliche Erinnerung bleibt bei Ihnen.",
+      "question": "Welche Fragen ermöglichen einen begründeten Transfer?",
       "options": [
-        "Lernstoff portionieren und sinnvoll ordnen.",
-        "Zeit einschätzen und einen Anfang finden.",
-        "Wichtiges von Unwichtigem unterscheiden.",
-        "Vorhandene Lernstrukturen vor allem von perfektionistischem Leistungsdruck befreien."
+        "Wie kann die Entwicklung anhand eigener Ziele und beobachtbarer Fortschritte gemeinsam überprüft werden?",
+        "Unter welchen Bedingungen werden vorhandene Fähigkeiten zugänglich, und was verändert sich durch konkrete Hilfen?",
+        "Welche Beobachtungen sprechen für vorhandene Fähigkeiten und welche für noch fehlende Lernwerkzeuge?",
+        "Welcher Buchfall erklärt anhand des äußeren Verhaltens die Schwierigkeiten dieses Kindes?"
       ],
       "correct": [
         0,
         1,
         2
       ],
-      "feedback": "Raul braucht eine innere Architektur, die ihm hilft, sein Wissen zu handhaben. Der Aufbau grundlegender Lernwerkzeuge steht deshalb bei ihm im Vordergrund.",
-      "source": "Raul – Wenn Struktur nie aufgebaut wurde, S. 149."
-    },
-    {
-      "title": "Zweimal dieselbe Beobachtung – zweimal derselbe Pfad?",
-      "prompt": "Zwei Kinder sitzen vor ihren Aufgaben und beginnen nicht. Eines fürchtet, etwas falsch zu machen, das andere weiß nicht, wie es anfangen soll.",
-      "question": "Welche Schlussfolgerung entspricht dem Vergleich von Anna und Raul?",
-      "options": [
-        "Weil das äußere Verhalten gleich ist, sollte die Hilfeplanung gleich sein.",
-        "Das erste Kind braucht zwangsläufig eine tiefenpsychologische Therapie.",
-        "Das zweite Kind benötigt vorrangig mehr fachliche Übungsaufgaben.",
-        "Hinter dem ähnlichen Verhalten können unterschiedliche Hindernisse liegen, die genauer betrachtet werden sollten."
-      ],
-      "correct": [
-        3
-      ],
-      "feedback": "Das äußere Erscheinungsbild allein sagt uns noch nicht, wo ein Kind Unterstützung braucht. Annas und Rauls Geschichten zeigen, weshalb eine Hilfeplanung nach Schema F zu kurz greift.",
-      "source": "Unterschiede – Zwei Wege, ein ähnliches Ergebnis, S. 148–149."
-    },
-    {
-      "title": "Was brauchen beide für ihre innere Ordnung?",
-      "prompt": "Eine zuverlässige Lernsteuerung soll Anna und Raul helfen, ihr Potenzial besser zu nutzen.",
-      "question": "Welche Fähigkeiten gehören laut Buch zu dieser inneren Lernsteuerung?",
-      "options": [
-        "Prioritäten setzen.",
-        "Informationen ordnen.",
-        "Wissen abrufbar halten.",
-        "Unter Druck handlungsfähig bleiben."
-      ],
-      "correct": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "feedback": "Lernen verlangt mehr als Wissen. Innere Struktur und mentale Stabilität helfen dabei, anzufangen, Wichtiges zu erkennen und vorhandenes Wissen auch unter Belastung nutzen zu können.",
-      "source": "Gemeinsamkeiten – Wenn Lernen an Steuerung scheitert, S. 147–148."
-    },
-    {
-      "title": "Ein Sendeplan für die Studioregie",
-      "prompt": "Ein Kind verliert bei einem großen Aufgabenberg den Überblick und gerät zunehmend unter Druck.",
-      "question": "Welche Maßnahmen entsprechen der Checkliste für die Studioregie?",
-      "options": [
-        "Mit kleinen, überschaubaren Schritten beginnen.",
-        "Den Leistungsdruck erhöhen, damit die Regie wieder funktioniert.",
-        "Klare Startpunkte und Routinen schaffen.",
-        "Fehler als Teil der Lernaktivität betrachten."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Erinnern Sie sich an unsere Studioregie? Stressreduktion, äußere Struktur und Fehlerentlastung können helfen, die Bedingungen für das Lernen zu verbessern.",
-      "source": "Die Checkliste für die Studioregie, S. 149–150."
-    },
-    {
-      "title": "Die Regie darf üben",
-      "prompt": "Ein Kind braucht noch Unterstützung dabei, die einzelnen Schritte einer Aufgabe selbst zu planen.",
-      "question": "Welche Maßnahmen nennt das Buch zum Training der exekutiven Funktionen?",
-      "options": [
-        "Die Planung dauerhaft für das Kind übernehmen.",
-        "Aufgaben verkleinern.",
-        "Laut denken und Planung üben.",
-        "Strategien sichtbar machen."
-      ],
-      "correct": [
-        1,
-        2,
-        3
-      ],
-      "feedback": "Das Kind darf schrittweise lernen, seine eigene Regie zu übernehmen. Lautes Denken, sichtbare Strategien und kleinere Aufgaben helfen dabei, die notwendigen mentalen Werkzeuge aufzubauen.",
-      "source": "Die Checkliste für die Studioregie, S. 150."
-    },
-    {
-      "title": "Mit dir ist nichts falsch",
-      "prompt": "Zum Abschluss des mental-strukturellen Pfades blicken wir noch einmal auf Anna und Raul.",
-      "question": "Welche Schlussfolgerungen entsprechen dem Kurzfazit des Buches?",
-      "options": [
-        "Lernschwierigkeiten können im Planen und inneren Organisieren begründet sein, auch wenn fachliche Fähigkeiten vorhanden sind.",
-        "Mental-strukturelle Besonderheiten legen die weitere Lernentwicklung fest.",
-        "Kinder können lernen, ihre mentalen Werkzeuge zu stärken und Wissen verfügbarer zu machen.",
-        "Bei vorhandenem Potenzial reicht die Aufforderung zu mehr Anstrengung als Unterstützung aus."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "feedback": "Mental-strukturelle Besonderheiten können ein Ausgangspunkt für Wachstum sein. Anna und Raul zeigen uns, wie wertvoll es ist, den jeweils passenden Weg zur inneren Ordnung zu finden.",
-      "source": "Mental-Strukturelles – Kurzfazit, S. 151; Die Checkliste für die Studioregie, S. 149–150."
+      "feedback": "Fallgeschichten sind keine Schablonen. Die Unterscheidung von Fähigkeiten, Lernsteuerung und Belastungsbedingungen eröffnet individuelle Förderwege. Die eigene Erfahrung dient der Reflexion, nicht der Bewertung persönlicher Angaben.",
+      "source": "Vergleich und Kurzfazit, S. 147–151."
     }
   ],
-  "intro": "Zwei kluge Köpfe, zwei ganz unterschiedliche Herausforderungen.\n\nWährend bei Anna die innere Handbremse klemmte, fehlten Raul die Schubladen im Kopf.\n\nErinnern Sie sich an die beiden?\n\nLassen Sie uns gemeinsam herausfinden, warum ein ähnliches Erscheinungsbild so unterschiedliche Wege der Unterstützung erforderlich machen kann. Unser Warum-Tier darf dabei natürlich wieder mit auf Entdeckungsreise gehen."
+  "intro": "Zwei kluge Köpfe, zwei unterschiedliche Herausforderungen. Anna und Raul erinnern uns daran, dass ein ähnliches Ergebnis ganz verschiedene Wege der Unterstützung erfordern kann. In dieser Etappe nehmen wir beide Perspektiven mit in neue Situationen."
 }

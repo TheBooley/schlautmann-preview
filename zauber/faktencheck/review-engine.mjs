@@ -58,12 +58,14 @@ export function validStageData(data, expected) {
   if (!data || typeof data !== "object" || Array.isArray(data)
     || !expected || typeof expected !== "object" || Array.isArray(expected)) return false;
   if (!validStageId(expected.id)
-    || !Number.isInteger(expected.stage) || expected.stage < 2 || expected.stage > 12
+    || !Number.isInteger(expected.stage) || expected.stage < 1 || expected.stage > 12
     || !Number.isInteger(expected.questionCount) || expected.questionCount < 1) return false;
   const requiredTextFields = ["path", "title", "status"];
   if (requiredTextFields.some(field => typeof expected[field] !== "string" || !expected[field].trim())
     || [...requiredTextFields, "review"].some(field => typeof data[field] !== "string" || !data[field].trim())) return false;
   return data.schemaVersion === 1
+    && typeof expected.questionVersion === "string" && /^[a-f0-9]{64}$/.test(expected.questionVersion)
+    && data.questionVersion === expected.questionVersion
     && data.id === expected.id
     && data.stage === expected.stage
     && data.path === expected.path
@@ -124,7 +126,8 @@ export function writeProgress(progress, storage) {
   }
 }
 
-export function validDraft(draft, questions) {
+export function validDraft(draft, questions, questionVersion) {
+  if (typeof questionVersion !== "string" || draft?.questionVersion !== questionVersion) return false;
   if (!draft || !Array.isArray(draft.answers) || !Number.isInteger(draft.index)) return false;
   if (draft.answers.length !== questions.length || draft.index < 0 || draft.index >= questions.length) return false;
   return draft.answers.every((selected, index) => Array.isArray(selected)

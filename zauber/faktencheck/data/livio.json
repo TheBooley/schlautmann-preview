@@ -7,286 +7,215 @@
   "title": "Livio und die Dyskalkulie",
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
-  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "2e94d833a751bb0fc0e5717024640a4730ca3cf506c66d42d5bc0bab7377dfac",
   "questions": [
     {
-      "title": "Bevor wir überhaupt über Zahlen sprechen …",
-      "prompt": "Erinnern Sie sich an Livios erste lerntherapeutische Stunde und daran, wie zurückhaltend er seinem Gegenüber begegnete?",
-      "question": "Welche Maßnahmen dienten zunächst dem Beziehungs- und Vertrauensaufbau?",
+      "title": "Ein gemeinsamer Anfang",
+      "prompt": "Livio begegnet der Therapeutin zunächst sehr zurückhaltend. Sie stimmt ihre Körpersprache und Stimme behutsam auf ihn ab, lässt ihm Zeit und reduziert den direkten Blickkontakt.",
+      "question": "Welche Einordnung beschreibt das Pacing in dieser Situation besonders genau?",
       "options": [
-        "Die Therapeutin passte ihre Körpersprache an Livio an.",
-        "Sie reduzierte den Blickkontakt und sprach leise.",
-        "Sie forderte Livio gezielt auf, seine Schwierigkeiten zu verbalisieren.",
-        "Sie gab Livio Zeit und Raum, in der Situation anzukommen."
+        "Pacing bezeichnet hier die Anpassung des Schwierigkeitsgrads an das mathematische Leistungsniveau.",
+        "Die Fachkraft führt durch eigenes Modellverhalten eine neue Gesprächsstruktur ein, an die Livio sich anpassen soll.",
+        "Die therapeutische Fachkraft passt ihr Verhalten an Livios aktuelle Signale an, um Kontakt und Sicherheit aufzubauen.",
+        "Die Fachkraft erhebt über das nonverbale Verhalten vor allem den Stand seiner sprachlichen Entwicklung."
+      ],
+      "correct": [
+        2
+      ],
+      "feedback": "Der sichere Kontakt steht am Anfang. Pacing bedeutet hier, das Gegenüber wahrzunehmen und sich behutsam auf dessen Kommunikationsweise einzustellen. Aus der Zurückhaltung allein folgen keine Aussagen über mathematische Fähigkeiten.",
+      "source": "Lernen im Team, S. 75–76."
+    },
+    {
+      "title": "Ein Befund und seine Vorgeschichte",
+      "prompt": "Ein Kind wurde sehr früh geboren und erzielt in einem standardisierten Rechentest deutlich unterdurchschnittliche Werte. Es benutzt ungewöhnliche Rechenstrategien.",
+      "question": "Welche Entscheidungen entsprechen der multifaktoriellen Betrachtung im Buch?",
+      "options": [
+        "Den Rechentest als Einordnung der beobachteten Leistung nutzen und die verwendeten Strategien ergänzend untersuchen.",
+        "Das Ausmaß des Rechenrückstands nutzen, um den Anteil frühgeburtsbedingter Faktoren am Befund zu bestimmen.",
+        "Die Entwicklungsgeschichte als möglichen Risikofaktor berücksichtigen und mit den weiteren Befunden zusammenführen.",
+        "Die Frühgeburt als gemeinsame Erklärung der Auffälligkeiten einordnen und die weiteren Befunde dieser Hypothese zuordnen."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "feedback": "Entwicklungsgeschichte, standardisierte Ergebnisse und qualitative Beobachtungen liefern unterschiedliche Informationen. Ein Risikofaktor ist von einer nachgewiesenen individuellen Ursache zu unterscheiden.",
+      "source": "Anamnese, S. 73; Multifaktorielles, S. 78–80; Rechnen und Teilleistungen, S. 83–84."
+    },
+    {
+      "title": "Zahlen benennen und Zahlen verstehen",
+      "prompt": "Ein Kind sagt die Zahlwortreihe flüssig auf und schreibt Ziffern sicher. Es beurteilt eine groß gedruckte 3 als größer als eine klein gedruckte 9 und zählt einfache Mengenoperationen einzeln ab.",
+      "question": "Welche Bereiche verdienen aufgrund dieser Beobachtungen eine gezielte Betrachtung?",
+      "options": [
+        "Das Verständnis von Mengenbeziehungen und Mengenoperationen.",
+        "Die Bedeutung von Zahlgrößen unabhängig von der grafischen Größe des Symbols.",
+        "Die Automatisierung der Zahlwortreihe und der geschriebenen Ziffern.",
+        "Das Verstehen der Zahlzeichen als Mengenrepräsentationen, über ihre Benennung hinaus."
       ],
       "correct": [
         0,
         1,
         3
       ],
-      "feedback": "Obwohl der fachliche Auftrag bereits klar war, standen zunächst ganz andere Dinge im Vordergrund. Livio brauchte einen sicheren Ort und ein Gegenüber, das sich auf ihn einließ. Erinnern Sie sich an das Pacing? Durch diese behutsame Anpassung konnten Livio und seine Therapeutin langsam zu einem Team werden.",
-      "source": "Lernen im Team – Livios Start, S. 75–76."
+      "feedback": "Ein namentlicher Zahlbegriff ist vom Verständnis der Menge und Größe zu unterscheiden. Livios Beispiel macht deutlich, dass die Bedeutung der Zahl unabhängig vom Aussehen des Zeichens entwickelt werden muss.",
+      "source": "Mengen- und Zahlbegriff, S. 95–96."
     },
     {
-      "title": "Wenn Zahlen noch keine Bedeutung haben …",
-      "prompt": "Ein Kind kann Zahlen flüssig aufsagen und schreiben. Beim Vergleichen kleiner Mengen zeigt es jedoch erhebliche Unsicherheiten.",
-      "question": "Welche Schlussfolgerungen sind berechtigt?",
+      "title": "Livios Urwald",
+      "prompt": "Beim Rechnen müssen Zahlen erkannt, gespeichert und in einer sinnvollen Reihenfolge verarbeitet werden. Auch räumliche Beziehungen spielen eine Rolle.",
+      "question": "Welche Zuordnungen entsprechen den im Buch beschriebenen Teilleistungen?",
       "options": [
-        "Das Aufsagen der Zahlenfolge belegt noch kein gesichertes Mengenverständnis.",
-        "Die Fähigkeit, Zahlen zu schreiben, setzt einen gefestigten Zahlbegriff voraus.",
-        "Das Mengenverständnis sollte genauer untersucht werden.",
-        "Die Beobachtung reicht zur Diagnose einer Dyskalkulie aus."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "feedback": "Zahlen einen Namen geben zu können und zu verstehen, wofür sie stehen, sind zwei unterschiedliche Fähigkeiten. Genau dieser Unterschied begegnet uns bei Livio. Für eine Diagnose brauchen wir mehr als eine einzelne Beobachtung.",
-      "source": "Mengen- und Zahlbegriff, S. 95–96; Fachliche Learnings, S. 104."
-    },
-    {
-      "title": "Rechenschwäche oder Dyskalkulie?",
-      "prompt": "Zwei Kinder zeigen vergleichbare Schwierigkeiten im Mathematikunterricht.",
-      "question": "Welche Aussagen treffen zu?",
-      "options": [
-        "Der Begriff Rechenschwäche beschreibt zunächst eine Auffälligkeit, nicht zwingend deren Ursache.",
-        "Eine Dyskalkulie kann auch bei hoher allgemeiner Intelligenz vorliegen.",
-        "Vergleichbare Rechenleistungen sprechen für vergleichbare Entstehungsbedingungen.",
-        "Die Unterscheidung kann für die Wahl der Förderung bedeutsam sein."
+        "Ähnliche Zahlwörter auseinanderhalten – akustische Differenzierung.",
+        "Die Reihenfolge gesehener Ziffern erfassen – optische Serialität.",
+        "Die räumliche Lage von Gegenständen zueinander erfassen – Raumorientierung.",
+        "Eine zuvor gehörte Zahlenfolge behalten – akustische Serialität."
       ],
       "correct": [
         0,
         1,
-        3
-      ],
-      "feedback": "Ähnliche Schwierigkeiten bedeuten nicht automatisch, dass zwei Kinder dieselbe Unterstützung brauchen. Erst der Blick auf die Entstehungsbedingungen ermöglicht eine passende Hilfeplanung.",
-      "source": "Was ist Dyskalkulie?, S. 92–93; Fachliche Learnings, S. 103."
-    },
-    {
-      "title": "Ein Puzzle mit vielen Teilen",
-      "prompt": "Erinnern Sie sich an Livios Vorgeschichte und seine Frühgeburt?",
-      "question": "Welche Schlussfolgerung ist fachlich gerechtfertigt?",
-      "options": [
-        "Eine Frühgeburt erklärt bei Livio eindeutig die Entstehung der Dyskalkulie.",
-        "Neurobiologische Lernstörungen sind unabhängig von der individuellen Entwicklungsgeschichte zu betrachten.",
-        "Verschiedene Risikofaktoren können an der Entstehung einer Dyskalkulie beteiligt sein.",
-        "Bei bekannter Frühgeburt ist eine differenzierte Befunderhebung nachrangig."
-      ],
-      "correct": [
         2
       ],
-      "feedback": "Eine Frühgeburt kann ein Puzzleteil sein. Sie erklärt aber nicht zwangsläufig das gesamte Bild. Risikofaktoren und nachgewiesene individuelle Ursachen sind voneinander zu unterscheiden.",
-      "source": "Ursachen – Multifaktorielles in der Dyskalkulie, S. 78–80."
+      "feedback": "Das Behalten gehört zum Gedächtnis, das Erfassen von Reihenfolgen zur Serialität. Die Teilleistungen sind für die Förderplanung zu unterscheiden. Aus einzelnen Fehlern lässt sich keine eindeutige Teilleistungsdiagnose ableiten.",
+      "source": "Urwald und Teilleistungen konkret, S. 84–86.",
+      "anchor": "../../assets/zauber/urwaldmetapher.png"
     },
     {
-      "title": "Dasselbe Ergebnis, zwei verschiedene Wege",
-      "prompt": "Zwei Kinder erreichen in einem standardisierten Rechentest denselben Prozentrang.",
-      "question": "Welche Informationen können für die weitere Hilfeplanung zusätzlich bedeutsam sein?",
+      "title": "Zuerst ohne Zahlzeichen",
+      "prompt": "Livio beginnt mit nonsymbolischen Materialien. Später arbeitet er handelnd mit Mengen und schließlich auch auf Papier.",
+      "question": "Welche Aussagen treffen den Sinn dieser individuellen Förderabfolge?",
       "options": [
-        "Die verwendeten Rechenstrategien.",
-        "Die individuelle Entwicklungsgeschichte.",
-        "Die Ergebnisse ergänzender Untersuchungen.",
-        "Die emotionale Belastung beim Rechnen."
+        "Die nonsymbolische Arbeit bildet vor allem die motorischen Bewegungen beim Schreiben der Ziffern nach.",
+        "Die Abfolge der Darstellungsebenen richtet sich nach dem für die Altersstufe vorgesehenen schulischen Zahlenraum.",
+        "Die Arbeit ohne Ziffern eröffnet die Möglichkeit, zunächst bestimmte Wahrnehmungsanforderungen zu bearbeiten und Sicherheit aufzubauen.",
+        "Die anschließenden handelnden Übungen verbinden grundlegende Erfahrungen mit dem mathematischen Inhalt."
       ],
       "correct": [
-        0,
-        1,
         2,
         3
       ],
-      "feedback": "Ein Testergebnis verrät uns etwas über die Leistung. Für eine individuelle Hilfeplanung interessiert uns darüber hinaus, wie diese Leistung zustande kommt und was sie dem Kind abverlangt.",
-      "source": "Anamnese, S. 73; Lernen im Team, S. 76; Rechnen, Teilleistungen, Sinneswahrnehmung, S. 83–84; Fachliche Learnings, S. 104."
+      "feedback": "Der Beginn war an Livios Bedarf angepasst. Optische Differenzierung, räumliche Vorstellung und Vertrauen wurden zunächst ohne Zahlzeichen unterstützt; anschließend kamen handelnde und symbolische Aufgaben hinzu. Das ist keine starre Reihenfolge für jedes Kind.",
+      "source": "Nonsymbolischer Beginn, S. 86–87."
     },
     {
-      "title": "Rechnen trainieren – ganz ohne Zahlen?",
-      "prompt": "Erinnern Sie sich an Livios nonsymbolischen Förderbeginn mit Materialien ohne Zahlen und Schriftzeichen?",
-      "question": "Welchen fachlichen Sinn konnte dieses Vorgehen bei Livio haben?",
+      "title": "Livios eigene Logik",
+      "prompt": "Ein Kind kommt bei mehreren Rechenaufgaben zu falschen Ergebnissen. Es erklärt einen wiederkehrenden selbst entwickelten Rechenweg, der in bestimmten Fällen funktioniert.",
+      "question": "Welche Arbeitsschritte nutzen diesen Befund im Sinne der Livio-Logik?",
       "options": [
-        "Die optische Differenzierung kann zunächst ohne Zahlensymbole trainiert werden.",
-        "Das räumliche Vorstellungsvermögen kann gezielt gefördert werden.",
-        "Berührungsängste können abgebaut werden.",
-        "Der Aufbau mathematischen Verständnisses wird dadurch überflüssig."
+        "Die eigene Denkleistung des Kindes anerkennen und daran einen nachvollziehbaren tragfähigen Rechenweg entwickeln.",
+        "Die Regelmäßigkeiten und Grenzen des bisherigen Vorgehens gemeinsam untersuchen.",
+        "Die fehlerhaften Aufgaben nach Rechenart gruppieren und daraus die innere Logik des Kindes ableiten.",
+        "Die selbst entwickelte Strategie als gleichwertigen Rechenweg akzeptieren, sobald sie für das Kind nachvollziehbar ist."
       ],
       "correct": [
         0,
-        1,
-        2
+        1
       ],
-      "feedback": "Bei Livio konnten wir zunächst die optische Differenzierung und das räumliche Vorstellungsvermögen trainieren und dabei Berührungsängste abbauen. Später kamen erste handelnde mathematische Übungen hinzu, danach die Arbeit auf Papier.",
-      "source": "Livio und die Teilleistungen – Nonsymbolischer Beginn, S. 86–87."
-    },
-    {
-      "title": "Was unser Gehirn beim Rechnen alles leistet",
-      "prompt": "Erinnern Sie sich an Delias Urwald? Auch beim Rechnen spielen unterschiedliche Teilleistungen zusammen.",
-      "question": "Welche Zuordnungen sind korrekt?",
-      "options": [
-        "Ähnlich aussehende Ziffern unterscheiden – optische Differenzierung.",
-        "Eine vorgegebene Reihenfolge erfassen – Serialität.",
-        "Links und rechts unterscheiden – Raumgefühl und Körperschema.",
-        "Eine gehörte Zahlenfolge behalten – akustische Differenzierung."
-      ],
-      "correct": [
-        0,
-        1,
-        2
-      ],
-      "feedback": "Das Behalten gehörter Zahlen beansprucht das akustische Gedächtnis. Die Differenzierung hingegen ermöglicht das Unterscheiden ähnlich klingender Informationen.",
-      "source": "Teilleistungen konkret, S. 85–86."
-    },
-    {
-      "title": "Auf Trüffelsuche – die Livio-Logik",
-      "prompt": "Ein Kind gelangt bei ähnlichen Rechenaufgaben wiederholt zu falschen Ergebnissen. Bei genauerem Hinsehen lässt sich jedoch ein System in seinen Fehlern entdecken.",
-      "question": "Was ist für die lerntherapeutische Arbeit besonders wertvoll?",
-      "options": [
-        "Die innere Logik des Kindes nachvollziehen.",
-        "Die bisherige Strategie allein aufgrund ihrer Originalität beibehalten.",
-        "Die eigenständige Denkleistung des Kindes würdigen.",
-        "Gemeinsam einen mathematisch tragfähigen Lösungsweg entwickeln."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Manchmal steckt hinter einer falschen Lösung eine ganz erstaunliche kognitive Leistung. Wenn wir die Logik des Kindes entdecken, können wir seine bisherige Anstrengung würdigen und zugleich einen verständlichen, tragfähigen Rechenweg aufbauen. Genau dafür brauchen wir unsere Trüffelschweinchen-Nase.",
+      "feedback": "Die Fehler verraten etwas über den Denkweg. Wer die innere Logik versteht, kann vorhandene Ressourcen nutzen und eine mathematisch tragfähige Strategie erarbeiten.",
       "source": "Die Livio-Logik, S. 94–95."
     },
     {
-      "title": "Rund oder dreieckig – spielt das eine Rolle?",
-      "prompt": "Erinnern Sie sich an Livios Aufgabe mit den runden Plättchen und den Dreiecken? Er konnte die Mengen nicht gleichsetzen, weil die Formen verschieden waren.",
-      "question": "Welches mathematische Verständnis steht hier besonders im Fokus?",
+      "title": "Dieselbe Menge in anderer Form",
+      "prompt": "Ein Kind legt zu zehn Kreisen zehn Dreiecke. Nachdem die Dreiecke zusammengeschoben wurden, meint es, die beiden Reihen enthielten unterschiedlich viele Teile.",
+      "question": "Welches Lernziel passt unmittelbar zu dieser Beobachtung?",
       "options": [
-        "Das Verständnis der Reihenfolge von Zahlen.",
-        "Das Verständnis, dass eine Anzahl unabhängig von der Form der Gegenstände ist.",
-        "Die sichere Anwendung einer Rechenoperation.",
-        "Die Automatisierung der Zahlwortreihe."
+        "Die Ordinalzahl als Bezeichnung einer Position in einer Reihe sicher anwenden.",
+        "Die Zahlwortreihe in beide Richtungen möglichst flüssig aufsagen.",
+        "Den Operatoraspekt einer Zahl durch wiederholte Handlungen darstellen.",
+        "Die Gleichheit einer Anzahl trotz unterschiedlicher Anordnung und Form verstehen."
+      ],
+      "correct": [
+        3
+      ],
+      "feedback": "Die Anzahl bleibt beim Umsortieren gleich, solange nichts hinzugefügt oder entfernt wird. Dieses Verständnis unterscheidet sich von Zahlwortreihe, Position und Operatoraspekt.",
+      "source": "Mengen- und Zahlbegriff, S. 95."
+    },
+    {
+      "title": "Die unterschiedlichen Aufgaben der Sieben",
+      "prompt": "Eine Sieben begegnet einem Kind auf dem Bus, am Maßband, beim Wettlauf und in einer Mengenaufgabe.",
+      "question": "Welche Zuordnungen sind korrekt?",
+      "options": [
+        "Der siebte Platz im Wettlauf – Ordinalzahl.",
+        "Die Buslinie 7 – Maßzahl.",
+        "Sieben Zentimeter – Maßzahl.",
+        "Sieben Murmeln – Kardinalzahl."
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "feedback": "Zahlen bezeichnen unter anderem Mengen, Positionen, Maße oder Kennzeichnungen. Die Buslinie verwendet die Zahl als Code, nicht als Mengen- oder Maßangabe.",
+      "source": "Zahl ist nicht gleich Zahl, S. 95–96."
+    },
+    {
+      "title": "Das ANS",
+      "prompt": "Zwei Kinder vergleichen auf einen kurzen Blick Mengen von Gegenständen, ohne Zeit zum Abzählen zu haben. Anschließend sollen sie exakt ermitteln, wie viele Gegenstände vorhanden sind.",
+      "question": "Welche Leistung beschreibt die Funktion des Approximate Number System unmittelbar?",
+      "options": [
+        "Die genaue Bestimmung einer größeren Menge durch Zuordnung von Zahlwörtern zu Gegenständen.",
+        "Das ungefähre Einschätzen des Mengenunterschieds ohne exaktes Zählen.",
+        "Die Verknüpfung eines Zahlwortes mit seiner schriftlichen Ziffer.",
+        "Das unmittelbare Erkennen einer vertrauten Rechenoperation aus dem Langzeitgedächtnis."
       ],
       "correct": [
         1
       ],
-      "feedback": "Zehn Kreise und zehn Dreiecke haben trotz ihrer unterschiedlichen Eigenschaften etwas gemeinsam: ihre Anzahl. Was für uns selbstverständlich erscheint, ist eine bedeutsame mathematische Erkenntnis.",
-      "source": "Mengen- und Zahlbegriff, S. 95."
+      "feedback": "Das ANS unterstützt die ungefähre Mengenerfassung. Exaktes Zählen, symbolische Zuordnung und Abruf von Rechenfakten sind davon zu unterscheidende Prozesse.",
+      "source": "Deep Dive: Was sagt die Neurowissenschaft?, S. 97."
     },
     {
-      "title": "Eine Sieben ist nicht immer dieselbe Sieben",
-      "prompt": "Zahlen begegnen uns im Alltag mit ganz unterschiedlichen Bedeutungen.",
-      "question": "Welche Zuordnungen sind korrekt?",
+      "title": "Wenn der Zahlensinn mehr Kraft verlangt",
+      "prompt": "Im Deep Dive beschreibt das Buch Unterschiede in der Beteiligung bestimmter Hirnareale beim Rechnen. Livio benötigt für mathematische Aufgaben erhebliche Konzentration.",
+      "question": "Welche Zuordnungen greifen die dort dargestellten Zusammenhänge auf?",
       "options": [
-        "Sieben Äpfel – Kardinalzahl.",
-        "Der siebte Platz im Wettlauf – Ordinalzahl.",
-        "Die Telefonnummer 67171 – Kardinalzahl.",
-        "Die Buslinie 7 – Codierungsaspekt."
+        "Visuell-räumliches Arbeitsgedächtnis – langfristiger Abruf automatisierter Rechenfakten.",
+        "Intraparietaler Sulcus – primäre Verarbeitung phonologischer Strukturen beim Lesen.",
+        "Intraparietaler Sulcus – Verarbeitung von Mengen und Zahlgrößen.",
+        "Verstärkte Beanspruchung frontaler Bereiche – Beteiligung von Planung und kognitiver Kontrolle."
       ],
       "correct": [
-        0,
-        1,
+        2,
         3
       ],
-      "feedback": "Mal verrät uns eine Zahl, wie viele Dinge vorhanden sind. Mal bezeichnet sie eine Position und manchmal dient sie lediglich der Kennzeichnung. Ein gefestigter Zahlbegriff umfasst weit mehr als die Kenntnis der Ziffern.",
-      "source": "Mengen- und Zahlbegriff, S. 95–96."
+      "feedback": "Im Buch werden der IPS mit Mengen und Zahlgrößen sowie frontale Bereiche mit Planung und Kontrolle verbunden. Das visuell-räumliche Arbeitsgedächtnis hält und verarbeitet räumlich-visuelle Informationen vorübergehend; es ist vom langfristigen Abruf von Rechenfakten zu unterscheiden. Die Forschungsbefunde sind Gruppenbefunde, keine individuellen Diagnosekriterien.",
+      "source": "Deep Dive: Was sagt die Neurowissenschaft?, S. 97–98."
     },
     {
-      "title": "Ein Gefühl für Mengen",
-      "prompt": "Unser Approximate Number System – kurz ANS – unterstützt uns dabei, Mengen intuitiv einzuschätzen.",
-      "question": "Welche Fähigkeit lässt sich diesem System besonders zuordnen?",
+      "title": "Wenn eine Rechnung im Text versteckt ist",
+      "prompt": "Ein Kind löst eine isolierte Subtraktionsaufgabe sicher. Bei einer Sachaufgabe mit derselben mathematischen Struktur wählt es eine andere Operation.",
+      "question": "Welche Beobachtungen helfen, die zusätzliche Schwierigkeit genauer einzuordnen?",
       "options": [
-        "Das Abrufen auswendig gelernter Einmaleinsaufgaben.",
-        "Das exakte Benennen der Anzahl einer großen Menge.",
-        "Das Schreiben mehrstelliger Zahlen.",
-        "Das ungefähre Vergleichen zweier größerer Mengen, ohne sie abzuzählen."
-      ],
-      "correct": [
-        3
-      ],
-      "feedback": "Wir können beispielsweise auf einen Blick erkennen, in welchem von zwei Körbchen deutlich mehr Bälle liegen. Dieses ungefähre Mengenverständnis kommt ohne Zahlwörter und ohne exaktes Abzählen aus.",
-      "source": "Deep Dive – Was sagt die Neurowissenschaft?, S. 97."
-    },
-    {
-      "title": "Wenn Zahlen flirren",
-      "prompt": "Im neurowissenschaftlichen Deep Dive begegnete uns der intraparietale Sulcus (IPS).",
-      "question": "Welche Aussagen treffen zu?",
-      "options": [
-        "Er spielt beim intuitiven Erfassen von Zahlengrößen eine wichtige Rolle.",
-        "Bei Kindern mit Dyskalkulie ist er häufig weniger aktiv.",
-        "Seine Hauptaufgabe besteht im Abrufen auswendig gelernter Rechenergebnisse.",
-        "Kinder mit Dyskalkulie können vermehrt frontale Hirnareale beim Rechnen beanspruchen."
-      ],
-      "correct": [
-        0,
-        1,
-        3
-      ],
-      "feedback": "Im Gehirn von Kindern mit Dyskalkulie können Rechenprozesse anders ablaufen. Was anderen Kindern vergleichsweise leichtfällt, kann ihnen erheblich mehr Konzentration und Planungsleistung abverlangen. Erinnern Sie sich an unser inneres Navigationssystem?",
-      "source": "Deep Dive – Was sagt die Neurowissenschaft?, S. 97–98."
-    },
-    {
-      "title": "Mit Vollgas den Berg hinauf",
-      "prompt": "Ein Kind benötigt beim Rechnen viel Zeit. Nach wenigen Aufgaben wirkt es erschöpft und zunehmend unkonzentriert.",
-      "question": "Welche Überlegungen sind fachlich sinnvoll?",
-      "options": [
-        "Das Arbeitsgedächtnis kann beim Rechnen besonders stark beansprucht sein.",
-        "Die nachlassende Konzentration spricht eher für mangelnde Anstrengung als für Überforderung.",
-        "Konkrete Mengenmaterialien können helfen, sich Rechenwege zu merken.",
-        "Eine hohe allgemeine Intelligenz schließt solche Belastungen weitgehend aus."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "feedback": "Erinnern Sie sich an unser Auto, das mit voller Motorleistung einen steilen Berg hinauffährt? Was von außen nach nachlassender Konzentration aussieht, kann das Ergebnis einer enormen inneren Anstrengung sein.",
-      "source": "Deep Dive – Was sagt die Neurowissenschaft?, S. 97–98."
-    },
-    {
-      "title": "Wenn aus Worten Mathematik werden soll",
-      "prompt": "Ein Kind kann eine Subtraktionsaufgabe lösen, scheitert jedoch an einer Sachaufgabe mit derselben Rechenoperation.",
-      "question": "Welche Aussagen zu den Anforderungen einer Sachaufgabe treffen zu?",
-      "options": [
-        "Der sprachliche Inhalt der Aufgabe muss verstanden werden.",
-        "Relevante Informationen müssen von unwichtigen unterschieden werden.",
-        "Aus dem beschriebenen Sachverhalt muss eine passende Rechenoperation abgeleitet werden.",
-        "Wer die erforderliche Rechenoperation beherrscht, verfügt damit bereits über alle Voraussetzungen zum Lösen der Sachaufgabe."
+        "Wie es den beschriebenen Sachverhalt durch eine Skizze, Mengen oder eine Rechnung darstellt.",
+        "Ob es die ausgewählte Rechenoperation auch bei reinen Rechenaufgaben sicher ausführt.",
+        "Wie es sprachliche Beziehungen und relevante Angaben im Text versteht.",
+        "Wie sicher die Zahlwortreihe ist, als Maß für das Verständnis der Sachaufgabe."
       ],
       "correct": [
         0,
         1,
         2
       ],
-      "feedback": "Bei Sachaufgaben treffen sprachliche und mathematische Anforderungen aufeinander. Wer die Rechenoperation beherrscht, hat damit noch nicht zwangsläufig alle Voraussetzungen für das Lösen einer Sachaufgabe erworben.",
+      "feedback": "Sachaufgaben verbinden sprachliche Analyse und mathematische Übersetzung. Die Untersuchung einzelner Schritte hilft, zwischen Textverständnis, Wahl der Operation und Ausführung zu unterscheiden.",
       "source": "Sachaufgaben – eine doppelte Herausforderung, S. 96."
     },
     {
-      "title": "Erst das Fundament, dann die Stockwerke",
-      "prompt": "Ein Kind kann einige Rechenergebnisse auswendig abrufen, zählt aber bei anderen einfachen Aufgaben weiterhin jeden einzelnen Schritt ab.",
-      "question": "Welche Überlegungen sind für die Förderung sinnvoll?",
+      "title": "Vom Rechnen zur Teilhabe",
+      "prompt": "Ein Kind entwickelt im Zusammenhang mit anhaltenden Rechenproblemen erhebliche Schulangst und zieht sich im schulischen Alltag zunehmend zurück. Seine Familie möchte wissen, worauf der im Buch erläuterte Weg der Eingliederungshilfe schaut.",
+      "question": "Welche Informationen sind für die dort dargestellte Einzelfallbetrachtung neben der Rechenleistung besonders relevant?",
       "options": [
-        "Das Verständnis von Mengen und Mengenbeziehungen genauer betrachten.",
-        "Die Förderung sollte sich zunächst auf das Wiederholen und Auswendiglernen von Rechenergebnissen konzentrieren.",
-        "Vorhandene Strategien als Ausgangspunkt für die Entwicklung tragfähiger Rechenwege nutzen.",
-        "Auswendig gelernte Ergebnisse als hinreichenden Nachweis eines gesicherten Zahlverständnisses betrachten."
+        "Die Auswirkungen der seelischen Beeinträchtigung auf die bestehende oder zu erwartende gesellschaftliche Teilhabe.",
+        "Die Dauer und fachliche Einschätzung der seelischen Beeinträchtigung.",
+        "Die Höhe des Prozentrangs als standardisiertes Maß der gesellschaftlichen Teilhabe.",
+        "Die medizinische Bezeichnung der Lernstörung als Kriterium für die Dauer der seelischen Beeinträchtigung."
       ],
       "correct": [
         0,
-        2
+        1
       ],
-      "feedback": "Wie bei Livio lohnt sich zunächst ein Blick auf die bisherige Rechenlogik des Kindes. Das sichere Verständnis von Mengen und Zahlen bildet das Fundament, auf dem wir nachvollziehbare Rechenstrategien aufbauen können.",
-      "source": "Die Livio-Logik und Mengen- und Zahlbegriff, S. 94–96; Lerntherapie bei Dyskalkulie, S. 99."
-    },
-    {
-      "title": "Wenn aus Rechenproblemen Teilhabeprobleme werden",
-      "prompt": "Ein Kind mit Dyskalkulie entwickelt massive Schulängste, zieht sich zunehmend zurück und erlebt sich selbst als unfähig.",
-      "question": "Welche Aussagen zur Eingliederungshilfe nach § 35a SGB VIII treffen laut den im Buch dargestellten Voraussetzungen zu?",
-      "options": [
-        "Eine Dyskalkuliediagnose allein begründet einen Anspruch auf Eingliederungshilfe.",
-        "Eine bestehende oder zu erwartende Beeinträchtigung der gesellschaftlichen Teilhabe infolge der seelischen Beeinträchtigung ist von Bedeutung.",
-        "Ein bestimmter Prozentrang ist im Gesetz als alleinige Anspruchsvoraussetzung festgelegt.",
-        "Die seelische Gesundheit muss mit hoher Wahrscheinlichkeit länger als sechs Monate vom alterstypischen Zustand abweichen."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "feedback": "Hier geht es um weit mehr als Mathematikleistungen. Bei der Eingliederungshilfe stehen die seelische Gesundheit und die daraus resultierende bestehende oder drohende Beeinträchtigung der Teilhabe im Mittelpunkt. Ein Testwert allein kann diese Zusammenhänge nicht abbilden.",
-      "source": "Deep Dive – das Jugendamt, S. 80–83; § 35a SGB VIII im Anhang, S. 346."
+      "feedback": "Das Buch erläutert den Zusammenhang zwischen seelischer Gesundheit und Teilhabe. Die Lernleistung allein bildet beides nicht ab. Diese Frage prüft das Verständnis des Buchabschnitts, nicht die rechtliche Entscheidung über einen konkreten Antrag.",
+      "source": "Deep Dive – das Jugendamt, S. 80–83; Anhang § 35a SGB VIII, S. 346."
     }
-  ]
+  ],
+  "intro": "Bei Delia haben Sie erlebt, was alles geschehen muss, bevor ein Wort auf dem Papier landet. Livio zeigt uns nun, wie viel Bedeutung hinter einer scheinbar einfachen Zahl steckt. Und er erinnert uns daran, dass ein Kind zunächst einen sicheren Ort zum Lernen braucht."
 }

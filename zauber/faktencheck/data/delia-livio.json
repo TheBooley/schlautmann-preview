@@ -7,199 +7,147 @@
   "title": "Delia und Livio – Gemeinsamkeiten und Unterschiede",
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
-  "review": "Entwicklungsvorschau zur fachlichen Abnahme.",
+  "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
+  "questionVersion": "3f57ca0cfddde379135d08cd155b6c317ba74fc1a7eb62b5d89443b238f8b418",
   "questions": [
     {
-      "title": "Zwei Kinder, zwei Herausforderungen",
-      "prompt": "Delia hat Schwierigkeiten mit Buchstaben, Livio mit Zahlen.",
-      "question": "Was verbindet die beiden auf fachlicher Ebene?",
+      "title": "Zwei verschiedene Lernbereiche",
+      "prompt": "Delia zeigt anhaltende Schwierigkeiten beim Schreiben, Livio beim Mengen- und Zahlverständnis. Bei beiden werden spezifische Lernvoraussetzungen genauer untersucht.",
+      "question": "Welche Schlussfolgerungen verbindet das Vergleichskapitel?",
       "options": [
-        "Ihre Schwierigkeiten betreffen spezifische Teilfunktionen.",
-        "Ihre Schwierigkeiten lassen auf eine verminderte allgemeine Intelligenz schließen.",
-        "Ihre Lernschwierigkeiten haben eine neurobiologische Grundlage.",
-        "Ihre Schwierigkeiten können auch ihr emotionales Wohlbefinden beeinflussen."
-      ],
-      "correct": [
-        0,
-        2,
-        3
-      ],
-      "feedback": "Bei Delia und Livio sind spezifische Lernvoraussetzungen betroffen, nicht ihre allgemeine Intelligenz. Beide Lernstörungen haben neurobiologische Grundlagen und können sich auf das emotionale Wohlbefinden auswirken.",
-      "source": "Was Legasthenie und Dyskalkulie verbindet, S. 106–107."
-    },
-    {
-      "title": "Wenn Buchstaben und Zahlen das Selbstbild verändern",
-      "prompt": "Ein Kind mit Legasthenie und ein Kind mit Dyskalkulie entwickeln beide ein ausgeprägtes Vermeidungsverhalten.",
-      "question": "Welche Aussagen treffen zu?",
-      "options": [
-        "Vermeidungsverhalten ermöglicht die Unterscheidung zwischen Legasthenie und Dyskalkulie.",
-        "Beide Lernstörungen können das Selbstbild beeinträchtigen.",
-        "Schulangst und Rückzug können bei beiden als Sekundärsymptome auftreten.",
-        "Emotionale Belastungen gehören ausschließlich zur Legasthenie."
+        "Die neurobiologische Einordnung liefert zugleich die Information, welche fachlichen Strategien die Kinder beim Schreiben oder Rechnen nutzen.",
+        "Beide Fallgeschichten beschreiben spezifische Lernschwierigkeiten und nicht eine umfassende Aussage über die allgemeine Intelligenz.",
+        "Die emotionalen Auswirkungen beider Lernschwierigkeiten verdienen unabhängig vom betroffenen Schulfach Aufmerksamkeit.",
+        "Ein gemeinsamer Teilleistungsbefund beschreibt bei beiden auch denselben Entwicklungsstand der jeweiligen schulischen Strategie."
       ],
       "correct": [
         1,
         2
       ],
-      "feedback": "Emotionale Belastungen und Vermeidung können beide Lernstörungen begleiten. Sie erlauben für sich genommen keine Unterscheidung zwischen Legasthenie und Dyskalkulie.",
-      "source": "Was Legasthenie und Dyskalkulie verbindet, S. 107."
+      "feedback": "Die Gemeinsamkeiten bestehen in spezifischen Lernvoraussetzungen, neurobiologischen Zusammenhängen und möglichen emotionalen Folgen. Die betroffenen Lernprozesse und passenden Förderziele unterscheiden sich.",
+      "source": "Gemeinsamkeiten, S. 106–107."
     },
     {
-      "title": "Eine Tasse bleibt doch eine Tasse!",
-      "prompt": "Erinnern Sie sich an die Schülerin, die den Henkel einer Tasse mit dem Bauch der Buchstaben p und q verglich?",
-      "question": "Was verdeutlicht dieses Beispiel?",
+      "title": "Was steckt hinter zwei Fehlern?",
+      "prompt": "Ein Kind verwechselt ähnlich klingende Laute beim Schreiben. Ein anderes vergleicht Mengen nur durch aufwendiges Zählen und hat Schwierigkeiten bei Zahlgrößen.",
+      "question": "Welche Zuordnungen greifen die typischen Kernprozesse des Vergleichskapitels auf?",
       "options": [
-        "Die Raumlage spielt bei Legasthenie keine wesentliche Rolle.",
-        "Raumlageschwierigkeiten können auch bei Legasthenie bedeutsam sein.",
-        "Die typischen Teilleistungsprofile von Legasthenie und Dyskalkulie sind nicht grundsätzlich voneinander abgegrenzt.",
-        "Der Buchstabentausch p und q ist ein typisches Kernsymptom der Dyskalkulie."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "feedback": "Für die Schülerin blieb die Tasse unabhängig von der Position des Henkels dieselbe. Das Beispiel zeigt, dass Raumlage auch bei Legasthenie bedeutsam sein kann. Die im Buch beschriebenen typischen Teilleistungsprofile sind keine starren, überschneidungsfreien Kategorien.",
-      "source": "Was Legasthenie und Dyskalkulie unterscheidet, S. 107–108."
-    },
-    {
-      "title": "Was steckt hinter Buchstaben und Zahlen?",
-      "prompt": "Bei beiden Lernstörungen sind unterschiedliche kognitive Kernprozesse von besonderer Bedeutung.",
-      "question": "Welche Zuordnungen sind korrekt?",
-      "options": [
-        "Approximate Number System – Dyskalkulie.",
-        "Phonologisches Bewusstsein – Legasthenie.",
-        "Graphem-Phonem-Zuordnung – Legasthenie.",
-        "Intuitives Mengenverständnis – Legasthenie."
+        "Phonologisches Bewusstsein – besonders bedeutsam für die Schriftsprachentwicklung.",
+        "Intuitives Mengenverständnis – besonders für den Zahlbegriff bedeutsam.",
+        "Graphem-Phonem-Zuordnung – im Vergleich besonders dem Schriftspracherwerb zugeordnet.",
+        "Approximate Number System – unmittelbarer Abruf gelernter Rechenfakten."
       ],
       "correct": [
         0,
         1,
         2
       ],
-      "feedback": "Das Approximate Number System unterstützt die ungefähre Mengenerfassung. Phonologisches Bewusstsein und Graphem-Phonem-Zuordnung sind dagegen für den Schriftspracherwerb besonders bedeutsam. Die Vergleichstabelle beschreibt typische Schwerpunkte.",
+      "feedback": "Das Buch unterscheidet phonologische und schriftsprachbezogene Prozesse von numerischer Verarbeitung und Mengenverständnis. Diese Schwerpunkte dienen der Orientierung, nicht einer ausschließlichen Zuordnung aller Funktionen.",
       "source": "Vergleichstabelle, S. 108."
     },
     {
-      "title": "Ein Blick ins Gehirn",
-      "prompt": "In der Vergleichstabelle begegneten uns verschiedene Hirnareale.",
-      "question": "Welche Zuordnungen entsprechen dem Überblick im Buch?",
+      "title": "Eine Tasse bleibt eine Tasse",
+      "prompt": "Erinnern Sie sich an die Schülerin, die den Henkel einer Tasse mit dem Bauch der Buchstaben p und q verglich?",
+      "question": "Welche Überlegungen verbindet das Beispiel mit dem Vergleich von Delia und Livio?",
       "options": [
-        "Intraparietaler Sulcus – vor allem Legasthenie.",
-        "Linker temporo-parietaler Bereich – vor allem Legasthenie.",
-        "Präfrontaler Cortex – im Zusammenhang mit Dyskalkulie.",
-        "Broca-Areal – vor allem Dyskalkulie."
+        "Wie bei Gegenständen bleibt auch bei p und q die Bedeutung bei veränderter Orientierung erhalten.",
+        "Die typischen Teilleistungsprofile der beiden Lernstörungen sind Orientierungshilfen und keine überschneidungsfreien Kategorien.",
+        "Die Zeichenverwechslung ist ein Fehler der Lautanalyse, da p und q unterschiedliche Laute repräsentieren.",
+        "Eine Schwierigkeit der Raumlage verdient auch bei einem Kind mit Schriftsprachproblemen Beachtung."
       ],
       "correct": [
         1,
-        2
+        3
       ],
-      "feedback": "Der Überblick im Buch ordnet den intraparietalen Sulcus und präfrontalen Cortex der numerischen beziehungsweise räumlich-visuellen Verarbeitung zu. Der linke temporo-parietale Bereich und das Broca-Areal werden im Zusammenhang mit Legasthenie genannt. Das sind vereinfachte Zuordnungen, keine ausschließlichen Zuständigkeiten einzelner Hirnareale.",
+      "feedback": "Bei einem Alltagsgegenstand bleibt die Bedeutung bei veränderter Orientierung häufig erhalten. Bei Schriftzeichen unterscheidet die Orientierung unter Umständen die Zeichenidentität. Raumlage kann sowohl für Schrift als auch für Mathematik bedeutsam sein.",
+      "source": "Unterschiede, S. 107–108."
+    },
+    {
+      "title": "Zwei Forschungsblicke ins Gehirn",
+      "prompt": "Die Vergleichstabelle nennt den intraparietalen Sulcus, den präfrontalen Cortex, den linken temporo-parietalen Bereich und das Broca-Areal.",
+      "question": "Welche Zuordnungen entsprechen den im Buch dargestellten Schwerpunkten?",
+      "options": [
+        "Präfrontaler Cortex – im Kontext der bei Rechenanforderungen beteiligten Kontroll- und Planungsprozesse.",
+        "Linker temporo-parietaler Bereich – im Zusammenhang mit phonologischer und schriftsprachlicher Verarbeitung.",
+        "Broca-Areal – im Vergleich der intuitiven Mengenverarbeitung zugeordnet.",
+        "Intraparietaler Sulcus – im Zusammenhang mit Zahlgrößen und Mengenverarbeitung."
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "feedback": "Die Tabelle gibt einen vereinfachten Forschungsüberblick. Die genannten Hirnbereiche arbeiten in Netzwerken; sie sind nicht exklusiv einer Lernstörung zugeordnet. Gruppenbefunde begründen keine Diagnose bei einem einzelnen Kind.",
       "source": "Vergleichstabelle, S. 108; Fachliche Learnings, S. 112."
     },
     {
-      "title": "Was uns die Neurowissenschaft sichtbar machen kann",
-      "prompt": "Bildgebende Verfahren eröffnen der Forschung einen Blick auf die Arbeitsweise des Gehirns.",
-      "question": "Welche Erkenntnisse werden im Buch beschrieben?",
+      "title": "42 Gen-Orte sind kein Befundbericht",
+      "prompt": "Das Buch berichtet von einer großen genetischen Legasthenie-Studie mit 42 assoziierten Gen-Orten. Es stellt außerdem die weniger umfangreiche spezifische Genforschung zur Dyskalkulie dar.",
+      "question": "Welche Schlussfolgerung ist durch diese Darstellung am besten gestützt?",
       "options": [
-        "Bestimmte Hirnareale können bei Legasthenie und Dyskalkulie weniger aktiv sein.",
-        "Die neurobiologische Organisation des Gehirns kann sich bei Betroffenen unterscheiden.",
-        "Neurowissenschaftlich betrachtet arbeiten bei beiden Lernstörungen dieselben Hirnregionen auf dieselbe Weise anders.",
-        "Es gibt sowohl überlappende Mechanismen als auch spezifische Unterschiede."
+        "Mehrere genetische Einflüsse tragen zur Erklärung bei; Gruppenbefunde und individuelle Diagnose sind zu unterscheiden.",
+        "Aus dem unterschiedlichen Umfang der Genforschung lässt sich die Stärke des erblichen Einflusses auf beide Lernstörungen vergleichen.",
+        "Die Zahl der gefundenen Gen-Orte beschreibt den Anteil der Kinder, bei denen genetische Faktoren die Lernschwierigkeiten erklären.",
+        "Genetische Überschneidungen bedeuten, dass der fachliche Kernprozess beider Lernstörungen derselbe ist."
+      ],
+      "correct": [
+        0
+      ],
+      "feedback": "Die im Buch dargestellte Forschung beschreibt zahlreiche kleine Einflüsse, nicht einen einzelnen Defekt. Die Befunde sind populationsbezogen und keine ausreichenden individuellen Diagnosetests.",
+      "source": "Deep Dive: Genetik, S. 109–110."
+    },
+    {
+      "title": "Überschneidungen und offene Fragen",
+      "prompt": "Ein Kind mit Rechtschreibproblemen zeigt auch Aufmerksamkeitsprobleme. Ein Kind mit Rechenschwierigkeiten hat zusätzliche sprachliche Schwierigkeiten. Die Familien fragen nach den genetischen Zusammenhängen.",
+      "question": "Welche Antworten passen zu den im Buch hervorgehobenen Erkenntnissen?",
+      "options": [
+        "Die beim Kind beobachteten Schwierigkeiten in weiteren Entwicklungsbereichen sind unabhängig von der genetischen Forschung fachlich zu berücksichtigen.",
+        "Genetische Überschneidungen beschreiben zugleich, welche Entwicklungsbereiche beim einzelnen Kind betroffen sind.",
+        "Das Buch beschreibt die Genforschung zur Dyskalkulie als ähnlich umfangreich wie die zur Legasthenie.",
+        "Die im Buch dargestellte Legasthenie-Forschung beschreibt genetische Überschneidungen mit ADHS und Sprach-/Lesefähigkeiten."
       ],
       "correct": [
         0,
-        1,
         3
       ],
-      "feedback": "Bildgebende Forschung zeigt Unterschiede in Aktivität und Organisation bestimmter Hirnbereiche. Gemeinsamkeiten bedeuten jedoch nicht, dass bei beiden Lernstörungen dieselben Prozesse auf identische Weise betroffen sind.",
-      "source": "Was Legasthenie und Dyskalkulie verbindet, S. 106–107."
+      "feedback": "Genetische Überschneidungen sind statistische Zusammenhänge und erklären nicht im Einzelfall, welche weiteren Schwierigkeiten vorliegen. Das Buch hebt die Notwendigkeit eines umfassenderen diagnostischen Blicks hervor.",
+      "source": "Deep Dive: Genetik, S. 109–110; Fachliche Learnings, S. 111–112."
     },
     {
-      "title": "42 Gen-Orte – und jetzt?",
-      "prompt": "Eine große genetische Studie mit mehr als 1,1 Millionen Teilnehmenden identifizierte 42 Gen-Orte, die mit Legasthenie zusammenhängen.",
-      "question": "Was lässt sich daraus ableiten?",
+      "title": "Was verbindet die Hilfe, was unterscheidet sie?",
+      "prompt": "Zwei Kinder erhalten Förderung: Das erste braucht Unterstützung beim lautgetreuen Schreiben, das zweite beim Verständnis von Mengen und Zahlbeziehungen. Beide erleben bei unübersichtlichen Aufgaben rasch Überforderung.",
+      "question": "Welche Kombination entspricht einer individuell passenden Hilfeplanung?",
       "options": [
-        "Die Ergebnisse unterstützen die Annahme mehrerer genetischer Einflüsse.",
-        "Ein Gentest ermöglicht damit bereits eine sichere Legastheniediagnose beim einzelnen Kind.",
-        "Die Forschung hat damit einen bedeutsamen Erkenntnisgewinn erzielt.",
-        "Die Studie belegt einen einzelnen genetischen Defekt als Ursache der Legasthenie."
+        "Für beide ein gemeinsames Programm zur Lernorganisation als fachlichen Ausgangspunkt wählen und die unterschiedlichen Symptome als Transferaufgaben verwenden.",
+        "Für beide die Aufgaben überschaubar strukturieren und die jeweiligen fachlichen Grundlagen gezielt bearbeiten.",
+        "Die emotionale Belastung bei beiden berücksichtigen und die Wirkung der jeweiligen fachlichen Hilfe gesondert überprüfen.",
+        "Die jeweiligen Fehler hauptsächlich durch ein für beide Kinder gleich aufgebautes Training der Symbolzuordnung bearbeiten."
       ],
       "correct": [
-        0,
-        2
-      ],
-      "feedback": "Die im Buch vorgestellte Studie weist auf viele genetische Einflüsse hin. Ein statistischer Zusammenhang auf Bevölkerungsebene erlaubt jedoch noch keine sichere Diagnose beim einzelnen Kind.",
-      "source": "Deep Dive: Legasthenie, Dyskalkulie und die Genetik, S. 109."
-    },
-    {
-      "title": "Gene und ihre vielfältigen Verbindungen",
-      "prompt": "Die genetische Forschung zur Legasthenie zeigt Überschneidungen mit anderen Entwicklungsbereichen.",
-      "question": "Welche genetischen Verbindungen werden im Buch besonders hervorgehoben?",
-      "options": [
-        "ADHS.",
-        "Strukturelle Veränderungen einzelner Sprachareale als besonders ausgeprägter Zusammenhang.",
-        "Sprach- und Lesefähigkeiten.",
-        "Ausschließlich legastheniespezifische Fähigkeiten, ohne Überschneidungen mit anderen Bereichen."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "feedback": "Das Buch hebt genetische Überschneidungen mit ADHS sowie Sprach- und Lesefähigkeiten hervor. Die dort besprochene Forschung beschreibt dagegen kaum Zusammenhänge mit strukturellen Merkmalen einzelner Sprachareale.",
-      "source": "Deep Dive: Legasthenie, Dyskalkulie und die Genetik, S. 109; Fachliche Learnings, S. 111."
-    },
-    {
-      "title": "Gibt es ein Mathe-Gen?",
-      "prompt": "Eltern erinnern sich an ihre eigenen Schwierigkeiten im Mathematikunterricht und fragen sich, ob diese in der Familie liegen.",
-      "question": "Welche Aussagen entsprechen den im Buch dargestellten genetischen Erkenntnissen?",
-      "options": [
-        "Die spezifische Genforschung zur Dyskalkulie ist weniger umfangreich als die zur Legasthenie.",
-        "Mathematische Fähigkeiten können zu einem Teil erblich beeinflusst sein.",
-        "Ein einzelnes Mathe-Gen erklärt die Entstehung der Dyskalkulie.",
-        "Genetische Einflüsse können sich mit allgemeinen kognitiven und sprachlichen Fähigkeiten überschneiden."
-      ],
-      "correct": [
-        0,
         1,
-        3
+        2
       ],
-      "feedback": "Auch mathematische Fähigkeiten können erblich beeinflusst sein. Das Buch beschreibt viele kleine, teilweise überlappende genetische Einflüsse, nicht ein einzelnes Mathe-Gen. Der dort dargestellte Forschungsstand zur Dyskalkulie ist weniger umfangreich.",
-      "source": "Deep Dive: Legasthenie, Dyskalkulie und die Genetik, S. 109."
+      "feedback": "Gemeinsame Prinzipien wie Sicherheit und Struktur ergänzen spezifische Förderung. Bei Schriftsprachproblemen und Rechenproblemen sind die jeweiligen Lernvoraussetzungen fachlich zu unterscheiden.",
+      "source": "Fachliche Learnings, S. 111–112; Delia, S. 72; Livio, S. 99; Raul, S. 135."
     },
     {
-      "title": "Den Startpunkt kennen – den Endpunkt nicht",
-      "prompt": "Was bedeutet eine genetische Veranlagung für die Entwicklungsmöglichkeiten eines Kindes?",
-      "question": "Welche Schlussfolgerungen ergeben sich für die Förderung?",
+      "title": "Ein Kind aus Ihrem Alltag",
+      "prompt": "Vielleicht denken Sie gerade an ein Kind mit Lese-, Schreib- oder Rechenschwierigkeiten. In einer Situation wirkt es unsicher, in einer anderen zeigt es erstaunliche Fähigkeiten. Ihre Erinnerung bleibt bei Ihnen.",
+      "question": "Welche Fragen helfen, aus dem Vergleich eine tragfähige nächste Beobachtung abzuleiten?",
       "options": [
-        "Eine genetische Veranlagung legt den erreichbaren Entwicklungsstand weitgehend fest.",
-        "Training und Didaktik können die weitere Entwicklung beeinflussen.",
-        "Frühe und gezielte Förderung ist sinnvoll.",
-        "Die Förderung sollte sich an den jeweiligen Lernvoraussetzungen orientieren, beispielsweise an der Lautverarbeitung oder am Mengenverständnis."
+        "Welches typische Teilleistungsprofil lässt sich aus dem Erscheinungsbild dieses Kindes ableiten?",
+        "Welche konkreten Lernanforderungen gelingen, und bei welchen treten die Schwierigkeiten auf?",
+        "Welche Informationen über Lernvoraussetzungen, Denkwege und Belastung fehlen mir noch?",
+        "Welche bisherigen Hilfen verändern die Leistung oder das Erleben, und was sollte deshalb genauer überprüft werden?"
       ],
       "correct": [
         1,
         2,
         3
       ],
-      "feedback": "Genetische Einflüsse sind keine unveränderliche Vorhersage des Entwicklungswegs. Gezielte Förderung und passende Didaktik können die Entwicklung unterstützen. Dabei sind die jeweiligen Lernvoraussetzungen entscheidend.",
-      "source": "Deep Dive: Legasthenie, Dyskalkulie und die Genetik, S. 109–110; Fachliche Learnings, S. 111–112."
-    },
-    {
-      "title": "Das ganze Kind im Blick behalten",
-      "prompt": "Bei einem Kind wurde bereits eine Legasthenie oder Dyskalkulie festgestellt.",
-      "question": "Welche Überlegung entspricht dem ganzheitlichen diagnostischen Blick des Buches?",
-      "options": [
-        "Mit der Diagnose sind weitere Entwicklungsbereiche hinreichend abgeklärt.",
-        "ADHS sollte erst betrachtet werden, wenn die Lernstörung vollständig überwunden ist.",
-        "Auch mögliche begleitende Aufmerksamkeits- und Sprachschwierigkeiten sollten berücksichtigt werden.",
-        "Die Diagnostik sollte sich ausschließlich auf das bereits bekannte schulische Symptom beschränken."
-      ],
-      "correct": [
-        2
-      ],
-      "feedback": "Lese- und Rechenschwierigkeiten können gemeinsam mit Aufmerksamkeits- und Sprachschwierigkeiten auftreten. Die Diagnostik sollte deshalb über das bereits bekannte Symptom hinausblicken und den individuellen Unterstützungsbedarf erfassen.",
-      "source": "Deep Dive: Legasthenie, Dyskalkulie und die Genetik, S. 110; Fachliche Learnings, S. 112."
+      "feedback": "Die Buchfälle schärfen den Blick, sie liefern keine Schablonen. Individuelle Beobachtung, passende Abklärung und eine überprüfbare Förderung verbinden die gewonnenen Erkenntnisse mit dem eigenen Alltag.",
+      "source": "Vergleich und Kurzfazit, S. 106–113."
     }
   ],
-  "intro": "„Das ist ja genauso wie Legasthenie, nur mit Zahlen.“\n\nErinnern Sie sich an diesen Satz?\n\nNachdem wir Delia und Livio ein Stück ihres Weges begleitet haben, lohnt sich ein gemeinsamer Blick auf die beiden. Was verbindet sie? Was unterscheidet sie? Und was verrät uns eigentlich die Genetik über ihre Entwicklungsmöglichkeiten?\n\nLassen Sie uns die Puzzleteile ein wenig weiter zusammenfügen."
+  "intro": "„Das ist ja genauso wie Legasthenie, nur mit Zahlen.“ Livios Vater hat damit eine spannende Frage aufgeworfen. Nachdem wir beide Kinder kennengelernt haben, schauen wir genauer hin: Wo ähneln sich ihre Lernvoraussetzungen, wo unterscheiden sie sich – und was bedeutet das für unsere Hilfe?"
 }

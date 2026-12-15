@@ -42,7 +42,8 @@ function renderHeader() {
   byId("stage-count").textContent = `${questions.length} Fragen`;
   byId("quiz-progress").max = questions.length;
   document.title = `${stage.title} · Faktencheck`;
-  setIntro(stage.intro);
+  byId("intro-title").textContent = stage.stage === 1 ? "Schön, dass Sie sich mit mir auf den Weg machen!" : stage.title;
+  setIntro(stage.intro?.replace(/^Schön, dass Sie sich mit mir auf den Weg machen!\s*/, ""));
   const reviewNote = byId("stage-review-note");
   if (typeof stage.review === "string" && stage.review.trim()) {
     reviewNote.textContent = `${stage.status === "redaktioneller-entwurf" ? "Redaktioneller Entwurf. " : ""}${stage.review}`;
@@ -52,17 +53,22 @@ function renderHeader() {
 
 function currentDraft() {
   const draft = safeEntry(readProgress()).draft;
-  return validDraft(draft, questions) ? draft : null;
+  return validDraft(draft, questions, stage.questionVersion) ? draft : null;
 }
 
 function saveDraft() {
-  const draft = { index, answers: answers.map(selected => [...selected]) };
+  const draft = { index, answers: answers.map(selected => [...selected]), questionVersion: stage.questionVersion };
   const progress = mergeDraft(readProgress(), stage.id, draft);
   const saved = writeProgress(progress);
   byId("quiz-save-status").textContent = saved
     ? "Ihr Zwischenstand wird in diesem Browser lokal gespeichert."
     : "Der Browser konnte den Zwischenstand nicht speichern. Sie können die Fragen weiterhin bearbeiten.";
   return saved;
+}
+
+function syncVisibleAnswers() {
+  answers[index] = [...byId("quiz-choices").querySelectorAll("input")]
+    .flatMap((element, itemIndex) => element.checked ? [itemIndex] : []);
 }
 
 function renderQuestion() {
@@ -73,6 +79,10 @@ function renderQuestion() {
   title.textContent = question.title;
   byId("quiz-prompt").textContent = question.prompt;
   byId("quiz-question").textContent = question.question;
+  const anchor = byId("quiz-anchor");
+  anchor.hidden = question.anchor !== "../../assets/zauber/urwaldmetapher.png";
+  if (anchor.hidden) anchor.removeAttribute("src");
+  else anchor.src = question.anchor;
   const choices = byId("quiz-choices");
   choices.replaceChildren();
   question.options.forEach((option, optionIndex) => {
@@ -82,8 +92,7 @@ function renderQuestion() {
     input.type = "checkbox";
     input.checked = answers[index].includes(optionIndex);
     input.addEventListener("change", () => {
-      answers[index] = [...choices.querySelectorAll("input")]
-        .flatMap((element, itemIndex) => element.checked ? [itemIndex] : []);
+      syncVisibleAnswers();
       saveDraft();
       byId("quiz-error").textContent = "";
     });
@@ -139,6 +148,13 @@ function renderReview(score) {
 
     const body = document.createElement("div");
     body.className = "quiz-review-body";
+    const context = document.createElement("p");
+    context.textContent = question.prompt;
+    const stem = document.createElement("p");
+    const stemText = document.createElement("strong");
+    stemText.textContent = question.question;
+    stem.append(stemText);
+    body.append(context, stem);
     const list = document.createElement("ul");
     question.options.forEach((option, optionIndex) => {
       const chosen = answers[questionIndex].includes(optionIndex);
@@ -210,18 +226,18 @@ function finish() {
 
 async function loadStage() {
   const query = new URLSearchParams(location.search);
-  const id = query.get("id");
-  if (!id || !/^[a-z0-9-]+$/.test(id) || id === "delia") {
+  const id = query.get("id") || (location.pathname.endsWith("/delia.html") ? "delia" : null);
+  if (!id || !/^[a-z0-9-]+$/.test(id)) {
     throw new Error("Die angeforderte Etappe ist ungültig.");
   }
   const manifestResponse = await fetch("./data/manifest.json", { cache: "no-store", credentials: "same-origin" });
   if (!manifestResponse.ok) throw new Error("Die Etappenübersicht konnte nicht geladen werden.");
   manifest = await manifestResponse.json();
-  if (manifest.schemaVersion !== 1 || manifest.totalStages !== 12 || manifest.totalQuestions !== 178
+  if (manifest.schemaVersion !== 1 || manifest.totalStages !== 12 || manifest.totalQuestions !== 139
     || !Array.isArray(manifest.stages) || manifest.stages.length !== 12) {
     throw new Error("Die Review-Dateien sind unvollständig. Bitte die Vorschau später erneut öffnen.");
   }
-  stage = manifest.stages.find(item => item.id === id && item.stage > 1);
+  stage = manifest.stages.find(item => item.id === id);
   if (!stage) throw new Error("Diese Etappe wurde in der Review-Fassung nicht gefunden.");
   const dataResponse = await fetch(`./data/${encodeURIComponent(id)}.json`, { cache: "no-store", credentials: "same-origin" });
   if (!dataResponse.ok) throw new Error("Die Fragen dieser Etappe konnten nicht geladen werden.");
@@ -245,11 +261,13 @@ byId("quiz-start").addEventListener("click", () => start(true));
 byId("quiz-new").addEventListener("click", () => start(false));
 byId("quiz-prev").addEventListener("click", () => {
   if (index > 0) {
+    syncVisibleAnswers();
     index -= 1;
     renderQuestion();
   }
 });
 byId("quiz-next").addEventListener("click", () => {
+  syncVisibleAnswers();
   if (!answers[index].length) {
     byId("quiz-error").textContent = "Wählen Sie bitte mindestens eine Antwort aus.";
     return;
@@ -262,6 +280,7 @@ byId("quiz-next").addEventListener("click", () => {
   }
 });
 byId("quiz-save-exit").addEventListener("click", () => {
+  syncVisibleAnswers();
   if (saveDraft()) location.assign("./index.html#gespeichert");
 });
 byId("quiz-retry").addEventListener("click", () => start(false));
