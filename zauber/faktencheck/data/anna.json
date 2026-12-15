@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "d99642c04e64772a197227c94a542e4b21e7dfdf863a8ff05bece47f57143b61",
+  "questionVersion": "25f29fdc3b02ddbbb352777a568b6b0260e223c7604b5d419d4e364d1fb194bc",
   "questions": [
     {
       "title": "Ein Können, das kaum sichtbar wird",
@@ -98,7 +98,7 @@
     {
       "title": "Worte für den nächsten Versuch",
       "prompt": "Ein Kind hat in einer Matheaufgabe einen falschen Zwischenschritt gewählt. Es fürchtet sich davor, die Aufgabe erneut zu bearbeiten.",
-      "question": "Welche Rückmeldungen bleiben bei der Aufgabe und nehmen dem Kind Druck?",
+      "question": "Welche Rückmeldungen bleiben beim konkreten Rechenschritt? Das Kind soll weder sein Können beweisen noch eine zugeschriebene Eigenschaft bestätigen.",
       "options": [
         "„Du kannst das eigentlich. Zeig dir selbst, dass du es auch heute hinbekommst.“",
         "„An dieser Stelle hat sich der Rechenweg verändert. Lass uns den Schritt gemeinsam anschauen.“",

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "5fbbb7b70d4c9c867ed5e2da1bc412e98d142ff82d7ec1b4e90e8323e7e72471",
+  "questionVersion": "97b3e136200d55ebdaaf634a7588e216bd88b3d38295f543d6056c1abc2606a1",
   "questions": [
     {
       "title": "Zwei Lernwege, ein Arbeitsblatt",
@@ -66,16 +66,17 @@
       "prompt": "Ein Kind hat Schwierigkeiten mit dem Zahlverständnis. Nach vielen Misserfolgen meidet es den Matheunterricht. Es entwickelt Angst vor der Schule und verpasst immer mehr Unterrichtsstoff.",
       "question": "Wie wirken die Pfade in diesem Beispiel zusammen?",
       "options": [
-        "Durch die Angst wird aus dem ursprünglichen neurobiologischen Förderbedarf ein emotionaler Förderbedarf.",
+        "Aus den wiederholten Misserfolgen kann zusätzlich zum neurobiologischen ein emotionaler Förderbedarf entstehen.",
         "Die Angst gehört zu Pfad 4. Durch die Fehlzeiten können weitere Wissenslücken entstehen.",
         "Der verpasste Stoff gehört zu Pfad 1. Die Schwierigkeiten mit dem Zahlverständnis gehören zu Pfad 2.",
         "Der verpasste Stoff gehört zu Pfad 3, weil das Kind vorhandene Lernstrategien nicht ausreichend nutzt."
       ],
       "correct": [
+        0,
         1,
         2
       ],
-      "feedback": "Die Schwierigkeiten im Zahlverständnis, die Angst und die Wissenslücken können einander verstärken. Die Angst ersetzt den ursprünglichen Förderbedarf nicht. Und fehlender Unterrichtsstoff ist etwas anderes als eine fehlende Lernstrategie.",
+      "feedback": "Hier wird besonders deutlich, wie die Pfade ineinandergreifen. Schwierigkeiten mit dem Zahlverständnis können zu wiederholten Misserfolgen führen. Daraus kann ein emotionaler Förderbedarf entstehen. Meidet das Kind aus Angst den Unterricht, kommen möglicherweise Wissenslücken hinzu. So können Pfad 2, Pfad 4 und Pfad 1 gleichzeitig bedeutsam sein. Fehlender Unterrichtsstoff gehört zunächst zum Wissenspfad, nicht zum Pfad der Lernsteuerung.",
       "source": "4 Pfade und die Luft, S. 303–304; Fachliche Learnings, S. 305–306."
     },
     {
@@ -167,18 +168,18 @@
     {
       "title": "Worte nach einem Fehler",
       "prompt": "Ein Kind schreibt ein Wort falsch und wird still. Früher haben Erwachsene es wegen solcher Fehler oft beschämt.",
-      "question": "Welche Rückmeldungen helfen ihm beim nächsten Lernschritt, ohne seine Person zu bewerten?",
+      "question": "Welche Rückmeldungen bleiben bei der konkreten Schreibaufgabe, ohne dem Kind eine Eigenschaft zuzuschreiben?",
       "options": [
         "„Du bist ein richtig mutiges Kind. Ich traue dir diese Aufgabe ganz ohne Hilfe zu.“",
         "„An welcher Stelle bist du beim Schreiben unsicher geworden? Wir schauen sie uns gemeinsam an.“",
-        "„Du hast heute wieder gezeigt, wie fleißig du bist. Darauf kannst du beim nächsten Versuch stolz sein.“",
-        "„Hier ist eine Stelle zum Ausprobieren. Welche der beiden Strategien möchtest du nutzen?“"
+        "„Du bist ein fleißiges Kind. Das hast du heute wieder gezeigt.“",
+        "„Schau dir diese Stelle noch einmal an. Welche der beiden Strategien möchtest du ausprobieren?“"
       ],
       "correct": [
         1,
         3
       ],
-      "feedback": "Die beiden passenden Sätze bleiben bei der Aufgabe. Sie lassen dem Kind Raum, seine Unsicherheit zu zeigen oder eine Strategie zu wählen. Auch gut gemeintes Lob kann eine Eigenschaft oder eine Erwartung an das Kind knüpfen. Hier geht es stattdessen um konkrete Hilfe.",
+      "feedback": "Alle vier Rückmeldungen können freundlich gemeint sein. Hier geht es um einen bestimmten Unterschied: Sprechen wir über die Person oder über die Aufgabe? Mit „mutig“ und „fleißig“ schreiben wir dem Kind Eigenschaften zu. Die beiden anderen Sätze bleiben bei der konkreten Schreibsituation und bieten einen nächsten Schritt an. Es geht nicht darum, Lob grundsätzlich abzulehnen. Gerade nach beschämenden Erfahrungen lohnt es sich aber, den Blick auf die Aufgabe zu richten und den Wert des Kindes davon zu trennen.",
       "source": "Anna, S. 119–121; Eva, S. 275–278; Die Luft, S. 302."
     },
     {
@@ -216,12 +217,12 @@
     },
     {
       "title": "Welche Hilfe gehört wohin?",
-      "prompt": "Ein Jugendlicher berichtet über starke psychische Beschwerden nach belastenden Erlebnissen. Gleichzeitig möchte er seine Schulaufgaben besser organisieren. Eine Kindercoachin begleitet ihn. Auch eine lerntherapeutische Abklärung ist geplant.",
+      "prompt": "Ein Jugendlicher berichtet über starke psychische Beschwerden nach belastenden Erlebnissen. Gleichzeitig möchte er seine Schulaufgaben besser organisieren. Ein Kindercoach begleitet ihn. Auch eine lerntherapeutische Abklärung ist geplant.",
       "question": "Wie lassen sich die Aufgaben der verschiedenen Fachpersonen sinnvoll verteilen?",
       "options": [
         "Die Lerntherapie klärt die Lernvoraussetzungen. Psychotherapeutische Fachpersonen beurteilen die psychischen Beschwerden.",
-        "Die Kindercoachin klärt mit ihm erreichbare Alltagsziele und unterstützt ihn bei der Suche nach geeigneter psychotherapeutischer Hilfe.",
-        "Die Kindercoachin bearbeitet auch die belastenden Erlebnisse, weil der Jugendliche sich das ausdrücklich wünscht.",
+        "Der Kindercoach klärt mit ihm erreichbare Alltagsziele und unterstützt ihn bei der Suche nach geeigneter psychotherapeutischer Hilfe.",
+        "Der Kindercoach bearbeitet auch die belastenden Erlebnisse, weil der Jugendliche sich das ausdrücklich wünscht.",
         "Die psychotherapeutische Fachperson ermittelt die emotionalen Ursachen und leitet daraus auch die fachlichen Lernübungen ab."
       ],
       "correct": [
@@ -318,5 +319,5 @@
       "source": "4 Pfade und die Luft, S. 302–304; Fachliche Learnings, S. 305–306."
     }
   ],
-  "intro": "Sie haben viele Kinder auf ihren ganz unterschiedlichen Wegen begleitet. Jetzt darf all das zusammenkommen. Die folgenden Fallbeispiele sind frei entwickelt. Es geht nicht darum, einem Kind möglichst schnell einen Pfad zuzuordnen. Welche Hinweise haben Sie? Was wissen Sie noch nicht? Wie greifen die Wege ineinander? Vielleicht begegnet Ihnen dabei auch ein Kind aus Ihrem eigenen Alltag. Behalten Sie es gern im Hinterkopf – seine Geschichte bleibt bei Ihnen."
+  "intro": "Sie haben die Kinder dieses Buches auf ganz unterschiedlichen Wegen begleitet. Jetzt fügt sich zusammen, was wir auf diesen Wegen entdeckt haben. Diese letzte Etappe liegt mir besonders am Herzen. Denn die einzelnen Pfade zu kennen, ist das eine. Zu verstehen, wie sie ineinandergreifen und was das für ein Kind bedeutet, ist das andere. Deshalb nehmen wir uns hier mit 18 Fragen etwas mehr Zeit. Wir verbinden unser Wissen, schauen genauer hin und suchen nach einer Hilfe, die wirklich zum jeweiligen Kind passt. Vielleicht haben Sie dabei ein Kind aus Ihrem eigenen Alltag vor Augen. Nehmen Sie es in Gedanken gern mit – seine Geschichte bleibt bei Ihnen."
 }

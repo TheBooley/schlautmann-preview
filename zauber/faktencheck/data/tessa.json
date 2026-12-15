@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "0678728c90d52b95d5724285c570bb33bfa47ac8661be4088faeb4e7c30206b9",
+  "questionVersion": "5874a97362f50887cbb4dbf997ef48cd19906ba7e4ad45fc310ccc3760d2f8f5",
   "questions": [
     {
       "title": "Feine Fühler und ihre Grenzen",
@@ -169,9 +169,9 @@
     {
       "title": "Worte, die einen nächsten Schritt eröffnen",
       "prompt": "Ein Kind braucht bei einer Aufgabe mehr Zeit als seine Mitschüler. Es macht einen Fehler und schaut zur erwachsenen Person.",
-      "question": "Welche Worte helfen dem Kind weiter, ohne ihm eine Eigenschaft zuzuschreiben?",
+      "question": "Welche Rückmeldungen bleiben bei der konkreten Aufgabe, ohne dem Kind eine Eigenschaft zuzuschreiben?",
       "options": [
-        "„Du arbeitest eben sehr gründlich. Deshalb brauchst du länger als die anderen.“",
+        "„Du bist eben ein sehr gründliches Kind. Deshalb brauchst du länger als die anderen.“",
         "„Schau auf diesen Zwischenschritt. Welchen Rechenweg möchtest du als Nächstes ausprobieren?“",
         "„Du bist ein ausdauerndes Kind. Wenn du weiterübst, wirst du so schnell wie die anderen.“",
         "„Du brauchst gerade etwas mehr Zeit. Welcher Schritt würde dir jetzt helfen?“"
