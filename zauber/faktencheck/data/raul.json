@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "65acd31aca7f5569f808a0cc0ee9d59bf1a4b5b728e910aac7efdb87a4ec1784",
+  "questionVersion": "1ee6d94d66a725588ad23dec65fea8261f86a4b15454fc7201a042f70bd96c65",
   "questions": [
     {
       "title": "Der Blick in den Rucksack",
@@ -25,7 +25,7 @@
         1,
         2
       ],
-      "feedback": "Raul braucht Werkzeuge zur Selbststeuerung. Das Buch unterscheidet Probleme beim Aufbau und beim Abruf von Wissen. Die Beobachtung seines Chaos ist ein Ausgangspunkt für Fragen, kein Beleg mangelnder Motivation.",
+      "feedback": "Raul braucht Werkzeuge, mit denen er sein Lernen selbst steuern kann. Das Buch unterscheidet den Aufbau von Wissen und den späteren Abruf. Sein Chaos lädt dazu ein, genauer hinzuschauen. Es zeigt nicht, dass er keine Motivation hat.",
       "source": "Rauls Chaos auf der Spur, S. 126–127; Rauls Plan, S. 130–131."
     },
     {
@@ -43,7 +43,7 @@
         2,
         3
       ],
-      "feedback": "Das Arbeitsgedächtnis hält und verarbeitet Informationen vorübergehend. Initiierung, Inhibition, Planung und Flexibilität haben jeweils eigene Aufgaben und arbeiten zusammen.",
+      "feedback": "Das Arbeitsgedächtnis hält Informationen kurzzeitig fest und verarbeitet sie. Andere exekutive Funktionen helfen beim Beginnen, beim Hemmen von Impulsen, beim Planen und beim Wechsel zwischen verschiedenen Wegen. Sie arbeiten zusammen.",
       "source": "Exekutive Funktionen, S. 128–129."
     },
     {
@@ -60,7 +60,7 @@
         1,
         3
       ],
-      "feedback": "Die exekutiven Funktionen entwickeln sich bis ins junge Erwachsenenalter weiter und reagieren auf Belastung. Unter Stress können Planung, Arbeitsgedächtnis und Abruf erschwert sein. Aus der Beobachtung allein folgt keine klinische Diagnose.",
+      "feedback": "Die exekutiven Funktionen entwickeln sich bis ins junge Erwachsenenalter weiter. Stress kann Planung, Arbeitsgedächtnis und den Abruf von Wissen erschweren. Eine klinische Diagnose ergibt sich daraus noch nicht.",
       "source": "Exekutive Funktionen und Stress, S. 129–130."
     },
     {
@@ -77,7 +77,7 @@
         1,
         3
       ],
-      "feedback": "Lerncoaching baut Lernkompetenzen auf, nicht primär fachliches Wissen. Die Werkzeuge werden passend zum Bedarf gewählt und sollen das Kind zunehmend selbst handlungsfähig machen.",
+      "feedback": "Lerncoaching hilft Raul vor allem dabei, eigene Lernkompetenzen aufzubauen. Die Werkzeuge sollen zu seinen Bedürfnissen passen. Nach und nach soll er sie selbst einsetzen können.",
       "source": "Rauls Plan, S. 130–133, 137.",
       "anchor": "../../assets/zauber/puzzleteile.webp"
     },
@@ -95,7 +95,7 @@
         1,
         3
       ],
-      "feedback": "Raul entwickelte seinen eigenen Wochenplan unter Berücksichtigung persönlicher Bedürfnisse und äußerer Anforderungen. Eigene Entscheidungen und überschaubare Portionen unterstützen die Identifikation mit dem System.",
+      "feedback": "Raul hat seinen Wochenplan selbst mitentwickelt. Dabei hat er sowohl seine eigenen Bedürfnisse als auch die festen Termine berücksichtigt. Eigene Entscheidungen und überschaubare Lernportionen helfen ihm, sich mit seinem Plan zu identifizieren.",
       "source": "Organisation und Zeitmanagement, S. 132."
     },
     {
@@ -113,7 +113,7 @@
         2,
         3
       ],
-      "feedback": "Chunking bündelt Informationen in kleinere sinnvolle Einheiten, Visualisieren übersetzt sie in Bilder, Strukturieren ordnet sie systematisch. Elaboration verknüpft Neues mit bereits vorhandenem Wissen.",
+      "feedback": "Chunking fasst Informationen in kleine sinnvolle Einheiten zusammen. Visualisieren macht sie bildlich sichtbar. Strukturieren bringt sie in eine Ordnung. Elaboration verbindet neues Wissen mit dem, was wir schon wissen.",
       "source": "Chunking, Visualisieren, Strukturieren und Elaborieren, S. 133–135."
     },
     {
@@ -129,7 +129,7 @@
       "correct": [
         0
       ],
-      "feedback": "Elaboration verknüpft neues Wissen mit bereits vorhandenem Wissen. Die anderen Vorschläge nutzen ebenfalls sinnvolle Lernstrategien, verfolgen aber andere unmittelbare Schwerpunkte.",
+      "feedback": "Bei der Elaboration knüpft das Kind an vorhandenes Wissen an. In diesem Beispiel hilft ihm das vertraute Fahrradlicht, den neuen Stromkreis zu verstehen. Die anderen Vorschläge sind ebenfalls Lernstrategien, verfolgen aber andere Ziele.",
       "source": "Elaborieren, S. 135."
     },
     {
@@ -146,7 +146,7 @@
         0,
         1
       ],
-      "feedback": "Mehrkanalcodierung nutzt mehrere passende Zugänge zum Lerninhalt. Raul verbindet beispielsweise Bewegung, Raum und Sprache. Entscheidend ist eine hilfreiche, nicht zusätzlich überfordernde Gestaltung; ein starrer Lerntyp folgt daraus nicht.",
+      "feedback": "Mehrkanalcodierung verbindet mehrere passende Zugänge zum selben Lerninhalt. Raul nutzt zum Beispiel Bewegung, Raum und Sprache. Wichtig ist, dass diese Kombination ihm hilft und ihn nicht zusätzlich überfordert. Einen festen Lerntyp leiten wir daraus nicht ab.",
       "source": "Mehrkanalcodierung, S. 135–137."
     },
     {
@@ -164,7 +164,7 @@
         2,
         3
       ],
-      "feedback": "Die Regie steht für exekutive Funktionen; die Sendezeit für die Aufmerksamkeitsspanne. Die übrigen Zuordnungen entsprechen der Buchmetapher.",
+      "feedback": "Die Regie steht für die exekutiven Funktionen. Die Sendezeit beschreibt die Aufmerksamkeitsspanne. Die übrigen Zuordnungen stimmen mit der Studiometapher im Buch überein.",
       "source": "Die Live-Sendung im Kopf, S. 141–142."
     },
     {
@@ -180,7 +180,7 @@
       "correct": [
         0
       ],
-      "feedback": "Der beschriebene dritte Regler unterstützt die Aufrechterhaltung des relevanten Fokus. Alerting, Orienting und die Aufmerksamkeitsspanne beschreiben andere Aspekte; tatsächliche Ursachen sind im konkreten Fall differenziert zu prüfen.",
+      "feedback": "Der dritte Regler hilft, die Aufmerksamkeit bei der Aufgabe zu halten, auch wenn andere Reize ablenken. Alerting, Orienting und die Aufmerksamkeitsspanne haben andere Aufgaben. Welche Schwierigkeiten ein Kind tatsächlich hat, braucht einen genaueren Blick.",
       "source": "Die Aufmerksamkeitsnetzwerke, S. 142."
     },
     {
@@ -197,7 +197,7 @@
         2,
         3
       ],
-      "feedback": "Konzentration ist ein Zusammenspiel mehrerer Systeme. Hilfreiche Bedingungen liefern Beobachtungen zur Förderplanung, aber keine klinische Ausschlussdiagnose. Bei entsprechendem Verdacht ist eine fachliche Abklärung sinnvoll.",
+      "feedback": "An Konzentration sind mehrere Systeme beteiligt. Ein ruhiger Platz und ein klarer Start können helfen. Daraus lässt sich aber keine klinische Aufmerksamkeitsstörung ausschließen oder feststellen. Bei einem entsprechenden Verdacht ist eine fachliche Abklärung sinnvoll.",
       "source": "Konzentration als Symptom, S. 140–144."
     },
     {
@@ -215,7 +215,7 @@
         1,
         2
       ],
-      "feedback": "Raul lernt, seine eigene Studioregie zu übernehmen. Selbstwirksamkeit, passende Strategien und die Wahrnehmung eigener Fortschritte stehen im Vordergrund; äußere Hilfen werden bei Bedarf angepasst.",
+      "feedback": "Raul übernimmt immer mehr seine eigene Studioregie. Er erkennt, was ihm hilft, entwickelt Ziele und steuert seine Lernschritte. Äußere Hilfe kann er weiterhin bekommen, wenn er sie braucht.",
       "source": "Motivation, S. 137–138; Rauls neuer Weg und Prognose, S. 144–146.",
       "anchor": "../../assets/zauber/faktencheck-preview/studio.webp"
     }

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "6725f7161e7ad33c1e745ebbb0bd3aba8a831c2b6d179aeed0119dc96624aadb",
+  "questionVersion": "4938a0d013c4d0590c0e16c914e454c96cbb34b72eb9d61767d84a58e76688dd",
   "questions": [
     {
       "title": "Drei Kinder, drei Ausgangslagen",
@@ -25,7 +25,7 @@
         2,
         3
       ],
-      "feedback": "Im Vergleich werden bei Tessa äußere Erwartungen und Anpassung, bei Nele schulbezogene Angst und Ausweichen und bei Simon schnelle körperliche Stressreaktionen, Ärger und Erstarren hervorgehoben. Die Zuordnung beschreibt Schwerpunkte und keine starren Typen.",
+      "feedback": "Bei Tessa stehen unter anderem Erwartungen von außen und Anpassung im Vordergrund. Nele erlebt schulbezogene Angst. Bei Simon fallen die schnellen körperlichen Stressreaktionen, Ärger und Erstarren auf. Das sind Schwerpunkte der Geschichten, keine festen Kindertypen.",
       "source": "Drei Kinder, drei Startpunkte; Druck im Kessel, S. 254–256."
     },
     {
@@ -43,7 +43,7 @@
         2,
         3
       ],
-      "feedback": "Die identische fehlerhafte Lösung erlaubt keine identische Erklärung. Die Beobachtungen liefern Hinweise auf verschiedene Barrieren, ohne eine abschließende Diagnose zu begründen.",
+      "feedback": "Wenn drei Kinder an derselben Rechenaufgabe scheitern, können die Gründe dafür sehr unterschiedlich sein. Die Beobachtungen geben Hinweise darauf, was genauer untersucht werden sollte. Eine Diagnose ergibt sich daraus noch nicht.",
       "source": "Intelligenz, Blockaden und Strategien, S. 255–256."
     },
     {
@@ -59,7 +59,7 @@
       "correct": [
         3
       ],
-      "feedback": "Tessas Anpassung, Neles Ausweichen und Simons Reaktionen werden als unterschiedliche Schutzversuche beschrieben. Ihre Bedeutung ergibt sich aus dem individuellen Zusammenhang, nicht aus der äußeren Auffälligkeit allein.",
+      "feedback": "Tessa passt sich an, Nele weicht aus und Simon reagiert körperlich sehr stark. Diese Reaktionen können dem Schutz dienen. Was sie für das jeweilige Kind bedeuten, lässt sich nur im Zusammenhang mit seinem eigenen Erleben verstehen.",
       "source": "Überlebensstrategien, S. 256."
     },
     {
@@ -77,7 +77,7 @@
         1,
         2
       ],
-      "feedback": "Sicherheit hat verschiedene konkrete Bedeutungen. Reizentlastung, verlässliche Beziehungen und passende Anforderungen können sich ergänzen. Anwesenheit allein beschreibt nicht, wie sicher ein Kind sich erlebt.",
+      "feedback": "Eine ruhige Umgebung, verlässliche Beziehungen und passende Anforderungen können Sicherheit unterstützen. Was ein Kind braucht, kann ganz unterschiedlich sein. Dass es in der Schule anwesend ist, bedeutet noch nicht, dass es sich dort sicher fühlt.",
       "source": "Tessa, S. 198–199; Nele, S. 174–175; Simon, S. 221–223; Praxistipps, S. 256–257."
     },
     {
@@ -93,7 +93,7 @@
       "correct": [
         2
       ],
-      "feedback": "Gefühlskarten, Farben und kindeigene Bilder sind Wege der Verständigung. Ihre Bedeutung wird mit dem jeweiligen Kind geklärt; sie sind keine standardisierten Diagnoseinstrumente.",
+      "feedback": "Gefühlskarten, Farben und Figuren können Kindern helfen, ihr Erleben auszudrücken. Welche Bedeutung sie haben, klärt die Fachkraft mit dem Kind. Sie sind keine standardisierten Diagnoseinstrumente.",
       "source": "Nele, S. 174–175; Tessa, S. 193, 198; Simon, S. 237–238; Praxistipps, S. 257."
     },
     {
@@ -110,7 +110,7 @@
         1,
         2
       ],
-      "feedback": "Eigene Anspannung benennen, Verantwortung bei der erwachsenen Person belassen und Unterstützung für sich selbst nutzen: Diese Prinzipien verbinden die Kapitel über Resonanz und das systemische Mobile. Das Kind erhält Raum für sein eigenes Erleben.",
+      "feedback": "Erwachsene dürfen ihre Anspannung wahrnehmen und benennen. Sie bleiben aber selbst dafür verantwortlich und können sich Unterstützung holen. So bekommt das Kind Raum für seine eigenen Gefühle.",
       "source": "Tessa, S. 198–199, 205; Nele, S. 177–182; Praxistipps, S. 257."
     },
     {
@@ -127,7 +127,7 @@
         0,
         3
       ],
-      "feedback": "Mini-Resets, Reizreduktion und klare Abläufe können den Einstieg erleichtern. Die Unterstützung wird angepasst; sie ersetzt keine Abklärung bei anhaltender erheblicher Belastung.",
+      "feedback": "Kleine freiwillige Ankommensrituale, weniger störende Reize und klare Abläufe können den Einstieg erleichtern. Die Unterstützung richtet sich danach, was dem einzelnen Kind hilft. Starke oder anhaltende Belastungen verdienen eine eigene Abklärung.",
       "source": "Praxistipps für ein gesundes Lernsetting, S. 256–257."
     },
     {
@@ -145,7 +145,7 @@
         1,
         3
       ],
-      "feedback": "Emotionale Stabilisierung und fachliche Entwicklung sind miteinander verbunden, aber nicht identisch. Fortschritte auf einem Weg und verbleibende Ziele auf einem anderen können nebeneinander bestehen.",
+      "feedback": "Emotionale Stabilisierung und fachliche Entwicklung können sich gegenseitig unterstützen. Sie sind aber nicht dasselbe. Ein Kind kann sich sicherer fühlen und weiterhin gezielte Lerntherapie benötigen.",
       "source": "Intelligenz, Blockaden und Strategien, S. 255; Psychologisches: Kurzfazit, S. 258; 4 Pfade und die Luft, S. 303–304."
     },
     {
@@ -161,7 +161,7 @@
       "correct": [
         0
       ],
-      "feedback": "Vernetzte Arbeit bedeutet gemeinsame Orientierung bei klaren Zuständigkeiten. Die drei Geschichten zeigen, dass Veränderungen im familiären, schulischen und therapeutischen Umfeld berücksichtigt werden müssen. Der Austausch erfolgt im passenden rechtlichen und fachlichen Rahmen.",
+      "feedback": "Die beteiligten Fachpersonen brauchen einen gemeinsamen Blick auf das Kind und klare Zuständigkeiten. Dazu gehören auch Entwicklungen in Familie, Schule und Therapie. Der Austausch bleibt im passenden rechtlichen und fachlichen Rahmen.",
       "source": "Nele, S. 182–183; Tessa, S. 209–212; Simon, S. 218–220, 248–249; Vergleich, S. 254–258."
     },
     {
@@ -179,7 +179,7 @@
         1,
         2
       ],
-      "feedback": "Der Transfer beginnt mit dem individuellen Kind. Die Geschichten helfen, verschiedene Möglichkeiten zu erkennen, nicht eine Ursache oder einen Förderplan schematisch zu übertragen. Die persönliche Erfahrung wird nicht erfasst oder bewertet.",
+      "feedback": "Jedes Kind hat seine eigene Geschichte. Die Buchkinder helfen uns, verschiedene Möglichkeiten zu erkennen. Sie liefern keinen fertigen Förderplan für das nächste Kind. Ihre persönliche Erfahrung dient der Reflexion und wird nicht bewertet.",
       "source": "Ihr Kind im Hinterkopf, S. 254; Psychologisches: Kurzfazit, S. 258.",
       "anchor": "../../assets/zauber/faktencheck-preview/mobile.webp"
     }

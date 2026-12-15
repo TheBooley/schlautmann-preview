@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "efdb8192b4de9d84fb6fc3843ca66cca724a89809029dac870d67e23c0156bfa",
+  "questionVersion": "61e8f98e1f107815edc80c14d715eb6e089717f9fc20f26c18481e35967dfa3f",
   "questions": [
     {
       "title": "Feine Fühler und ihre Grenzen",
@@ -24,7 +24,7 @@
         0,
         3
       ],
-      "feedback": "Das Buch beschreibt Hochsensibilität als Persönlichkeitsmerkmal. Beobachtungen zu Reizbelastung helfen bei der Gestaltung der Umgebung, ersetzen aber keine klinische Differenzialdiagnostik.",
+      "feedback": "Das Buch beschreibt Hochsensibilität als Persönlichkeitsmerkmal. Weniger Reize können Tessa entlasten. Wie sie darauf reagiert, reicht aber nicht aus, um klinische Diagnosen voneinander zu unterscheiden.",
       "source": "Deep Dive: Hochsensibilität, S. 191–194."
     },
     {
@@ -42,7 +42,7 @@
         2,
         3
       ],
-      "feedback": "Die Dyskalkulie und das intensive Reizerleben beschreiben unterschiedliche Aspekte. Förderentscheidungen berücksichtigen sowohl numerische Lernvoraussetzungen als auch Bedingungen, unter denen Tessa lernen kann.",
+      "feedback": "Tessas Rechenschwierigkeiten und ihr intensives Erleben von Reizen sind unterschiedliche Aspekte. Beide verdienen Aufmerksamkeit. Die Förderung setzt an den grundlegenden Rechenfähigkeiten und an den Bedingungen an, unter denen Tessa lernen kann.",
       "source": "Deep Dive: Hochsensibilität, S. 192–193; Warum Sicherheit so wichtig ist, S. 198–199."
     },
     {
@@ -51,14 +51,14 @@
       "question": "Welche Erklärung passt am besten zur Metapher der bunten Dusche?",
       "options": [
         "Die erste Antwort zeigt, dass das Kind in unterschiedlichen Situationen Schwierigkeiten hat, seine eigenen Gefühle wahrzunehmen.",
-        "Viele gleichzeitige Eindrücke erschweren es dem Kind, einzelne Empfindungen wahrzunehmen und zu benennen.",
+        "Bei vielen gleichzeitigen Eindrücken kann es dem Kind schwerfallen, einzelne Empfindungen wahrzunehmen und zu benennen.",
         "In der ruhigen Umgebung werden die vorher empfundenen Gefühle verdrängt. Deshalb antwortet das Kind genauer.",
         "Die Pause dient vor allem dazu, den Wortschatz für Gefühle zu erweitern."
       ],
       "correct": [
         1
       ],
-      "feedback": "Tessas Bild vieler Farben steht für eine Fülle gleichzeitiger Eindrücke. Eine scheinbare Leere in der Antwort kann mit Überforderung zusammenhängen. Die Beobachtung begründet eine Hypothese, keine abschließende Erklärung.",
+      "feedback": "Tessas bunte Dusche steht für viele Eindrücke zur selben Zeit. Wenn es zu viel wird, kann es schwerfallen, einzelne Gefühle zu erkennen und in Worte zu fassen. Ob das die Reaktion eines bestimmten Kindes erklärt, bleibt genauer zu erkunden.",
       "source": "Deep Dive: Hochsensibilität, S. 193; Wenn Resonanz zu viel wird, S. 198."
     },
     {
@@ -76,7 +76,7 @@
         2,
         3
       ],
-      "feedback": "Das Buch unterscheidet unmittelbare Resonanz von Empathie, die auch Verstehen einschließt. Eigene Gefühle sind keine verlässlichen Beweise über andere Menschen. Spiegelneuronen sind ein Baustein, nicht die alleinige Erklärung empathischer Prozesse.",
+      "feedback": "Resonanz bedeutet, dass wir innerlich mitschwingen. Empathie umfasst auch den Versuch, die Perspektive des anderen Menschen zu verstehen. Unser eigenes Gefühl ist kein Beweis dafür, was das Kind erlebt. Spiegelneuronen sind ein Baustein dieser Prozesse, nicht ihre ganze Erklärung.",
       "source": "Spiegelneuronen, Resonanz und Empathie, S. 196–198."
     },
     {
@@ -94,7 +94,7 @@
         2,
         3
       ],
-      "feedback": "Tessas Geschichte zeigt, wie familiäre Belastungen, Beziehungserfahrungen und Lernanforderungen zusammenwirken. Die Betrachtung des Systems eröffnet Unterstützungsmöglichkeiten, ohne den Eltern eine einseitige Ursache zuzuschreiben.",
+      "feedback": "Familienleben, Beziehungen und Lernanforderungen können sich gegenseitig beeinflussen. Ein Blick auf das gesamte System hilft, Möglichkeiten zur Unterstützung zu finden. Es geht nicht darum, den Eltern die Ursache der Schwierigkeiten zuzuschreiben.",
       "source": "Familienanamnese, S. 194–195; Resonanz und Sicherheit, S. 197–199."
     },
     {
@@ -111,7 +111,7 @@
         1,
         2
       ],
-      "feedback": "Äußere Sicherheit wird im Buch unter anderem mit Routinen, Verlässlichkeit und sinnesfreundlicher Umgebung beschrieben. Die dort aufgeführten Wege zur inneren Sicherheit sind beispielsweise das Benennen von Gefühlen, Co-Regulation und klare Beziehungssignale. Beide Aspekte beeinflussen sich.",
+      "feedback": "Äußere Sicherheit entsteht unter anderem durch verlässliche Abläufe und eine sinnesfreundliche Umgebung. Innere Sicherheit kann durch klare Beziehungssignale, das Benennen von Gefühlen und Co-Regulation wachsen. Beide Formen der Sicherheit beeinflussen sich.",
       "source": "Warum Sicherheit so wichtig ist, S. 198–199."
     },
     {
@@ -128,7 +128,7 @@
         0,
         3
       ],
-      "feedback": "Die erwachsene Person benennt ihr Erleben und übernimmt Verantwortung dafür. Das Kind darf eigene Gefühle und Bedürfnisse haben. Die alternativen Formulierungen verzichten auf Schuld- und Negationsbotschaften und sind neu formulierte Anwendungen des Buchgedankens.",
+      "feedback": "Die Mutter darf traurig sein und übernimmt selbst die Verantwortung für ihr Gefühl. Ihr Kind darf dabei eigene Gefühle und Bedürfnisse haben. Die Antwortbeispiele übertragen diesen Gedanken aus dem Buch auf die konkrete Situation.",
       "source": "Innere Sicherheit und Für Tessa übersetzt, S. 199; Kleine Worte, große Wirkung, S. 205."
     },
     {
@@ -145,7 +145,7 @@
         0,
         1
       ],
-      "feedback": "Dieselben Worte können durch Stimme, Beziehung und Situation unterschiedlich erlebt werden. Die Reaktion des Kindes liefert Anlass, Absicht und Wirkung getrennt zu betrachten; sie belegt keine veränderte Wortbedeutung.",
+      "feedback": "Dieselben Worte können ganz unterschiedlich ankommen. Stimme, Situation und Beziehung machen einen Unterschied. Deshalb lohnt es sich, sowohl die Absicht des Erwachsenen als auch das tatsächliche Erleben des Kindes zu betrachten.",
       "source": "Die Kraft der Worte, S. 200–202."
     },
     {
@@ -163,7 +163,7 @@
         1,
         2
       ],
-      "feedback": "Das Haus ohne Dach ist ein bildhaftes Modell für die Wirkung von Sprache in der Entwicklung. Es ist keine wörtliche neurobiologische Beschreibung und begründet keine starre Altersgrenze. Sprache bleibt auch später bedeutsam.",
+      "feedback": "Das Haus ohne Dach ist ein Bild dafür, wie Sprache die Entwicklung prägen kann. Es beschreibt keinen wörtlichen Vorgang im Gehirn und keine feste Altersgrenze. Sprache bleibt auch später bedeutsam.",
       "source": "Haus ohne Dach, S. 202–204; Sprache bleibt Macht, S. 206."
     },
     {
@@ -180,7 +180,7 @@
         1,
         3
       ],
-      "feedback": "Die ausgewählten Sätze beziehen sich auf die konkrete Situation und die Entwicklungsmöglichkeit. Auch freundlich gemeinte Eigenschaftszuschreibungen können den Blick auf die Person verengen. Ein hilfreicher Satz braucht keine Garantie eines bestimmten späteren Ergebnisses.",
+      "feedback": "Die beiden passenden Sätze bleiben bei der Situation und helfen dem Kind beim nächsten Schritt. Auch freundlich gemeinte Zuschreibungen können das Selbstbild einengen. Ein hilfreicher Satz braucht kein Versprechen, wie gut das Kind später sein wird.",
       "source": "Kleine Worte, große Wirkung, S. 204–206."
     },
     {
@@ -196,7 +196,7 @@
       "correct": [
         0
       ],
-      "feedback": "Die Geschichte beschreibt eine individuell angeleitete therapeutische Intervention. Aus der Fallbeschreibung folgt kein allgemeiner Wirksamkeitsnachweis. Beobachtungs- und Rollenspielelemente legitimieren keine selbstständige Traumatherapie durch Laien.",
+      "feedback": "Die Stellvertretertechnik war Teil einer individuell angeleiteten therapeutischen Arbeit. Tessas Geschichte zeigt, wie sie die Methode erlebt hat. Daraus ergibt sich kein allgemeiner Nachweis ihrer Wirksamkeit und keine Anleitung zur selbstständigen Traumatherapie.",
       "source": "Stellvertretertechnik, S. 207–208."
     },
     {
@@ -214,7 +214,7 @@
         2,
         3
       ],
-      "feedback": "Tessas Entwicklung betrifft mehrere miteinander verbundene Bereiche. Sensorische Entlastung ist ein wichtiger eigener Aspekt, aber kein gemeinsamer Messwert für alle Förderziele. Fachliche Entwicklung, Handlungsspielraum und Veränderungen im familiären Umfeld sind differenziert zu betrachten.",
+      "feedback": "Bei Tessa entwickeln sich mehrere Bereiche gleichzeitig. Weniger Reize können ihr helfen, sagen aber noch nichts darüber aus, wie gut sie rechnet oder wie sich die Beziehungen in ihrer Familie verändern. Jeder Bereich verdient einen eigenen Blick.",
       "source": "Fazit und Prognose, S. 208–210; Fachliche Learnings, S. 212.",
       "anchor": "../../assets/zauber/faktencheck-preview/mobile.webp"
     }

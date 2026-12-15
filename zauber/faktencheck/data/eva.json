@@ -8,15 +8,15 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "76ff9a0c691e911e769706bca60d98cff63669eed4687cedeb2999edcbb5edf3",
+  "questionVersion": "16ea65e9b1f2e280e18e7cde12a885df6b32effcf2a810281412d392fc1547e3",
   "questions": [
     {
       "title": "Eine Zahl und ihre Geschichte",
       "prompt": "Eine 17-Jährige hat bei einem IQ-Test einen niedrigen Gesamtwert erreicht. Ihre Ergebnisse in den einzelnen Untertests fallen sehr unterschiedlich aus. Im Alltag erledigt sie vertraute Aufgaben selbstständig. Unter Zeitdruck gerät sie ins Stocken.",
       "question": "Was sollte bei der Förderplanung berücksichtigt werden?",
       "options": [
-        "Die besten Untertestergebnisse geben Aufschluss über ihre allgemeine Intelligenz.",
-        "Die Fähigkeiten im Alltag können anstelle des IQ-Gesamtwerts bewertet und verrechnet werden.",
+        "Die besten Untertestergebnisse reichen aus, um ihre allgemeine Intelligenz einzuschätzen.",
+        "Aus ihren Fähigkeiten im Alltag lässt sich anstelle des Testergebnisses ein neuer IQ berechnen.",
         "Die einzelnen Testergebnisse und die Bedingungen während des Tests sind wichtig.",
         "Auch ihre Fähigkeiten im Alltag gehören in die Förderplanung."
       ],

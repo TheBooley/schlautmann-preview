@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "5fb9b2b7c61ea299a2a6e80baca8a4519dd1f170a72731a8437b6f3ada0aec71",
+  "questionVersion": "043dae1c2c7f9299d53606407aac045f24760a9140ec6bd02f67fa34932a926b",
   "questions": [
     {
       "title": "Ein Können, das kaum sichtbar wird",
@@ -23,7 +23,7 @@
       "correct": [
         3
       ],
-      "feedback": "Anna zeigte Verständnis und geistige Flexibilität. Im Buch stehen ihre verzerrte Selbsteinschätzung und der Leistungsdruck im Mittelpunkt. Geeignete Lernstrategien helfen ihr, vorhandenes Können verfügbar zu machen.",
+      "feedback": "Anna versteht die Inhalte und findet eigene Beispiele. Trotzdem traut sie ihrem Können wenig. Im Buch stehen ihr Selbstbild und ihr Leistungsdruck im Mittelpunkt. Lernstrategien können ihr helfen, vorhandenes Wissen besser zu nutzen.",
       "source": "Annas Handbremse, S. 116–117; Anna und Raul, S. 148–149."
     },
     {
@@ -41,13 +41,13 @@
         1,
         3
       ],
-      "feedback": "Das wiederholte Kontrollieren lässt sich als Schutzversuch verstehen. Bei Anna stehen Selbstwert, Kontrolle und Angst vor Bewertung im Mittelpunkt. Die Funktion ist zu erkunden, statt sie bei jedem sorgfältig arbeitenden Kind vorauszusetzen.",
+      "feedback": "Annähernd fehlerfreies Arbeiten kann dem Kind Sicherheit geben. Bei Anna geht es um Kontrolle, Selbstwert und Angst vor Bewertung. Welche Funktion das Verhalten für ein bestimmtes Kind erfüllt, sollten wir erkunden, statt sie aus seiner Gründlichkeit abzuleiten.",
       "source": "Perfektionismus als Schutzschild und sein Benefit, S. 118–121."
     },
     {
       "title": "Wenn Fehler den Alarm auslösen",
       "prompt": "In der Förderstunde löst ein Kind Aufgaben flüssig. Sobald es eine Bewertung erwartet, reagiert es auf kleine Fehler sehr angespannt. Es verliert den Faden.",
-      "question": "Wie erklärt der neurowissenschaftliche Deep Dive im Buch diese Reaktion?",
+      "question": "Welche Erklärungen passen zum neurowissenschaftlichen Deep Dive im Buch?",
       "options": [
         "Bei starker emotionaler Bewertung können Fehlersignale wie Alarmsignale wirken.",
         "Die Stressreaktion unterstützt hier die flexible Nutzung des Arbeitsgedächtnisses.",
@@ -58,7 +58,7 @@
         0,
         2
       ],
-      "feedback": "Der Deep Dive beschreibt eine erhöhte Empfindlichkeit gegenüber Fehlersignalen, Stressreaktionen und eine geringere Fehlertoleranz. Diese Zusammenhänge erklären mögliche Blockaden; sie sind keine individuelle neurobiologische Diagnose.",
+      "feedback": "Im Deep Dive geht es um die hohe Empfindlichkeit gegenüber Fehlersignalen, um Stressreaktionen und eine geringe Fehlertoleranz. Diese Prozesse können erklären, warum Anna unter Druck nicht so gut auf ihr Wissen zugreift. Sie erlauben keine individuelle neurobiologische Diagnose.",
       "source": "Was Perfektionismus mit dem Nervensystem macht, S. 119."
     },
     {
@@ -75,7 +75,7 @@
         0,
         1
       ],
-      "feedback": "Ein Rechenfehler sagt zunächst etwas über die Bearbeitung einer Aufgabe aus. Die persönliche Bedeutung des Fehlers ist eine weitere Ebene, die gerade bei Anna zentral wird. Die Person und ihre Leistung sind zu unterscheiden.",
+      "feedback": "Ein Fehler sagt zunächst etwas über die Bearbeitung einer Aufgabe aus. Was er für das Kind persönlich bedeutet, ist eine andere Frage. Gerade bei Anna lohnt es sich, die Person von ihrer Leistung zu unterscheiden.",
       "source": "Deep Dive und Fehlerkultur, S. 119–121."
     },
     {
@@ -92,7 +92,7 @@
         2,
         3
       ],
-      "feedback": "Das Verhalten erfüllt möglicherweise eine Schutzfunktion. Das Warum-Tier interessiert sich deshalb für den Bedarf dahinter und für Wege, Sicherheit aufzubauen.",
+      "feedback": "Unser Warum-Tier interessiert sich dafür, was hinter dem Verhalten steckt. Vielleicht versucht das Kind, sich zu schützen. Was braucht es, damit es auch ohne perfektes Ergebnis mehr Sicherheit erlebt?",
       "source": "Perfektionismus und sein Benefit, S. 120–121."
     },
     {
@@ -109,7 +109,7 @@
         1,
         2
       ],
-      "feedback": "Die Rückmeldungen richten sich auf den konkreten Lernschritt und bieten Sicherheit unabhängig vom Ergebnis. Zuschreibungen über Eigenschaften oder Aufforderungen, Selbstvertrauen zu beweisen, verlagern den Fokus wieder auf die Person.",
+      "feedback": "Die passenden Rückmeldungen bleiben bei der Aufgabe und bieten Sicherheit, egal wie sie ausgeht. Wenn wir dem Kind Eigenschaften zuschreiben oder von ihm verlangen, sein Selbstvertrauen zu beweisen, gerät seine Person wieder in den Mittelpunkt der Bewertung.",
       "source": "Was Eltern und PädagogInnen konkret tun können, S. 120–121."
     },
     {
@@ -126,7 +126,7 @@
         1,
         3
       ],
-      "feedback": "Im Buch gehören das Lernerfolgspuzzle und der Lerntypentest zu den individuell eingesetzten Coachingwerkzeugen. Sie dienen nicht als Ersatz für eine indizierte lerntherapeutische Diagnostik oder als Beleg eines unveränderlichen Lerntyps.",
+      "feedback": "Lernerfolgspuzzle und Lerntypentest sind Coachingwerkzeuge. Sie können Anna helfen, ihr Lernen besser zu verstehen. Sie ersetzen keine lerntherapeutische Diagnostik und zeigen keinen feststehenden Lerntyp.",
       "source": "Annas punktgenaue Hilfeplanung, S. 122."
     },
     {
@@ -142,7 +142,7 @@
       "correct": [
         0
       ],
-      "feedback": "Kleine, gemeinsam entwickelte Ziele und erprobte Strategien machen den Lernprozess steuerbarer. Anna lernt, selbst zu planen, sich Rückmeldung zu geben und ihre Ansprüche zu überprüfen. Ein vorgegebener Plan oder ein zusätzliches Kontrollschema kann den Druck aufrechterhalten.",
+      "feedback": "Ein erreichbarer Anfang kann viel verändern. Anna entwickelt mit der Coachin kleine Ziele und probiert eigene Strategien aus. Dabei lernt sie, ihr Vorgehen und ihre Ansprüche selbst zu überprüfen. Ein fertiger Plan oder weitere Kontrollen könnten ihren Druck dagegen aufrechterhalten.",
       "source": "Annas punktgenaue Hilfeplanung, S. 122.",
       "anchor": "../../assets/zauber/puzzleteile.webp"
     },
@@ -161,7 +161,7 @@
         2,
         3
       ],
-      "feedback": "Erfolgserfahrungen, Metakognition und realistische Selbstwahrnehmung greifen ineinander, haben aber unterschiedliche Funktionen. Anna lernt, ihre Fähigkeiten zutreffender einzuschätzen und ihr Lernen selbst zu beeinflussen.",
+      "feedback": "Ein Erfolg kann Anna zeigen, was sie selbst dazu beigetragen hat. Sie kann darüber nachdenken, welcher Lernweg ihr geholfen hat. Und sie bekommt neue Hinweise darauf, wie realistisch ihr bisheriges Selbstbild ist. Diese Erfahrungen können sich gegenseitig stärken.",
       "source": "Anna und die Selbstwirksamkeit, S. 123–124; Fachliche Learnings, S. 125."
     },
     {
@@ -177,7 +177,7 @@
       "correct": [
         3
       ],
-      "feedback": "Anna benötigte vor allem Metakompetenzen. Bei einem neuen Kind sollte die Wahl des Förderwegs auf einer ausreichenden Anamnese beruhen. Die Beobachtung allein begründet weder eine Teilleistungsstörung noch ein Trauma.",
+      "feedback": "Bei Anna standen Lernkompetenzen im Mittelpunkt: Wie nutzt sie ihr Wissen? Wie steuert sie ihr Lernen? Wie schätzt sie sich selbst ein? Bei einem anderen Kind braucht es eine sorgfältige Anamnese. Die beschriebenen Beobachtungen allein zeigen weder eine Teilleistungsstörung noch ein Trauma.",
       "source": "Annas punktgenaue Hilfeplanung und Fazit, S. 122–124."
     }
   ],

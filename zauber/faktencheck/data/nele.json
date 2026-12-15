@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "7ae86d862a15b648c0a1532e8c782251b29e8c30c162842abde304b950dcc1ff",
+  "questionVersion": "5f5cdeb845c6de2ffc130d8f77889fed64f93c7a9a1c9aa408c456ffd38944e1",
   "questions": [
     {
       "title": "Wenn die Hilfe selbst zur Hürde wird",
@@ -24,7 +24,7 @@
         0,
         3
       ],
-      "feedback": "Die bekannten Lernstörungen beantworten nicht sämtliche Fragen nach Neles aktuellem Bedarf. Die starke Abwehr in verschiedenen Kontexten erfordert eine differenzierte Betrachtung der Angst und eine angepasste Hilfeplanung.",
+      "feedback": "Neles Lernbefunde sind wichtig. Sie beantworten aber nicht die Frage, was sie in dieser Situation braucht. Ihre starke Angst verdient einen eigenen Blick. Darauf kann die weitere Hilfe abgestimmt werden.",
       "source": "Neles Schutzmauer und Nele verstehen, S. 155–156; Wie Angst Geborgenheit überdeckt, S. 162–163."
     },
     {
@@ -40,7 +40,7 @@
       "correct": [
         3
       ],
-      "feedback": "Körperliche Beschwerden sind ernst zu nehmen. Das zeitliche Muster ist ein Hinweis, keine Diagnose. Medizinische Abklärung und die Betrachtung seelischer Belastung ergänzen sich.",
+      "feedback": "Bauchschmerzen sind ernst zu nehmen. Dass sie häufiger vor der Schule auftreten, ist ein Hinweis, aber keine Diagnose. Medizinische Abklärung und ein Blick auf das emotionale Erleben können sich ergänzen.",
       "source": "Nele verstehen, S. 156; Fachliche Learnings, S. 185–186."
     },
     {
@@ -58,7 +58,7 @@
         1,
         2
       ],
-      "feedback": "Das Verlagern des Ärgers auf ein anderes Ziel wird als Verschiebung beschrieben. Regression, Intellektualisierung und Überkompensation haben unterschiedliche mögliche Schutzfunktionen. Ob diese im Einzelfall vorliegen, muss erkundet werden.",
+      "feedback": "Wenn ein Kind seinen Ärger an einer anderen Person auslässt, nennt Anna Freud das Verschiebung. Regression, Intellektualisierung und Überkompensation beschreiben andere mögliche Schutzmechanismen. Welche Funktion ein Verhalten für das Kind tatsächlich hat, bleibt zu erkunden.",
       "source": "Deep Dive: Anna Freud, S. 156–160."
     },
     {
@@ -74,7 +74,7 @@
       "correct": [
         2
       ],
-      "feedback": "Die Anpassung verbindet die fachlichen Lernziele mit dem Aufbau von Sicherheit. Bei Nele fanden in Präsenz unter anderem nonsymbolische Teilleistungsübungen und qualifizierte therapeutische Unterstützung statt. Der Lernort wurde entsprechend ihrer Belastung gewählt.",
+      "feedback": "Nele konnte zu Hause weiter an Mathematik und Rechtschreibung arbeiten. In der Praxis ging es zunächst stärker um Sicherheit. Dazu gehörten unter anderem Übungen ohne Zahlzeichen und qualifizierte therapeutische Unterstützung. Der Lernort passte sich ihrem Bedarf an.",
       "source": "Wie Angst Geborgenheit überdeckt, S. 162–163."
     },
     {
@@ -92,7 +92,7 @@
         1,
         2
       ],
-      "feedback": "Ein gegenwärtiger Auslöser kann früheres belastendes Erleben reaktivieren. Intrusionen sind ungewollt. Ein Erinnerungsreiz, eine Reaktion darauf und eine klinische Traumafolgestörung sind zu unterscheiden.",
+      "feedback": "Ein Reiz im Hier und Jetzt kann früheres belastendes Erleben wieder auslösen. Intrusionen tauchen ungewollt auf. Ein Erinnerungsreiz, die Reaktion darauf und eine klinische Traumafolgestörung sind nicht dasselbe.",
       "source": "Worte für Neles Mama, S. 166–167; Wie das Gehirn jede Hummel zur Gefahr machen kann, S. 170–171."
     },
     {
@@ -110,7 +110,7 @@
         2,
         3
       ],
-      "feedback": "Wiedererleben, Vermeidung und Übererregung sind die drei im Buch erläuterten klassischen Symptombereiche nach ICD-10. Das Meiden eines Erinnerungsortes gehört zur Vermeidung. Bei komplexer PTBS beschreibt das Buch zusätzlich Störungen der Selbstorganisation. Die Zuordnungen ersetzen keine klinische Befundung.",
+      "feedback": "Im Buch werden Wiedererleben, Vermeidung und Übererregung als die klassischen Symptombereiche nach ICD-10 beschrieben. Das Meiden eines Erinnerungsortes gehört zur Vermeidung. Bei komplexer PTBS kommen nach ICD-11 Schwierigkeiten der Selbstorganisation hinzu. Eine solche Zuordnung ersetzt keine klinische Abklärung.",
       "source": "Was Fachleute unter Trauma verstehen, S. 165–166."
     },
     {
@@ -128,7 +128,7 @@
         1,
         3
       ],
-      "feedback": "Der Trauma-Trichter ist ein Bild für subjektives Erleben, Belastung und vorhandene Ressourcen. Unterschiedliche Reaktionen lassen sich nicht allein an der äußeren Größe eines Ereignisses erklären. Die Metapher ist kein diagnostischer Maßstab für PTBS.",
+      "feedback": "Der Trauma-Trichter zeigt bildlich, wie Belastungen, eigenes Erleben und verfügbare Ressourcen zusammenwirken können. Zwei Kinder können dasselbe Ereignis unterschiedlich erleben. Die Metapher ist kein Test auf PTBS.",
       "source": "Wie Traumafolgen entstehen, S. 168; Trauma-Trichter, S. 169–172.",
       "anchor": "../../assets/zauber/trauma-trichter.webp"
     },
@@ -145,7 +145,7 @@
       "correct": [
         2
       ],
-      "feedback": "Nele entwickelte eine eigene Sprache für ihr Erleben. Die Farben dienen der gemeinsamen Verständigung über ihre Zustände, nicht einer standardisierten Diagnostik. Ihre Bedeutung wird mit Nele geklärt.",
+      "feedback": "Nele hat eine eigene Sprache für ihr Erleben gefunden. Die Farben helfen ihr und ihrer Begleitung, sich darüber auszutauschen. Was eine Farbe bedeutet, klären sie gemeinsam. Die Farben sind kein standardisierter Test.",
       "source": "Nele sieht Rot – Sicherheit in Farben, S. 174–175."
     },
     {
@@ -163,7 +163,7 @@
         1,
         3
       ],
-      "feedback": "Das Mobile veranschaulicht Wechselwirkungen. Veränderungen an einem Teil beeinflussen andere Teile, ohne dass daraus eine einseitige Schuldzuweisung folgt. Ein fachlich begleitetes Netzwerk hilft, die verschiedenen Bedürfnisse zusammenzudenken.",
+      "feedback": "Bewegt sich ein Teil des Mobiles, geraten auch andere Teile in Bewegung. So können Veränderungen im Umfeld einander beeinflussen. Daraus ergibt sich keine Schuldzuweisung. Ein gut abgestimmtes Netzwerk hilft, die Bedürfnisse aller Beteiligten zu berücksichtigen.",
       "source": "Wind im Mobile, S. 177–179, 182."
     },
     {
@@ -179,7 +179,7 @@
       "correct": [
         3
       ],
-      "feedback": "Die eigene positive Therapieerfahrung der Mutter beantwortet die Frage nach Neles Bedarf nicht. Welche Intervention passt, erfordert fachliche Einschätzung. Das Ausmaß der Anspannung ist weder ein ausreichendes Wirksamkeitsmaß noch ein Grund, qualifizierte Abklärung zu unterlassen.",
+      "feedback": "Was der Mutter in ihrer Therapie geholfen hat, passt nicht automatisch zu Nele. Qualifizierte Fachpersonen beurteilen, welche Behandlung für Nele sinnvoll ist. Wie stark sie angespannt ist, reicht weder als Maß für die Wirkung noch als Grund, auf eine Abklärung zu verzichten.",
       "source": "Systemische Themen und die Zerrissenheit der Eltern, S. 178–179."
     },
     {
@@ -197,7 +197,7 @@
         2,
         3
       ],
-      "feedback": "Der primäre Krankheitsgewinn bezeichnet hier die intrapsychische Entlastung, der sekundäre Vorteile im Umfeld. Beides kann ohne bewusste Absicht wirksam werden. Das Leiden des Kindes bleibt real.",
+      "feedback": "Der primäre Krankheitsgewinn beschreibt hier die innere Entlastung. Der sekundäre Krankheitsgewinn bezeichnet Vorteile im Umfeld, zum Beispiel zusätzliche Zuwendung. Beides kann ohne bewusste Absicht entstehen. Das Kind leidet trotzdem unter seiner Angst.",
       "source": "Deep Dive: Krankheitsgewinn, S. 180–182."
     },
     {
@@ -215,7 +215,7 @@
         2,
         3
       ],
-      "feedback": "Verlässliche Nähe, passende Schritte in Richtung Eigenständigkeit und das fachlich begleitete Verstehen der Beziehungsdynamik können zusammengehören. Wird Zuwendung an Fortschritte gebunden, bleibt sie an Bedingungen geknüpft. Es geht nicht um Liebesentzug oder bewusste Manipulation.",
+      "feedback": "Nähe darf auch dann verlässlich sein, wenn das Kind gerade keine Angst hat. So kann es mit Unterstützung kleine Schritte in Richtung Eigenständigkeit wagen. Ein gemeinsamer Blick auf die Beziehungsmuster hilft dabei. Es geht weder um Liebesentzug noch um die Unterstellung bewusster Manipulation.",
       "source": "Verlustangst, Krankheitsgewinn und Fachbegleitung, S. 179–183; Fachliche Learnings, S. 186–187.",
       "anchor": "../../assets/zauber/faktencheck-preview/mobile.webp"
     }

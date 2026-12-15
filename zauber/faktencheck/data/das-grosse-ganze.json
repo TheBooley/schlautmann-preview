@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "29280cecbb1ebeadea3b97019fda1ba2360b60797d51d1b588f11da883f76480",
+  "questionVersion": "92f68d1fa34b03985672a2078186051f6869c8224a3f0974bd50772154a93c4a",
   "questions": [
     {
       "title": "Zwei Lernwege, ein Arbeitsblatt",
@@ -305,7 +305,7 @@
       "options": [
         "Die vier Förderbereiche werden auf verschiedene Fachpersonen verteilt. Die Ich-Identität wird zum Abschluss als eigener Bereich bearbeitet.",
         "Zuerst werden die Angst und die Ich-Identität bearbeitet. Danach wird entschieden, welche fachlichen und organisatorischen Hilfen das Kind braucht.",
-        "Die Fachpersonen klären die Lernvoraussetzungen, bauen passende Lernschritte und Strategien auf und berücksichtigen die Angst. Bei allen Hilfen achten sie auf die Ziele, Sicherheit und Selbstwahrnehmung des Kindes.",
+        "Die Fachpersonen klären die Lernvoraussetzungen und entwickeln passende Lernschritte und Strategien. Sie berücksichtigen die Angst. Bei allen Hilfen achten sie auf die Ziele, Sicherheit und Selbstwahrnehmung des Kindes.",
         "Zuerst werden Wissenslücken und grundlegende Lernschwierigkeiten bearbeitet. Danach wird anhand besserer Noten entschieden, ob Lernorganisation, Angst und Selbstbild weitere Hilfe brauchen."
       ],
       "correct": [

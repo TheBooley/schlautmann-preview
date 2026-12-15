@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "3b666db5f9a81b5be42aa6a7ed2de923897aefa96baf1c95fc7764060a1d7a6a",
+  "questionVersion": "701fe8e8cafcc8a2ba2cd8cf46f34e17e4ae2fd8e7ccdfd61cee2c6bfd12364a",
   "questions": [
     {
       "title": "Ein neuer Blick auf den Auftrag",
@@ -24,23 +24,23 @@
         1,
         2
       ],
-      "feedback": "Die neuen Informationen verändern den Blick auf Simons Bedarf. Ein umfassenderes Bild hilft, Grenzen der bisherigen Förderung zu erkennen und geeignete Hilfe abzustimmen. Die Rechenbefunde bleiben eigenständige Informationen.",
+      "feedback": "Die neuen Informationen erweitern den Blick auf Simons Bedarf. Sie helfen, die Grenzen des bisherigen Förderauftrags zu erkennen und weitere Hilfe abzustimmen. Seine Rechenbefunde bleiben dabei weiterhin wichtig.",
       "source": "Wendepunkt, S. 217–220; Fazit, S. 246."
     },
     {
       "title": "Ein Raum, in dem etwas anderes möglich wird",
       "prompt": "Simon sitzt im grünen Ohrensessel und beschäftigt sich mit seinen eigenen Bildern und Figuren, statt Rechenaufgaben zu bearbeiten.",
-      "question": "Was braucht Simon in dieser ersten Phase besonders?",
+      "question": "Was steht bei diesem Einstieg im Vordergrund?",
       "options": [
-        "Ein spielerisches Angebot, bei dem seine Beteiligung zeigt, wie bereit er für spätere Matheaufgaben ist.",
-        "Eine verlässliche Beziehung, in der er Sicherheit erlebt und sein eigenes Erleben ausdrücken darf.",
-        "Ein freies Spiel, anhand dessen die Fachperson seine kognitiven Lernvoraussetzungen erfasst.",
-        "Einen spielerischen Aufbau mathematischer Grundlagen, bei dem schulische Arbeitsweisen zunächst in den Hintergrund treten."
+        "Im Spiel zeigt Simon, wie bereit er für spätere Matheaufgaben ist.",
+        "Simon erlebt eine verlässliche Beziehung. Er darf sich sicher fühlen und sein eigenes Erleben ausdrücken.",
+        "Die Fachperson erfasst anhand des freien Spiels Simons kognitive Lernvoraussetzungen.",
+        "Simon baut spielerisch mathematische Grundlagen auf. Schulische Arbeitsweisen treten dabei zunächst in den Hintergrund."
       ],
       "correct": [
         1
       ],
-      "feedback": "Der sichere Raum eröffnet eine neue Beziehungserfahrung. Die ersten Termine waren bewusst zahlenfrei. Die Veränderung der Anforderungen ist Teil des individuell angepassten Förderwegs, keine weitere mathematische Testung.",
+      "feedback": "In einem sicheren Raum kann Simon eine neue Beziehungserfahrung machen. Die ersten Termine waren bewusst zahlenfrei. Er sollte dort zunächst Sicherheit erleben, nicht erneut seine mathematischen Fähigkeiten unter Beweis stellen.",
       "source": "In Sicherheit: Simon und seine inneren Minions, S. 221–223."
     },
     {
@@ -58,7 +58,7 @@
         1,
         3
       ],
-      "feedback": "Das Buch unterscheidet therapeutische und coachende Schwerpunkte. Sandra verwendet Trauma-Coaching als Bezeichnung für ihre qualifizierte Kombination. Entscheidend sind tatsächlicher Auftrag und Befugnis, nicht allein die Wortwahl.",
+      "feedback": "Das Buch unterscheidet therapeutische und coachende Schwerpunkte. Sandra bezeichnet ihre qualifizierte Verbindung beider Arbeitsweisen als Trauma-Coaching. Entscheidend ist, welche Tätigkeit tatsächlich ausgeübt wird und welche Qualifikation und Berechtigung dafür vorliegen.",
       "source": "Deep Dive: Psychotherapie, Emotionscoaching, Trauma-Coaching, S. 223–227."
     },
     {
@@ -76,7 +76,7 @@
         1,
         3
       ],
-      "feedback": "Die Metaphern beschreiben, wie emotional bedeutsame Erfahrungen und Alarmreaktionen zusammenhängen können. Die Amygdala ist Teil eines Netzwerks. Der rote Ordner ist ein Bild, kein anatomischer Speicherort. Die Beobachtung begründet keine Traumadiagnose.",
+      "feedback": "Die Metaphern machen anschaulich, wie frühere Erfahrungen und Alarmreaktionen zusammenhängen können. Die Amygdala arbeitet mit anderen Hirnbereichen zusammen. Der rote Ordner ist ein Bild, kein tatsächlicher Speicherort im Gehirn. Das Beispiel erlaubt keine Traumadiagnose.",
       "source": "Mammuts in Simons Gehirn, S. 228–232."
     },
     {
@@ -94,7 +94,7 @@
         1,
         2
       ],
-      "feedback": "Das Verlassen einer gefürchteten Situation wird in der Metapher als Flucht beschrieben. Angriff, Flucht, Erstarrung und Unterwerfung sind mögliche Schutzmuster. Ihre Funktion lässt sich nicht allein am sichtbaren Verhalten bestimmen.",
+      "feedback": "Das Verlassen einer gefürchteten Situation wird in der Metapher als Flucht beschrieben. Angriff, Flucht, Erstarrung und Unterwerfung sind mögliche Schutzreaktionen. Wozu ein Verhalten dem Kind dient, lässt sich nicht nur an seiner äußeren Form erkennen.",
       "source": "Die vier Reaktionen unserer Amygdala, S. 229."
     },
     {
@@ -111,7 +111,7 @@
         2,
         3
       ],
-      "feedback": "Spiel eröffnet symbolische Ausdrucks- und Handlungsmöglichkeiten. Es ist kein Beweis für einen tatsächlichen Ereignisablauf. Bei belastenden Erlebnissen ist der sichere fachliche Rahmen wesentlich.",
+      "feedback": "Im Spiel kann Simon Erlebnisse ausdrücken und neue Handlungsmöglichkeiten ausprobieren. Seine Geschichte im Spiel beweist nicht, wie ein tatsächliches Ereignis abgelaufen ist. Bei belastenden Erlebnissen ist der sichere fachliche Rahmen wichtig.",
       "source": "Die Magie des Spiels, S. 233."
     },
     {
@@ -127,7 +127,7 @@
       "correct": [
         0
       ],
-      "feedback": "Die akute Situation verlangt zunächst Sicherheit und Regulation. Die Frage nach dem Warum bleibt wertvoll, kann jedoch zu einem späteren Zeitpunkt besser bearbeitet werden. Der Wechsel zum Wie ermöglicht unmittelbare Unterstützung.",
+      "feedback": "In einem starken Alarmzustand braucht das Kind zuerst Sicherheit und Unterstützung bei der Regulation. Die Frage nach dem Warum kann später wieder wichtig werden. Das Wie hilft uns, herauszufinden, was das Kind jetzt braucht.",
       "source": "Der Körper als Schlüssel, S. 233–235; Warum das Warum-Tier Pause hat, S. 235–237."
     },
     {
@@ -144,7 +144,7 @@
         1,
         2
       ],
-      "feedback": "Die körperorientierte Begleitung und die verständliche Erklärung der eigenen Reaktion ergänzen sich. In Simons Geschichte werden körperliche Sicherheit, eigene Handlungsmöglichkeiten und später auch die kognitive Reflexion berücksichtigt.",
+      "feedback": "Simon kann seine Reaktion immer besser verstehen. Gleichzeitig lernt er, Sicherheit auch körperlich zu erleben. Beziehung, eigene Handlungsmöglichkeiten und die spätere Reflexion ergänzen sich dabei.",
       "source": "Der Körper als Schlüssel, S. 233–235; Simon und sein Pfiff, S. 245.",
       "anchor": "../../assets/zauber/faktencheck-preview/sessel.webp"
     },
@@ -163,7 +163,7 @@
         2,
         3
       ],
-      "feedback": "Hypnotisches Erleben wird im Buch von Bewusstlosigkeit und Kontrollabgabe unterschieden. Zustimmung und die Achtung von Grenzen gehören zur verantwortungsvollen Arbeit. Die Methode erfordert eine geeignete Qualifikation; individuelle Reaktionen unterscheiden sich.",
+      "feedback": "Hypnose bedeutet im Buch weder Bewusstlosigkeit noch Kontrollverlust. Zustimmung und die Achtung von Grenzen gehören dazu. Die Arbeit braucht eine passende Qualifikation. Wie Menschen Hypnose erleben, kann unterschiedlich sein.",
       "source": "Deep Dive: Hypnotherapie – ein FAQ, S. 238–242."
     },
     {
@@ -179,7 +179,7 @@
       "correct": [
         0
       ],
-      "feedback": "Die Teilearbeit betrachtet unterschiedliche innere Erfahrungen und Bedürfnisse. Im Buch geht es darum, ihre Funktionen zu verstehen und ein konstruktiveres Zusammenwirken zu ermöglichen. Die Person ist mehr als ein einzelner Anteil oder ein Lernproblem.",
+      "feedback": "Die Teilearbeit hilft, verschiedene innere Erfahrungen und Bedürfnisse zu verstehen. Es geht darum, dass die Anteile besser zusammenwirken können. Simon ist mehr als ein einzelner Anteil und mehr als seine Schwierigkeiten beim Rechnen.",
       "source": "Simon und die Ego-State-Therapie, S. 242–244."
     },
     {
@@ -196,7 +196,7 @@
         1,
         2
       ],
-      "feedback": "Simon lernt, Gefühle zu verstehen, zu regulieren und eigene Handlungsmöglichkeiten zu entwickeln. Die Gefühle selbst sind dabei nicht das zu beseitigende Problem. Die kognitiven und spielerischen Elemente unterstützen Selbststeuerung und Selbstakzeptanz.",
+      "feedback": "Simon lernt, seine Gefühle zu verstehen, sich zu regulieren und neue Reaktionen auszuprobieren. Die Gefühle selbst sollen nicht verschwinden. Die spielerischen und kognitiven Elemente helfen ihm bei seiner Selbststeuerung und Selbstakzeptanz.",
       "source": "Simon und die Ego-State-Therapie, S. 244–245; Fachliche Learnings, S. 252."
     },
     {
@@ -213,7 +213,7 @@
         0,
         2
       ],
-      "feedback": "Simons Verlauf zeigt das Zusammenspiel mehrerer Hilfen und veränderter Bedingungen. Er erlaubt keine eindeutige Zuschreibung des Erfolgs zu einer Methode. Der weitere fachliche Bedarf bleibt ein eigenes Thema.",
+      "feedback": "Mehrere Hilfen und veränderte Bedingungen wirken in Simons Geschichte zusammen. Wie groß der Anteil einer einzelnen Methode an seinem Erfolg ist, lässt sich daraus nicht bestimmen. Seine fachlichen Lernziele bleiben ein eigenes Thema.",
       "source": "Fazit und Prognose, S. 245–250; Fachliche Learnings, S. 251–253."
     }
   ],

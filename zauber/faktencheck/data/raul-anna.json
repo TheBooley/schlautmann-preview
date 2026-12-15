@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "d289fc605cbf63b366ea4279521feb3bc25ac538cc6993bb7b36e25e6da3fc0d",
+  "questionVersion": "2b3023c4c49749ee802aa1211fe544479bfa0679d5b4eaebac9a639a1b89d289",
   "questions": [
     {
       "title": "Was beide verbindet",
@@ -24,7 +24,7 @@
         2,
         3
       ],
-      "feedback": "Das gemeinsame Thema ist die mental-strukturelle Steuerung von Wissen. Ihre jeweiligen Hindernisse unterscheiden sich jedoch.",
+      "feedback": "Bei beiden Kindern geht es darum, wie sie ihr Wissen beim Lernen verfügbar machen und nutzen. Was sie dabei hindert, ist jedoch unterschiedlich.",
       "source": "Gemeinsamkeiten, S. 147–148."
     },
     {
@@ -40,7 +40,7 @@
       "correct": [
         0
       ],
-      "feedback": "Der Vergleich unterscheidet blockierte vorhandene Strukturen von Lernwerkzeugen, die erst aufgebaut werden müssen. Die beschriebenen Beobachtungen begründen Hypothesen, keine abschließende Zuordnung.",
+      "feedback": "Der Vergleich zeigt zwei mögliche Ausgangslagen: Vorhandene Strukturen sind unter Druck schwer erreichbar, oder geeignete Lernwerkzeuge fehlen noch. Die Beobachtungen geben Anlass, diese Vermutungen zu überprüfen.",
       "source": "Unterschiede, S. 148–149."
     },
     {
@@ -58,7 +58,7 @@
         2,
         3
       ],
-      "feedback": "Gleiche Werkzeuge können unterschiedliche Lernziele unterstützen. Entscheidend ist, welcher Bedarf besteht und ob sich die jeweilige Fähigkeit entwickelt.",
+      "feedback": "Dasselbe Werkzeug kann bei zwei Kindern ganz unterschiedliche Aufgaben erfüllen. Entscheidend ist, welche Hilfe das jeweilige Kind braucht und welche Fähigkeit es dadurch entwickelt.",
       "source": "Annas Hilfeplanung, S. 122–124; Rauls Plan, S. 130–133; Vergleich, S. 148–150."
     },
     {
@@ -75,7 +75,7 @@
         0,
         1
       ],
-      "feedback": "Bei einem Anna-ähnlichen Hindernis stehen Fehlerentlastung und Zugang zu vorhandenen Fähigkeiten im Vordergrund. Bei einem Raul-ähnlichen Hindernis ist der Aufbau von Lernorganisation zentral. Weitere Beobachtungen klären, was tatsächlich benötigt wird.",
+      "feedback": "Beim ersten Kind geht es zunächst darum, die Angst vor Fehlern zu entlasten und vorhandene Fähigkeiten nutzbar zu machen. Beim zweiten steht der Aufbau der Lernorganisation im Vordergrund. Weitere Beobachtungen helfen, die passende Unterstützung zu finden.",
       "source": "Unterschiede, S. 148–149."
     },
     {
@@ -92,7 +92,7 @@
         2,
         3
       ],
-      "feedback": "Die Bedingungen und der Hilfebedarf sind bedeutsam. Der Vergleich von Situationen und abgestufter Unterstützung hilft, vorhandene Kompetenzen von noch fehlenden Lernwerkzeugen zu unterscheiden.",
+      "feedback": "Entscheidend ist, wann eine Aufgabe gelingt und welche Unterstützung dafür nötig ist. Verändern wir die Bedingungen und die Menge der Hilfe gezielt, können wir besser erkennen, welche Fähigkeiten das Kind schon selbst nutzt.",
       "source": "Gemeinsamkeiten und Unterschiede, S. 147–149.",
       "anchor": "../../assets/zauber/faktencheck-preview/studio.webp"
     },
@@ -111,7 +111,7 @@
         2,
         3
       ],
-      "feedback": "Stressreduktion, Struktur, Fehlerentlastung und das Training exekutiver Funktionen können in beiden Fällen unterstützen. Ihre Gewichtung muss dem individuellen Hindernis entsprechen.",
+      "feedback": "Weniger Stress, klare Strukturen und ein entlastender Umgang mit Fehlern können beiden Kindern helfen. Auch exekutive Funktionen können gezielt gefördert werden. Welche Hilfe den größten Raum einnimmt, hängt vom jeweiligen Kind ab.",
       "source": "Checkliste für die Studioregie, S. 149–150."
     },
     {
@@ -128,7 +128,7 @@
         1,
         2
       ],
-      "feedback": "Fortschritte zeigen sich passend zum Bedarf: Zugang zu vorhandenen Fähigkeiten trotz Belastung einerseits, eigenständige Lernorganisation andererseits. Beide Entwicklungsbereiche können sich wechselseitig unterstützen.",
+      "feedback": "Bei Anna geht es unter anderem darum, vorhandene Fähigkeiten auch bei Belastung nutzen zu können. Bei Raul ist die selbstständige Lernorganisation wichtig. Fortschritte in beiden Bereichen können sich gegenseitig unterstützen.",
       "source": "Anna, S. 123–125; Raul, S. 144–146; Vergleich, S. 148–151."
     },
     {
@@ -146,7 +146,7 @@
         1,
         2
       ],
-      "feedback": "Fallgeschichten sind keine Schablonen. Die Unterscheidung von Fähigkeiten, Lernsteuerung und Belastungsbedingungen eröffnet individuelle Förderwege. Die eigene Erfahrung dient der Reflexion, nicht der Bewertung persönlicher Angaben.",
+      "feedback": "Die Fallgeschichten helfen, Fähigkeiten, Lernsteuerung und Belastung voneinander zu unterscheiden. Sie liefern keinen fertigen Förderplan für ein anderes Kind. Ihre persönliche Erinnerung dient der Reflexion und wird nicht bewertet.",
       "source": "Vergleich und Kurzfazit, S. 147–151."
     }
   ],

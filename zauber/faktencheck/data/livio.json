@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "2e698bfcd090e60d96a63f720773fd46f8ca5afb96ed5c132cf7c9a2ccf60cfe",
+  "questionVersion": "9f19f65676e907456530f6dc08ade906f4b99e25e1757c7ae7a6cf06f6f7da33",
   "questions": [
     {
       "title": "Ein gemeinsamer Anfang",
@@ -23,7 +23,7 @@
       "correct": [
         2
       ],
-      "feedback": "Der sichere Kontakt steht am Anfang. Pacing bedeutet hier, das Gegenüber wahrzunehmen und sich behutsam auf dessen Kommunikationsweise einzustellen. Aus der Zurückhaltung allein folgen keine Aussagen über mathematische Fähigkeiten.",
+      "feedback": "Am Anfang steht ein sicherer Kontakt. Pacing bedeutet hier, Livios Signale wahrzunehmen und sich behutsam darauf einzustellen. Seine Zurückhaltung sagt noch nichts darüber aus, wie gut er rechnen kann.",
       "source": "Lernen im Team, S. 75–76."
     },
     {
@@ -40,7 +40,7 @@
         0,
         2
       ],
-      "feedback": "Entwicklungsgeschichte, standardisierte Ergebnisse und qualitative Beobachtungen liefern unterschiedliche Informationen. Ein Risikofaktor ist von einer nachgewiesenen individuellen Ursache zu unterscheiden.",
+      "feedback": "Die Entwicklungsgeschichte, der Rechentest und Livios Denkwege liefern verschiedene Informationen. Eine Frühgeburt kann ein Risikofaktor sein. Das bedeutet noch nicht, dass sie die Ursache seiner individuellen Schwierigkeiten ist.",
       "source": "Anamnese, S. 73; Multifaktorielles, S. 78–80; Rechnen und Teilleistungen, S. 83–84."
     },
     {
@@ -58,7 +58,7 @@
         1,
         3
       ],
-      "feedback": "Ein namentlicher Zahlbegriff ist vom Verständnis der Menge und Größe zu unterscheiden. Livios Beispiel macht deutlich, dass die Bedeutung der Zahl unabhängig vom Aussehen des Zeichens entwickelt werden muss.",
+      "feedback": "Eine Zahl benennen zu können ist etwas anderes, als ihre Bedeutung zu verstehen. Ob die 3 groß oder klein gedruckt ist, ändert nichts an der Menge, für die sie steht. Livios Beispiel macht diesen Unterschied besonders anschaulich.",
       "source": "Mengen- und Zahlbegriff, S. 95–96."
     },
     {
@@ -76,7 +76,7 @@
         1,
         2
       ],
-      "feedback": "Das Behalten gehört zum Gedächtnis, das Erfassen von Reihenfolgen zur Serialität. Die Teilleistungen sind für die Förderplanung zu unterscheiden. Aus einzelnen Fehlern lässt sich keine eindeutige Teilleistungsdiagnose ableiten.",
+      "feedback": "Serialität bedeutet, Reihenfolgen zu erfassen. Das Behalten einer Reihenfolge gehört hingegen zum Gedächtnis. Die Unterscheidung ist für die Förderplanung wichtig. Aus einem einzelnen Fehler lässt sich aber keine Teilleistungsstörung ableiten.",
       "source": "Urwald und Teilleistungen konkret, S. 84–86.",
       "anchor": "../../assets/zauber/urwaldmetapher.png"
     },
@@ -94,7 +94,7 @@
         2,
         3
       ],
-      "feedback": "Der Beginn war an Livios Bedarf angepasst. Optische Differenzierung, räumliche Vorstellung und Vertrauen wurden zunächst ohne Zahlzeichen unterstützt; anschließend kamen handelnde und symbolische Aufgaben hinzu. Das ist keine starre Reihenfolge für jedes Kind.",
+      "feedback": "Livio brauchte zunächst Unterstützung bei der optischen Differenzierung und der räumlichen Vorstellung. Ohne Ziffern konnte er an diesen Fähigkeiten arbeiten und gleichzeitig Vertrauen gewinnen. Danach kamen Übungen mit Mengen und Zahlzeichen hinzu. Andere Kinder brauchen möglicherweise einen anderen Einstieg.",
       "source": "Nonsymbolischer Beginn, S. 86–87."
     },
     {
@@ -111,7 +111,7 @@
         0,
         1
       ],
-      "feedback": "Die Fehler verraten etwas über den Denkweg. Wer die innere Logik versteht, kann vorhandene Ressourcen nutzen und eine mathematisch tragfähige Strategie erarbeiten.",
+      "feedback": "Ein Fehler kann viel über den Denkweg eines Kindes erzählen. Wer Livios eigene Logik versteht, entdeckt darin auch seine Fähigkeiten. Darauf lässt sich ein mathematisch tragfähiger Rechenweg aufbauen.",
       "source": "Die Livio-Logik, S. 94–95."
     },
     {
@@ -127,7 +127,7 @@
       "correct": [
         3
       ],
-      "feedback": "Die Anzahl bleibt beim Umsortieren gleich, solange nichts hinzugefügt oder entfernt wird. Dieses Verständnis unterscheidet sich von Zahlwortreihe, Position und Operatoraspekt.",
+      "feedback": "Die Anzahl bleibt beim Umsortieren gleich, solange nichts hinzukommt oder weggenommen wird. Dieses Verständnis unterscheidet sich vom Aufsagen der Zahlwortreihe, der Angabe einer Position und dem Operatoraspekt.",
       "source": "Mengen- und Zahlbegriff, S. 95."
     },
     {
@@ -145,7 +145,7 @@
         2,
         3
       ],
-      "feedback": "Zahlen bezeichnen unter anderem Mengen, Positionen, Maße oder Kennzeichnungen. Die Buslinie verwendet die Zahl als Code, nicht als Mengen- oder Maßangabe.",
+      "feedback": "Zahlen übernehmen verschiedene Aufgaben. Sie geben zum Beispiel Mengen, Positionen oder Maße an. Die Nummer der Buslinie ist hingegen eine Kennzeichnung, also eine Codezahl.",
       "source": "Zahl ist nicht gleich Zahl, S. 95–96."
     },
     {
@@ -161,7 +161,7 @@
       "correct": [
         1
       ],
-      "feedback": "Das ANS unterstützt die ungefähre Mengenerfassung. Exaktes Zählen, symbolische Zuordnung und Abruf von Rechenfakten sind davon zu unterscheidende Prozesse.",
+      "feedback": "Mit dem ANS schätzen wir Mengen ungefähr ein, ohne genau zu zählen. Das unterscheidet sich vom exakten Zählen, dem Erkennen von Zahlzeichen und dem Abruf gelernter Rechenfakten.",
       "source": "Deep Dive: Was sagt die Neurowissenschaft?, S. 97."
     },
     {
@@ -178,7 +178,7 @@
         2,
         3
       ],
-      "feedback": "Im Buch werden der IPS mit Mengen und Zahlgrößen sowie frontale Bereiche mit Planung und Kontrolle verbunden. Das visuell-räumliche Arbeitsgedächtnis hält und verarbeitet räumlich-visuelle Informationen vorübergehend; es ist vom langfristigen Abruf von Rechenfakten zu unterscheiden. Die Forschungsbefunde sind Gruppenbefunde, keine individuellen Diagnosekriterien.",
+      "feedback": "Der intraparietale Sulcus ist an der Verarbeitung von Mengen und Zahlgrößen beteiligt. Frontale Hirnbereiche unterstützen Planung und Kontrolle. Das visuell-räumliche Arbeitsgedächtnis hält räumliche und visuelle Informationen kurzzeitig verfügbar. Diese Forschung beschreibt Unterschiede zwischen Gruppen. Sie liefert keine Diagnose für ein einzelnes Kind.",
       "source": "Deep Dive: Was sagt die Neurowissenschaft?, S. 97–98."
     },
     {
@@ -189,14 +189,14 @@
         "Wie stellt das Kind die Situation mit einer Skizze, Mengen oder einer Rechnung dar?",
         "Beherrscht es die gewählte Rechenoperation auch bei reinen Rechenaufgaben?",
         "Wie versteht es die sprachlichen Beziehungen und wichtigen Angaben im Text?",
-        "Wie sicher beherrscht es die Zahlwortreihe als Maß für sein Verständnis der Sachaufgabe?"
+        "Wie sicher beherrscht es die Zahlwortreihe? Daraus lässt sich sein Verständnis der Sachaufgabe ableiten."
       ],
       "correct": [
         0,
         1,
         2
       ],
-      "feedback": "Sachaufgaben verbinden sprachliche Analyse und mathematische Übersetzung. Die Untersuchung einzelner Schritte hilft, zwischen Textverständnis, Wahl der Operation und Ausführung zu unterscheiden.",
+      "feedback": "Eine Sachaufgabe verlangt mehr als Rechnen. Das Kind muss den Text verstehen und daraus eine passende Rechnung entwickeln. Wenn wir die einzelnen Schritte betrachten, können wir besser erkennen, wo es Hilfe braucht.",
       "source": "Sachaufgaben – eine doppelte Herausforderung, S. 96."
     },
     {
@@ -213,7 +213,7 @@
         0,
         1
       ],
-      "feedback": "Das Buch erläutert den Zusammenhang zwischen seelischer Gesundheit und Teilhabe. Die Lernleistung allein bildet beides nicht ab. Diese Frage prüft das Verständnis des Buchabschnitts, nicht die rechtliche Entscheidung über einen konkreten Antrag.",
+      "feedback": "Bei der im Buch beschriebenen Eingliederungshilfe geht es um die seelische Gesundheit und die gesellschaftliche Teilhabe. Die Rechenleistung allein sagt darüber zu wenig aus. Die Frage prüft das Verständnis des Buchabschnitts, nicht die rechtliche Entscheidung über einen konkreten Antrag.",
       "source": "Deep Dive – das Jugendamt, S. 80–83; Anhang § 35a SGB VIII, S. 346."
     }
   ],

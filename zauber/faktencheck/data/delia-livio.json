@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "bfaf5269406c40fdb12a4dfa43baad82f3ca93d7a7d178eb5ac9b60c3cdbba51",
+  "questionVersion": "b2783d352ee865e7522542daaed45553f84f80043af7424469652357fcb05202",
   "questions": [
     {
       "title": "Zwei verschiedene Lernbereiche",
@@ -24,7 +24,7 @@
         1,
         2
       ],
-      "feedback": "Die Gemeinsamkeiten bestehen in spezifischen Lernvoraussetzungen, neurobiologischen Zusammenhängen und möglichen emotionalen Folgen. Die betroffenen Lernprozesse und passenden Förderziele unterscheiden sich.",
+      "feedback": "Bei beiden Kindern spielen spezifische Lernvoraussetzungen und mögliche seelische Folgen eine Rolle. Das sagt nichts über ihre allgemeine Intelligenz aus. Welche Fähigkeiten beim Schreiben oder Rechnen gefördert werden, richtet sich nach dem jeweiligen Kind.",
       "source": "Gemeinsamkeiten, S. 106–107."
     },
     {
@@ -42,7 +42,7 @@
         1,
         2
       ],
-      "feedback": "Das Buch unterscheidet phonologische und schriftsprachbezogene Prozesse von numerischer Verarbeitung und Mengenverständnis. Diese Schwerpunkte dienen der Orientierung, nicht einer ausschließlichen Zuordnung aller Funktionen.",
+      "feedback": "Im Vergleich geht es um Prozesse der Schriftsprachentwicklung und der Zahlenverarbeitung. Die beschriebenen Schwerpunkte geben uns Orientierung. Sie bedeuten nicht, dass einzelne Fähigkeiten für den jeweils anderen Lernbereich unwichtig sind.",
       "source": "Vergleichstabelle, S. 108."
     },
     {
@@ -59,7 +59,7 @@
         1,
         3
       ],
-      "feedback": "Bei einem Alltagsgegenstand bleibt die Bedeutung bei veränderter Orientierung häufig erhalten. Bei Schriftzeichen unterscheidet die Orientierung unter Umständen die Zeichenidentität. Raumlage kann sowohl für Schrift als auch für Mathematik bedeutsam sein.",
+      "feedback": "Eine Tasse bleibt meist eine Tasse, auch wenn sie andersherum steht. Bei p und q kann sich dagegen die Bedeutung des Schriftzeichens ändern. Die Raumlage kann deshalb beim Schreiben und beim Rechnen eine wichtige Rolle spielen.",
       "source": "Unterschiede, S. 107–108.",
       "anchor": "../../assets/zauber/faktencheck-preview/tasse.webp"
     },
@@ -78,7 +78,7 @@
         1,
         3
       ],
-      "feedback": "Die Tabelle gibt einen vereinfachten Forschungsüberblick. Die genannten Hirnbereiche arbeiten in Netzwerken; sie sind nicht exklusiv einer Lernstörung zugeordnet. Gruppenbefunde begründen keine Diagnose bei einem einzelnen Kind.",
+      "feedback": "Die Tabelle vereinfacht den Forschungsstand. Die Hirnbereiche arbeiten als Teil von Netzwerken zusammen. Sie gehören nicht nur zu einer bestimmten Lernstörung. Erkenntnisse über Gruppen ersetzen keine individuelle Diagnostik.",
       "source": "Vergleichstabelle, S. 108; Fachliche Learnings, S. 112."
     },
     {
@@ -94,7 +94,7 @@
       "correct": [
         0
       ],
-      "feedback": "Die im Buch dargestellte Forschung beschreibt zahlreiche kleine Einflüsse, nicht einen einzelnen Defekt. Die Befunde sind populationsbezogen und keine ausreichenden individuellen Diagnosetests.",
+      "feedback": "Viele kleine genetische Einflüsse tragen zur Erklärung bei. Das bedeutet nicht, dass ein einzelnes Gen für Legasthenie oder Dyskalkulie verantwortlich ist. Die Forschungsergebnisse lassen sich nicht als Diagnosetest für einzelne Kinder verwenden.",
       "source": "Deep Dive: Genetik, S. 109–110."
     },
     {
@@ -111,7 +111,7 @@
         0,
         3
       ],
-      "feedback": "Genetische Überschneidungen sind statistische Zusammenhänge und erklären nicht im Einzelfall, welche weiteren Schwierigkeiten vorliegen. Das Buch hebt die Notwendigkeit eines umfassenderen diagnostischen Blicks hervor.",
+      "feedback": "Genetische Überschneidungen zeigen statistische Zusammenhänge. Sie verraten nicht, welche weiteren Schwierigkeiten ein bestimmtes Kind hat. Dafür brauchen wir einen umfassenden Blick auf seine Entwicklung und seine Lernvoraussetzungen.",
       "source": "Deep Dive: Genetik, S. 109–110; Fachliche Learnings, S. 111–112."
     },
     {
@@ -128,7 +128,7 @@
         1,
         2
       ],
-      "feedback": "Gemeinsame Prinzipien wie Sicherheit und Struktur ergänzen spezifische Förderung. Bei Schriftsprachproblemen und Rechenproblemen sind die jeweiligen Lernvoraussetzungen fachlich zu unterscheiden.",
+      "feedback": "Ein sicherer Rahmen und überschaubare Aufgaben können beiden Kindern helfen. Doch ein Kind mit Schriftsprachproblemen braucht andere fachliche Übungen als ein Kind mit Schwierigkeiten im Zahlverständnis.",
       "source": "Fachliche Learnings, S. 111–112; Delia, S. 72; Livio, S. 99; Raul, S. 135."
     },
     {
@@ -146,7 +146,7 @@
         2,
         3
       ],
-      "feedback": "Die Buchfälle schärfen den Blick, sie liefern keine Schablonen. Individuelle Beobachtung, passende Abklärung und eine überprüfbare Förderung verbinden die gewonnenen Erkenntnisse mit dem eigenen Alltag.",
+      "feedback": "Die Buchfälle helfen, genauer hinzuschauen. Sie liefern keine Schablone für ein anderes Kind. Beobachtung, passende Diagnostik und eine überprüfbare Förderung verbinden das Wissen aus dem Buch mit Ihrem eigenen Alltag.",
       "source": "Vergleich und Kurzfazit, S. 106–113."
     }
   ],
