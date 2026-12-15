@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "2b3023c4c49749ee802aa1211fe544479bfa0679d5b4eaebac9a639a1b89d289",
+  "questionVersion": "1b31626244a40158f8eb1dd2761e7926d1e75b65a3de3c187f672a045198dd78",
   "questions": [
     {
       "title": "Was beide verbindet",
@@ -134,12 +134,12 @@
     {
       "title": "Zwei Wege, Potenzial zu entfalten",
       "prompt": "Denken Sie an ein Kind, das Sie beim Lernen erlebt haben. Vielleicht erinnert es Sie an Anna, an Raul oder an beide. Ihre persönliche Erinnerung bleibt bei Ihnen.",
-      "question": "Welche Fragen helfen Ihnen, die passende Unterstützung für dieses Kind zu finden?",
+      "question": "Wie können Sie herausfinden, welche Unterstützung zu diesem Kind passt?",
       "options": [
-        "Wie können wir seine eigenen Ziele und die beobachteten Fortschritte gemeinsam überprüfen?",
-        "Wann kann es seine Fähigkeiten nutzen? Was verändert sich durch konkrete Hilfen?",
-        "Was spricht für vorhandene Fähigkeiten, und welche Lernwerkzeuge fehlen noch?",
-        "Welche Geschichte im Buch erklärt anhand des äußeren Verhaltens die Schwierigkeiten dieses Kindes?"
+        "Ich vereinbare mit dem Kind eigene Ziele und überprüfe gemeinsam mit ihm seine Fortschritte.",
+        "Ich beobachte, unter welchen Bedingungen es seine Fähigkeiten nutzt und wie sich konkrete Hilfen auswirken.",
+        "Ich unterscheide zwischen vorhandenen Fähigkeiten und Lernwerkzeugen, die das Kind noch entwickeln muss.",
+        "Ich erkläre die Schwierigkeiten anhand der Geschichte des Buchkindes mit dem ähnlichsten Verhalten."
       ],
       "correct": [
         0,

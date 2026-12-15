@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "268b961a7f91860131ba61e15643d07ae0e1a9333b8f2371fcc77c944f94d818",
+  "questionVersion": "a6ef158d5a7c70f092b4b8fbcedd1c7621327020981e1f49b713587112f3e5b9",
   "questions": [
     {
       "title": "Was erzählt uns eine wechselnde Schreibweise?",
@@ -218,12 +218,12 @@
     {
       "title": "Was kostet eine Förderstunde eigentlich?",
       "prompt": "Zwei lerntherapeutische Praxen bieten eine vergleichbare Monatspauschale an. Sind die Angebote deshalb auch vergleichbar?",
-      "question": "Was sollten Familien für einen fairen Vergleich noch wissen?",
+      "question": "Welche Angaben brauchen Familien, um die Angebote fair zu vergleichen?",
       "options": [
-        "Wie werden Ferien und ausgefallene Stunden geregelt?",
-        "Welche zusätzlichen Leistungen sind im Preis enthalten?",
-        "Wie lange läuft der Vertrag?",
-        "Wie viel Förderzeit ist vereinbart?"
+        "Die Regelungen für Ferien und ausgefallene Stunden sind wichtig.",
+        "Die im Preis enthaltenen Zusatzleistungen sind wichtig.",
+        "Die vereinbarte Vertragslaufzeit ist wichtig.",
+        "Die vereinbarte Förderzeit ist wichtig."
       ],
       "correct": [
         0,

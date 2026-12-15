@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "9f19f65676e907456530f6dc08ade906f4b99e25e1757c7ae7a6cf06f6f7da33",
+  "questionVersion": "a090cb562147f740d6383d7396fa208c5f5c2b47720cf44ee1ce00ac14698eef",
   "questions": [
     {
       "title": "Ein gemeinsamer Anfang",
@@ -46,12 +46,12 @@
     {
       "title": "Zahlen benennen und Zahlen verstehen",
       "prompt": "Ein Kind sagt die Zahlwortreihe flüssig auf und schreibt Ziffern sicher. Es hält eine groß gedruckte 3 für größer als eine klein gedruckte 9. Einfache Mengenoperationen zählt es einzeln ab.",
-      "question": "Was sollte genauer untersucht werden?",
+      "question": "Welche Fähigkeiten sind aufgrund dieser Beobachtung besonders wichtig für die weitere Diagnostik?",
       "options": [
-        "Versteht das Kind Mengenbeziehungen und Mengenoperationen?",
-        "Versteht es die Größe einer Zahl unabhängig davon, wie groß die Ziffer gedruckt ist?",
-        "Wie gut hat es die Zahlwortreihe und das Schreiben von Ziffern automatisiert?",
-        "Versteht es, für welche Menge eine Ziffer steht, oder kennt es nur ihren Namen?"
+        "Die Fachkraft prüft, ob das Kind Mengen vergleichen und verändern kann.",
+        "Die Fachkraft untersucht, ob das Kind Zahlgrößen unabhängig von der Druckgröße der Ziffer versteht.",
+        "Die Fachkraft konzentriert sich auf das flüssige Aufsagen der Zahlwortreihe und das sichere Schreiben von Ziffern.",
+        "Die Fachkraft prüft, ob das Kind versteht, welche Menge eine Ziffer bezeichnet."
       ],
       "correct": [
         0,
@@ -184,12 +184,12 @@
     {
       "title": "Wenn eine Rechnung im Text versteckt ist",
       "prompt": "Ein Kind löst eine isolierte Subtraktionsaufgabe sicher. Bei einer Sachaufgabe mit derselben mathematischen Struktur wählt es eine andere Operation.",
-      "question": "Was sollte die Fachkraft beobachten, um die Schwierigkeit besser zu verstehen?",
+      "question": "Was hilft der Fachkraft, die Schwierigkeiten bei Sachaufgaben besser zu verstehen?",
       "options": [
-        "Wie stellt das Kind die Situation mit einer Skizze, Mengen oder einer Rechnung dar?",
-        "Beherrscht es die gewählte Rechenoperation auch bei reinen Rechenaufgaben?",
-        "Wie versteht es die sprachlichen Beziehungen und wichtigen Angaben im Text?",
-        "Wie sicher beherrscht es die Zahlwortreihe? Daraus lässt sich sein Verständnis der Sachaufgabe ableiten."
+        "Sie beobachtet, wie das Kind die Situation mit einer Skizze, Mengen oder einer Rechnung darstellt.",
+        "Sie prüft, ob das Kind die gewählte Rechenoperation bei reinen Rechenaufgaben beherrscht.",
+        "Sie untersucht, wie das Kind sprachliche Beziehungen und wichtige Angaben im Text versteht.",
+        "Sie überprüft die Zahlwortreihe und leitet daraus das Verständnis der Sachaufgabe ab."
       ],
       "correct": [
         0,
@@ -202,12 +202,12 @@
     {
       "title": "Vom Rechnen zur Teilhabe",
       "prompt": "Ein Kind entwickelt im Zusammenhang mit seinen Rechenschwierigkeiten starke Schulangst. Es zieht sich im Schulalltag immer mehr zurück. Die Familie fragt nach der im Buch beschriebenen Eingliederungshilfe.",
-      "question": "Was ist dort neben der Rechenleistung für die Betrachtung des Einzelfalls wichtig?",
+      "question": "Welche Informationen sind bei der im Buch beschriebenen Eingliederungshilfe neben der Rechenleistung wichtig?",
       "options": [
-        "Wie wirkt sich die seelische Beeinträchtigung auf die aktuelle oder zu erwartende gesellschaftliche Teilhabe aus?",
-        "Wie lange besteht die seelische Beeinträchtigung, und wie wird sie fachlich eingeschätzt?",
-        "Wie hoch ist der Prozentrang als standardisiertes Maß der gesellschaftlichen Teilhabe?",
-        "Welche Diagnose der Lernstörung gibt Auskunft über die Dauer der seelischen Beeinträchtigung?"
+        "Die Auswirkungen der seelischen Beeinträchtigung auf die aktuelle oder zu erwartende gesellschaftliche Teilhabe werden berücksichtigt.",
+        "Die Dauer und die fachliche Einschätzung der seelischen Beeinträchtigung werden berücksichtigt.",
+        "Der Prozentrang im Rechentest wird als Maß für die gesellschaftliche Teilhabe verwendet.",
+        "Die Diagnose der Lernstörung gibt Auskunft über die Dauer der seelischen Beeinträchtigung."
       ],
       "correct": [
         0,

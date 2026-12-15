@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "16ea65e9b1f2e280e18e7cde12a885df6b32effcf2a810281412d392fc1547e3",
+  "questionVersion": "a936f034787d0d170a55685111ec2c90f1c8706bd1b343a06fdfc2ceb1724cd8",
   "questions": [
     {
       "title": "Eine Zahl und ihre Geschichte",
@@ -95,8 +95,7 @@
         2
       ],
       "feedback": "In der Hausmetapher stehen Selbstbewusstsein und Selbstwert für die Fassade. Die Ich-Identität ist das Tragwerk. Das Selbstkonzept beschreibt, was wir über uns wissen. Ein sichereres Auftreten ist ein Fortschritt. Es verrät aber noch nicht, wie das Kind seinen eigenen Wert erlebt.",
-      "source": "Hausmetapher, S. 278; Gleichheit und Kontinuität, S. 275–276.",
-      "anchor": "../../assets/zauber/faktencheck-preview/eva-haus.webp"
+      "source": "Hausmetapher, S. 278; Gleichheit und Kontinuität, S. 275–276."
     },
     {
       "title": "Der eigene Werkplatz",
@@ -152,19 +151,19 @@
     {
       "title": "Wer bestimmt den nächsten Schritt?",
       "prompt": "Eine junge Frau möchte beruflich selbstständiger werden. Ihre Eltern wünschen sich vor allem Sicherheit für sie. Sie hat fachliche Schwierigkeiten, braucht Hilfe bei der Planung und hat belastende Beziehungserfahrungen gemacht.",
-      "question": "Welche Fragen gehören in die gemeinsame Förderplanung?",
+      "question": "Was gehört zu einer Förderplanung, die die junge Frau ernst nimmt?",
       "options": [
-        "Welche belastenden Erfahrungen und Bedürfnisse nach Sicherheit sollten therapeutisch abgeklärt werden?",
-        "Welcher IQ-Wert bestimmt, wie viele Entscheidungen sie selbst treffen darf?",
-        "Wo braucht sie Lerntherapie oder Lerncoaching, um ihre Ziele im Alltag zu erreichen?",
-        "Welche beruflichen und persönlichen Ziele hat sie selbst?"
+        "Belastende Erfahrungen und ihr Bedürfnis nach Sicherheit werden mit einer psychotherapeutischen Fachperson geklärt.",
+        "Der IQ-Wert bestimmt, welche Entscheidungen die junge Frau selbst treffen darf.",
+        "Lerntherapie und Lerncoaching werden dort eingesetzt, wo sie die junge Frau bei ihren eigenen Zielen unterstützen.",
+        "Die persönlichen und beruflichen Wünsche der jungen Frau sind Ausgangspunkt der gemeinsamen Planung."
       ],
       "correct": [
         0,
         2,
         3
       ],
-      "feedback": "Lerntherapie, Lerncoaching und Psychotherapie haben unterschiedliche Aufgaben. Sie können sich ergänzen. Im Mittelpunkt stehen die Ziele der jungen Frau. Ein IQ-Befund entscheidet nicht über ihre persönlichen Entscheidungsrechte.",
+      "feedback": "Die junge Frau bestimmt mit, wohin ihr Weg führen soll. Lerntherapie und Lerncoaching können sie bei fachlichen und organisatorischen Schwierigkeiten unterstützen. Belastende Beziehungserfahrungen gehören bei entsprechendem Bedarf in die psychotherapeutische Abklärung. Ein IQ-Wert entscheidet nicht darüber, welche persönlichen Entscheidungen sie treffen darf.",
       "source": "Evas erster Termin, S. 261; Fachliche Learnings und Kurzfazit, S. 288–289."
     },
     {
@@ -204,19 +203,19 @@
     },
     {
       "title": "Ein Blick in die eigenen Spiegel",
-      "prompt": "Denken Sie an ein Kind oder an sich selbst in einer früheren Lernphase. Vielleicht erinnern Sie sich an eine Zuschreibung, die lange nachgewirkt hat. Diese Erinnerung bleibt bei Ihnen.",
-      "question": "Welche Fragen helfen, den Blick auf die Person heute zu erweitern?",
+      "prompt": "Denken Sie an einen Menschen, der lange geglaubt hat, er sei nicht klug genug oder könne etwas grundsätzlich nicht. Solche Überzeugungen können aus wiederholten Zuschreibungen entstehen.",
+      "question": "Wie können Sie einem Menschen helfen, sich von einer alten Zuschreibung zu lösen?",
       "options": [
-        "Welche neue positive Eigenschaft soll die bisherige Zuschreibung ersetzen?",
-        "Welche einzelne Erinnerung ist der Ursprung des heutigen Selbstbildes?",
-        "Welche Erfahrungen sprechen für die bisherige Einschätzung? Wo gibt es Ausnahmen?",
-        "Was kann die Person heute ausprobieren, ohne ihren eigenen Wert vom Ergebnis abhängig zu machen?"
+        "Ich ersetze die bisherige Zuschreibung durch eine neue, möglichst positive Eigenschaft.",
+        "Ich suche nach einer einzelnen Erinnerung und lege sie als Ursprung des heutigen Selbstbildes fest.",
+        "Ich betrachte gemeinsam mit der Person die Erfahrungen, auf denen ihr Selbstbild beruht, und suche auch nach Ausnahmen.",
+        "Ich ermögliche ihr neue Erfahrungen, bei denen ihr Wert als Mensch nicht vom Gelingen einer Aufgabe abhängt."
       ],
       "correct": [
         2,
         3
       ],
-      "feedback": "Ein neuer Blick entsteht nicht einfach durch ein neues positives Etikett. Wir können bisherige Überzeugungen hinterfragen, Ausnahmen wahrnehmen und neue Erfahrungen ermöglichen. Der Wert eines Menschen hängt nicht davon ab, ob ihm etwas gelingt.",
+      "feedback": "Eine negative Zuschreibung durch eine positive zu ersetzen reicht nicht aus. Auch die Suche nach einer einzigen Ursache hilft hier nicht weiter. Wichtig ist, bisherige Überzeugungen gemeinsam zu hinterfragen, Ausnahmen wahrzunehmen und neue Erfahrungen zu ermöglichen. Ein Mensch ist wertvoll, auch wenn ihm etwas nicht gelingt.",
       "source": "Selbstvergebung, S. 269; Introjekte und Neuroplastizität, S. 274–277; Kurzfazit, S. 289."
     }
   ],

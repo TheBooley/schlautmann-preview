@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "b2783d352ee865e7522542daaed45553f84f80043af7424469652357fcb05202",
+  "questionVersion": "788d14dad963a86254f74af34915b230b1ca540b1ea2f3864d95226f5e43f804",
   "questions": [
     {
       "title": "Zwei verschiedene Lernbereiche",
@@ -134,12 +134,12 @@
     {
       "title": "Ein Kind aus Ihrem Alltag",
       "prompt": "Vielleicht denken Sie gerade an ein Kind mit Lese-, Schreib- oder Rechenschwierigkeiten. In einer Situation wirkt es unsicher, in einer anderen zeigt es erstaunliche Fähigkeiten. Ihre Erinnerung bleibt bei Ihnen.",
-      "question": "Welche Fragen helfen Ihnen, dieses Kind genauer zu verstehen?",
+      "question": "Was hilft Ihnen, dieses Kind genauer zu verstehen?",
       "options": [
-        "Welches typische Teilleistungsprofil lässt sich aus dem ersten Eindruck ableiten?",
-        "Welche konkreten Lernaufgaben gelingen ihm? Wann treten Schwierigkeiten auf?",
-        "Was weiß ich noch nicht über seine Lernvoraussetzungen, Denkwege und Belastung?",
-        "Welche bisherigen Hilfen verändern seine Leistung oder sein Erleben? Was sollte ich deshalb genauer anschauen?"
+        "Ich leite aus meinem ersten Eindruck ein typisches Teilleistungsprofil ab.",
+        "Ich beobachte, welche Lernaufgaben dem Kind gelingen und wann Schwierigkeiten auftreten.",
+        "Ich kläre, welche Informationen über seine Lernvoraussetzungen, Denkwege und Belastung noch fehlen.",
+        "Ich schaue mir an, welche bisherigen Hilfen seine Leistung oder sein Erleben verändern."
       ],
       "correct": [
         1,

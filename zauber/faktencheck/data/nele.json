@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "5f5cdeb845c6de2ffc130d8f77889fed64f93c7a9a1c9aa408c456ffd38944e1",
+  "questionVersion": "6ed724e859c2ede3bcec6d83fc08a42eacba5f5ac66fb6960aca45d645732d47",
   "questions": [
     {
       "title": "Wenn die Hilfe selbst zur Hürde wird",
@@ -118,10 +118,10 @@
       "prompt": "Zwei Kinder erleben eine vergleichbare Belastung. Eines findet mit Unterstützung rasch wieder in seinen Alltag, das andere reagiert über längere Zeit angespannt und zieht sich zurück.",
       "question": "Was hilft, die unterschiedlichen Reaktionen der Kinder zu verstehen?",
       "options": [
-        "Welche Möglichkeiten hatten die Kinder, mit der Belastung umzugehen? Welche Unterstützung hatten sie vor und nach dem Ereignis?",
-        "Wie stark war die Belastung, und welche Bedeutung hatte das Erlebte für das jeweilige Kind?",
-        "Wie stark war die von außen beobachtbare Belastung? Sie dient als gemeinsames Maß für den Hilfebedarf beider Kinder.",
-        "Welche früheren Erfahrungen und wiederkehrenden Belastungen spielen im Umfeld eine Rolle?"
+        "Die Möglichkeiten der Kinder, mit der Belastung umzugehen, und ihre Unterstützung vor und nach dem Ereignis spielen eine Rolle.",
+        "Die Stärke der Belastung und die persönliche Bedeutung des Erlebten spielen eine Rolle.",
+        "Die von außen beobachtbare Stärke der Belastung dient als gemeinsames Maß für den Hilfebedarf beider Kinder.",
+        "Frühere Erfahrungen und wiederkehrende Belastungen im Umfeld spielen eine Rolle."
       ],
       "correct": [
         0,
@@ -205,10 +205,10 @@
       "prompt": "Ein Kind sucht bei Anspannung sehr viel Nähe. Sobald es ruhiger wird, ziehen sich die Erwachsenen wieder ihren Aufgaben zu. Das Kind erlebt Trennung als bedrohlich.",
       "question": "Wie lassen sich verlässliche Nähe und mehr Eigenständigkeit miteinander verbinden?",
       "options": [
-        "Welche kleinen Schritte in Richtung Eigenständigkeit traut sich das Kind bei ausreichender Sicherheit zu?",
-        "Wie lässt sich die Zuwendung an Fortschritte bei der Eigenständigkeit knüpfen?",
-        "Welche Belastungen und Beziehungsmuster sollten die beteiligten Fachpersonen gemeinsam erkunden?",
-        "Wie kann das Kind auch dann verlässliche Nähe erleben, wenn es gerade keine Angst hat?"
+        "Das Kind erprobt kleine Schritte in Richtung Eigenständigkeit, die es sich bei ausreichender Sicherheit zutraut.",
+        "Die Erwachsenen knüpfen ihre Zuwendung an Fortschritte bei der Eigenständigkeit.",
+        "Die beteiligten Fachpersonen erkunden gemeinsam die Belastungen und Beziehungsmuster.",
+        "Die Erwachsenen ermöglichen dem Kind verlässliche Nähe auch außerhalb von Angstsituationen."
       ],
       "correct": [
         0,

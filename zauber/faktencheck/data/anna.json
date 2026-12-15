@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "043dae1c2c7f9299d53606407aac045f24760a9140ec6bd02f67fa34932a926b",
+  "questionVersion": "d99642c04e64772a197227c94a542e4b21e7dfdf863a8ff05bece47f57143b61",
   "questions": [
     {
       "title": "Ein Können, das kaum sichtbar wird",
@@ -81,12 +81,12 @@
     {
       "title": "Unser Warum-Tier",
       "prompt": "Ein Kind möchte jede Aufgabe perfekt lösen, um sich sicher zu fühlen.",
-      "question": "Welche Fragen würde unser Warum-Tier stellen?",
+      "question": "Worauf würde unser Warum-Tier bei diesem Kind besonders achten?",
       "options": [
-        "Welche Rückmeldung bestätigt dem Kind, dass es seinen eigenen Leistungsmaßstab erfüllt?",
-        "Welche weiteren Kontrollen helfen ihm, möglichst keine Fehler mehr zu machen?",
-        "Was hilft dem Kind, dort mehr Sicherheit zu gewinnen, wo es sie braucht?",
-        "Welche innere Not erlebt das Kind? Wozu dient ihm sein Verhalten?"
+        "Es sucht nach Rückmeldungen, die dem Kind bestätigen, dass es seinen eigenen Leistungsmaßstab erfüllt.",
+        "Es entwickelt weitere Kontrollen, damit das Kind möglichst fehlerfrei arbeitet.",
+        "Es sucht nach Möglichkeiten, dem Kind auch unabhängig vom perfekten Ergebnis Sicherheit zu geben.",
+        "Es versucht zu verstehen, welche innere Not das Kind erlebt und wozu ihm sein Verhalten dient."
       ],
       "correct": [
         2,

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "61e8f98e1f107815edc80c14d715eb6e089717f9fc20f26c18481e35967dfa3f",
+  "questionVersion": "0678728c90d52b95d5724285c570bb33bfa47ac8661be4088faeb4e7c30206b9",
   "questions": [
     {
       "title": "Feine Fühler und ihre Grenzen",
@@ -82,12 +82,12 @@
     {
       "title": "Zwischen den Stimmungen",
       "prompt": "Ein Elternteil ist psychisch belastet und bemüht sich um eine verlässliche Begleitung seines Kindes. Das Kind beobachtet die Stimmung des Erwachsenen sehr aufmerksam. Eigene Gefühle zu benennen fällt ihm schwer.",
-      "question": "Welche Fragen sind für eine systemische Hilfeplanung wichtig?",
+      "question": "Was sollte bei einer systemischen Hilfeplanung berücksichtigt werden?",
       "options": [
-        "Wie lässt sich aus der Stimmung des Kindes die Ursache seiner Dyskalkulie ableiten?",
-        "Welche Hilfe braucht der Erwachsene, um selbst die Verantwortung für seine Gefühle zu tragen?",
-        "Wie erlebt das Kind seine eigenen Gefühle und die Stimmungen in seinem Umfeld?",
-        "Welche verlässlichen Beziehungen und Möglichkeiten zur Entlastung hat die Familie?"
+        "Aus der Stimmung des Kindes wird die Ursache seiner Dyskalkulie abgeleitet.",
+        "Der Erwachsene erhält bei Bedarf Unterstützung dabei, die Verantwortung für seine eigenen Gefühle zu tragen.",
+        "Die Fachperson erkundet, wie das Kind seine eigenen Gefühle und die Stimmungen in seinem Umfeld erlebt.",
+        "Die Fachperson schaut gemeinsam mit der Familie auf verlässliche Beziehungen und Möglichkeiten zur Entlastung."
       ],
       "correct": [
         1,

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "92f68d1fa34b03985672a2078186051f6869c8224a3f0974bd50772154a93c4a",
+  "questionVersion": "5fbbb7b70d4c9c867ed5e2da1bc412e98d142ff82d7ec1b4e90e8323e7e72471",
   "questions": [
     {
       "title": "Zwei Lernwege, ein Arbeitsblatt",
@@ -285,12 +285,12 @@
     {
       "title": "Ihr Kind im Hinterkopf",
       "prompt": "Denken Sie an ein Kind, dessen Verhalten Sie schon einmal vorschnell erklärt haben. Stellen Sie sich vor, Sie könnten die Situation noch einmal beobachten. Ihre Erinnerung bleibt bei Ihnen und wird nicht bewertet.",
-      "question": "Welche Fragen helfen Ihnen dabei, das Kind mit einem neuen Blick zu betrachten?",
+      "question": "Wie können Sie dieses Kind mit einem neuen Blick betrachten?",
       "options": [
-        "Wann tritt das Verhalten auf? Unter welchen Bedingungen verhält sich das Kind anders?",
-        "Welcher Pfad erklärt das Verhalten, weil es einem Kind aus dem Buch ähnelt?",
-        "Welche Fähigkeiten, Erfahrungen, Wünsche und Rückmeldungen des Kindes ergänzen mein Bild?",
-        "Welche Beobachtung würde meine Vermutung bestätigen oder infrage stellen?"
+        "Ich beobachte, wann das Verhalten auftritt und unter welchen Bedingungen sich das Kind anders verhält.",
+        "Ich ordne das Verhalten dem Pfad zu, der zum ähnlichsten Kind aus dem Buch gehört.",
+        "Ich beziehe die Fähigkeiten, Erfahrungen, Wünsche und Rückmeldungen des Kindes in meine Einschätzung ein.",
+        "Ich suche gezielt nach Beobachtungen, die meine bisherige Vermutung bestätigen oder infrage stellen."
       ],
       "correct": [
         0,

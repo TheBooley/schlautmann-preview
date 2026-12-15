@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "1ee6d94d66a725588ad23dec65fea8261f86a4b15454fc7201a042f70bd96c65",
+  "questionVersion": "591c82cb48cc100b02f61fc45a94cc95c2b661c270aa235bf3df7ce9941ad22e",
   "questions": [
     {
       "title": "Der Blick in den Rucksack",
       "prompt": "Raul möchte lernen, findet aber keinen Anfang. Er verliert den Überblick über seine Unterlagen. Viele Inhalte versteht er, wenn man sie ihm erklärt.",
-      "question": "Welche Fragen helfen, seinen Bedarf besser zu verstehen?",
+      "question": "Was sollte die Fachkraft genauer betrachten, um Rauls Hilfebedarf zu verstehen?",
       "options": [
-        "Wie gut kann Raul sein Wissen nutzen, wenn er unter zeitlichem oder emotionalem Druck steht?",
-        "Wie gelingt es ihm, aus einer Erklärung einen eigenen Lernschritt zu entwickeln?",
-        "Welche Hilfe braucht er beim Anfangen, Ordnen und Behalten von Informationen?",
-        "Welche Anreize verbessern seine Mitarbeit, wenn die Fachkraft ihm die Lernorganisation abnimmt?"
+        "Sie beobachtet, wie gut Raul sein Wissen unter zeitlichem oder emotionalem Druck nutzen kann.",
+        "Sie untersucht, wie Raul aus einer Erklärung einen eigenen Lernschritt entwickelt.",
+        "Sie klärt, welche Hilfe Raul beim Anfangen, Ordnen und Behalten von Informationen braucht.",
+        "Sie sucht nach Anreizen für mehr Mitarbeit, während sie ihm die Lernorganisation abnimmt."
       ],
       "correct": [
         0,
