@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "b6eb60257ae71195d9419407f3f0a52d9b1931f1d435e9f8b3125917d4bc822a",
+  "questionVersion": "65acd31aca7f5569f808a0cc0ee9d59bf1a4b5b728e910aac7efdb87a4ec1784",
   "questions": [
     {
       "title": "Der Blick in den Rucksack",
-      "prompt": "Raul möchte lernen, findet aber keinen Anfang und verliert den Überblick über seine Unterlagen. Er versteht viele Inhalte, wenn sie ihm erklärt werden.",
-      "question": "Welche Fragen wären geeignet, seinen tatsächlichen Unterstützungsbedarf genauer einzuordnen?",
+      "prompt": "Raul möchte lernen, findet aber keinen Anfang. Er verliert den Überblick über seine Unterlagen. Viele Inhalte versteht er, wenn man sie ihm erklärt.",
+      "question": "Welche Fragen helfen, seinen Bedarf besser zu verstehen?",
       "options": [
-        "Wie verändert sich sein Zugang zu Wissen bei zeitlichem oder emotionalem Druck?",
-        "Wie gelingt es ihm, aus einer Erklärung einen eigenständig nutzbaren Lernschritt zu entwickeln?",
-        "Welche Hilfen braucht er beim Beginnen, Ordnen und Behalten von Informationen?",
-        "Welche äußeren Anreize erhöhen seine Mitarbeit, wenn die Fachkraft ihm die Lernorganisation abnimmt?"
+        "Wie gut kann Raul sein Wissen nutzen, wenn er unter zeitlichem oder emotionalem Druck steht?",
+        "Wie gelingt es ihm, aus einer Erklärung einen eigenen Lernschritt zu entwickeln?",
+        "Welche Hilfe braucht er beim Anfangen, Ordnen und Behalten von Informationen?",
+        "Welche Anreize verbessern seine Mitarbeit, wenn die Fachkraft ihm die Lernorganisation abnimmt?"
       ],
       "correct": [
         0,
@@ -31,12 +31,12 @@
     {
       "title": "Fünf Aufgaben in der Chefetage",
       "prompt": "Ein Kind soll eine neue Aufgabe angehen und seinen Lösungsweg bei Bedarf verändern.",
-      "question": "Welche Zuordnungen exekutiver Funktionen sind zutreffend?",
+      "question": "Welche Aufgaben gehören zu den genannten exekutiven Funktionen?",
       "options": [
-        "Kognitive Flexibilität – zwischen Lösungswegen wechseln.",
-        "Arbeitsgedächtnis – eine Alternative zum bisherigen Lösungsweg entwickeln.",
-        "Initiierung – einen geeigneten Anfang finden.",
-        "Inhibition – Impulse hemmen und störende Reaktionen zurückhalten."
+        "Kognitive Flexibilität hilft, zwischen Lösungswegen zu wechseln.",
+        "Das Arbeitsgedächtnis entwickelt eine Alternative zum bisherigen Lösungsweg.",
+        "Die Initiierung hilft, einen passenden Anfang zu finden.",
+        "Inhibition hilft, Impulse zu hemmen und störende Reaktionen zurückzuhalten."
       ],
       "correct": [
         0,
@@ -48,13 +48,13 @@
     },
     {
       "title": "Eine Chefetage im Umbau",
-      "prompt": "Ein 13-Jähriger plant in ruhigen Situationen einzelne Arbeitsschritte gut. Unter Zeitdruck verliert er jedoch den Überblick und reagiert impulsiv.",
-      "question": "Welche Schlussfolgerungen passen zum Deep Dive?",
+      "prompt": "Ein 13-Jähriger plant in Ruhe einzelne Arbeitsschritte gut. Unter Zeitdruck verliert er jedoch den Überblick und reagiert impulsiv.",
+      "question": "Was lässt sich anhand des Deep Dives daraus ableiten?",
       "options": [
-        "Die Leistung unter Zeitdruck bildet den Reifungsstand besser ab als die Leistung in Ruhe.",
-        "Die Schwankung ist mit einer Beeinträchtigung exekutiver Funktionen unter Belastung vereinbar.",
+        "Die Leistung unter Zeitdruck zeigt seinen Reifungsstand besser als die Leistung in Ruhe.",
+        "Die Schwankung passt dazu, dass exekutive Funktionen unter Belastung beeinträchtigt sein können.",
         "Die Schwankung spricht für eine Lücke im fachlichen Verständnis.",
-        "Reifungsstand und Belastungssituation sind bei der Einschätzung seiner Selbststeuerung zu berücksichtigen."
+        "Bei der Einschätzung seiner Selbststeuerung sind sein Entwicklungsstand und die Belastung wichtig."
       ],
       "correct": [
         1,
@@ -65,13 +65,13 @@
     },
     {
       "title": "Werkzeuge nach Maß",
-      "prompt": "Raul versteht neue Inhalte in der gemeinsamen Arbeit. Es gelingt ihm jedoch kaum, sie eigenständig zu organisieren und später abzurufen.",
-      "question": "Welche Förderziele entsprechen dem Lerncoaching-Werkzeugkoffer?",
+      "prompt": "Raul versteht neue Inhalte, wenn er gemeinsam mit jemandem daran arbeitet. Er hat aber Mühe, sie selbst zu ordnen und später wieder abzurufen.",
+      "question": "Welche Ziele passen zum Lerncoaching?",
       "options": [
-        "Raul schließt seine fachlichen Lücken anhand eines nach Schulfächern gegliederten Übungsprogramms.",
-        "Die erprobten Werkzeuge werden entsprechend ihrem Nutzen für seinen konkreten Lernprozess ausgewählt.",
-        "Raul lernt, eine von der Fachkraft entwickelte einheitliche Lernorganisation möglichst genau einzuhalten.",
-        "Raul entwickelt eine Methode, Lernstoff eigenständig zu portionieren, zu ordnen und verfügbar zu halten."
+        "Raul schließt seine fachlichen Lücken mit einem Übungsprogramm für die einzelnen Schulfächer.",
+        "Raul erprobt Werkzeuge und wählt mit der Fachkraft diejenigen aus, die ihm beim Lernen helfen.",
+        "Raul lernt, sich möglichst genau an das Lernsystem der Fachkraft zu halten.",
+        "Raul entwickelt eine eigene Methode, um Lernstoff einzuteilen, zu ordnen und später abzurufen."
       ],
       "correct": [
         1,
@@ -83,13 +83,13 @@
     },
     {
       "title": "Wessen Wochenplan ist das?",
-      "prompt": "Ein Jugendlicher hält einen vorgegebenen Wochenplan wenige Tage ein, danach verliert er den Anschluss. In Gesprächen zeigt sich, dass seine konzentrierten Arbeitszeiten von der Planung abweichen.",
-      "question": "Welche Schritte entsprechen Rauls Zeitmanagement?",
+      "prompt": "Ein Jugendlicher hält einen vorgegebenen Wochenplan ein paar Tage ein. Dann verliert er den Anschluss. Seine besten Konzentrationszeiten liegen offenbar zu anderen Zeiten als geplant.",
+      "question": "Was passt zu Rauls Weg beim Zeitmanagement?",
       "options": [
-        "Die ursprünglichen Lernzeiten als konstante äußere Orientierung nutzen und den Tagesrhythmus daran anpassen.",
-        "Das eigene Zeitgefühl und den Tagesrhythmus gemeinsam erkunden.",
-        "Die Zeitplanung auf die verbindlichen Termine ausrichten und die Auswahl der Lernportionen der Fachkraft überlassen.",
-        "Verpflichtungen und Lernportionen so abstimmen, dass der Jugendliche eigene Prioritäten setzen lernt."
+        "Der Jugendliche behält die ursprünglichen Lernzeiten bei und passt seinen Tagesrhythmus daran an.",
+        "Er erkundet gemeinsam mit der Fachkraft sein Zeitgefühl und seinen Tagesrhythmus.",
+        "Die Planung richtet sich nach festen Terminen. Die Fachkraft legt fest, welche Lernportionen wann bearbeitet werden.",
+        "Er stimmt seine Verpflichtungen und Lernportionen aufeinander ab und lernt dabei, selbst Prioritäten zu setzen."
       ],
       "correct": [
         1,
@@ -101,12 +101,12 @@
     {
       "title": "Drei Wege durch den Lernstoff",
       "prompt": "Ein Kind teilt einen Text in Sinnabschnitte, zeichnet zu jedem Abschnitt eine Skizze und ordnet die Informationen in eine zeitliche Abfolge.",
-      "question": "Welche Zuordnungen entsprechen den Lernstrategien des Buches?",
+      "question": "Welche Lernstrategien nutzt das Kind?",
       "options": [
-        "Skizzen anfertigen – Visualisieren.",
-        "Skizzen anfertigen – Elaborieren.",
-        "Sinnabschnitte bilden – Chunking.",
-        "Zeitliche Abfolge herstellen – Strukturieren."
+        "Skizzen anzufertigen gehört zum Visualisieren.",
+        "Skizzen anzufertigen gehört zum Elaborieren.",
+        "Sinnabschnitte zu bilden gehört zum Chunking.",
+        "Informationen zeitlich zu ordnen gehört zum Strukturieren."
       ],
       "correct": [
         0,
@@ -119,12 +119,12 @@
     {
       "title": "Eine Wissensbrücke bauen",
       "prompt": "Ein Kind kennt die Funktionsweise eines Fahrradlichts. Nun soll es verstehen, wie ein einfacher Stromkreis aufgebaut ist.",
-      "question": "Welche Aufgabe setzt besonders gezielt Elaboration ein?",
+      "question": "Welche Aufgabe nutzt besonders gezielt Elaboration?",
       "options": [
-        "Gemeinsam erklären, welche Teile des neuen Stromkreises das Kind von seinem Fahrradlicht kennt und wo sich die Beispiele unterscheiden.",
-        "Den neuen Text in vier kurze Abschnitte gliedern und diese nacheinander lesen.",
-        "Die Fachbegriffe nach Bauteilgruppen auf Lernkarten sortieren.",
-        "Den Stromkreis farbig zeichnen und die Zeichnung beschriften."
+        "Das Kind erklärt, welche Teile es vom Fahrradlicht kennt und wo sich die beiden Stromkreise unterscheiden.",
+        "Das Kind teilt den Text in vier kurze Abschnitte ein und liest sie nacheinander.",
+        "Das Kind sortiert die Fachbegriffe nach Bauteilgruppen auf Lernkarten.",
+        "Das Kind zeichnet den Stromkreis farbig und beschriftet die Zeichnung."
       ],
       "correct": [
         0
@@ -135,12 +135,12 @@
     {
       "title": "Mehrere Wege zum Erinnern",
       "prompt": "Raul nutzt Schritte im Raum, Sprache und Rhythmus, um Lerninhalte zu erfassen. Anschließend ergänzt er bildhafte Darstellungen.",
-      "question": "Welche Aussagen treffen das Konzept der Mehrkanalcodierung im Buch?",
+      "question": "Was bedeutet Mehrkanalcodierung im Buch?",
       "options": [
-        "Die Beteiligung mehrerer passender Verarbeitungswege bietet verschiedene Anknüpfungspunkte für den späteren Abruf.",
-        "Verschiedene Wahrnehmungs- und Verarbeitungswege werden sinnvoll mit demselben Lerninhalt verknüpft.",
-        "Die Aufteilung eines längeren Textes in mehrere Sinnabschnitte ist ein Beispiel für Mehrkanalcodierung.",
-        "Mehrkanalcodierung bezeichnet die Auswahl des Wahrnehmungskanals, der einem individuellen Lerntyp am besten entspricht."
+        "Mehrere passende Zugänge bieten verschiedene Anknüpfungspunkte, um sich später zu erinnern.",
+        "Verschiedene Wahrnehmungs- und Verarbeitungswege werden mit demselben Lerninhalt verbunden.",
+        "Einen langen Text in Sinnabschnitte einzuteilen ist ein Beispiel für Mehrkanalcodierung.",
+        "Bei der Mehrkanalcodierung wird der Wahrnehmungskanal ausgewählt, der am besten zum individuellen Lerntyp passt."
       ],
       "correct": [
         0,
@@ -152,12 +152,12 @@
     {
       "title": "Wer arbeitet im Studio?",
       "prompt": "In der Live-Sendungs-Metapher haben Einlasskontrolle, Lichtregie, Regie, Sendezeit und Bildqualität unterschiedliche Aufgaben.",
-      "question": "Welche Zuordnungen sind korrekt?",
+      "question": "Welche Aufgaben gehören in der Metapher zu den einzelnen Bereichen des Studios?",
       "options": [
-        "Regie – Dauer der aufrechterhaltenen Aufmerksamkeit.",
-        "Bildqualität – Intensität und Qualität des Fokus.",
-        "Lichtregie – Aufmerksamkeitsnetzwerke.",
-        "Einlasskontrolle – Wahrnehmung und Reizfilterung."
+        "Die Regie steht für die Dauer der Aufmerksamkeit.",
+        "Die Bildqualität steht für die Intensität und Qualität des Fokus.",
+        "Die Lichtregie steht für die Aufmerksamkeitsnetzwerke.",
+        "Die Einlasskontrolle steht für Wahrnehmung und Reizfilterung."
       ],
       "correct": [
         1,
@@ -170,12 +170,12 @@
     {
       "title": "Das richtige Licht einstellen",
       "prompt": "Ein Kind ist wach, richtet seinen Blick auf die Aufgabe, lässt sich aber durch jedes Geräusch von der Bearbeitung abbringen.",
-      "question": "Welcher Regler der Lichtregie steht in diesem Beispiel besonders im Vordergrund?",
+      "question": "Welcher Regler der Lichtregie ist hier besonders gefragt?",
       "options": [
-        "Executive Attention – den Fokus trotz konkurrierender Reize aufrechterhalten.",
-        "Aufmerksamkeitsspanne – die verfügbare Dauer der Konzentration einschätzen.",
-        "Alerting – die Grundwachheit aufbauen.",
-        "Orienting – den Fokus erstmals auf einen relevanten Reiz richten."
+        "Executive Attention hilft, den Fokus trotz ablenkender Reize aufrechtzuerhalten.",
+        "Die Aufmerksamkeitsspanne beschreibt, wie lange die Konzentration verfügbar bleibt.",
+        "Alerting sorgt für die Grundwachheit.",
+        "Orienting richtet den Fokus zunächst auf einen wichtigen Reiz."
       ],
       "correct": [
         0
@@ -186,12 +186,12 @@
     {
       "title": "Wenn das Bild flimmert",
       "prompt": "Ein Kind verliert bei den Hausaufgaben den Fokus. An einem ruhigen Arbeitsplatz und mit einem klaren Startpunkt gelingt die Arbeit deutlich besser.",
-      "question": "Welche Schlüsse sind aus diesen Beobachtungen gerechtfertigt?",
+      "question": "Was lässt sich aus dieser Beobachtung schließen?",
       "options": [
-        "Die Verbesserung beschreibt den Entwicklungsstand der Reizfilterung unabhängig von der neuen Lernstruktur.",
-        "Das Ansprechen auf äußere Strukturhilfen unterscheidet eine klinische Aufmerksamkeitsstörung von einer situativen Schwierigkeit.",
-        "Reizfilterung und Lernorganisation verdienen eine getrennte Betrachtung, auch wenn sie zusammenwirken.",
-        "Die veränderten Lernbedingungen liefern Hinweise auf Faktoren, die seine Konzentration unterstützen."
+        "Die Verbesserung zeigt den Entwicklungsstand der Reizfilterung unabhängig von der neuen Lernstruktur.",
+        "Dass die Strukturhilfen wirken, unterscheidet eine klinische Aufmerksamkeitsstörung von einer situativen Schwierigkeit.",
+        "Reizfilterung und Lernorganisation sollten getrennt betrachtet werden, auch wenn sie zusammenwirken.",
+        "Die neuen Bedingungen zeigen, was dem Kind beim Konzentrieren helfen kann."
       ],
       "correct": [
         2,
@@ -203,12 +203,12 @@
     {
       "title": "Die eigene Studioregie",
       "prompt": "Raul entwickelt Lernrituale, nutzt selbst gewählte Listen und erkennt zunehmend, wann er Hilfe braucht.",
-      "question": "Welche Beobachtungen zeigen im Sinne seiner Geschichte eine zunehmende Selbststeuerung?",
+      "question": "Woran erkennen wir, dass Raul sein Lernen zunehmend selbst steuert?",
       "options": [
-        "Raul entscheidet begründet, welche Strategie zu einer neuen Lernaufgabe passt.",
-        "Raul nutzt die Wahrnehmung eigener Fortschritte als Ausgangspunkt für weitere Ziele.",
-        "Raul übernimmt mit wachsender Sicherheit selbst Planung und Überprüfung seiner Lernschritte.",
-        "Raul erledigt mit detaillierten Vorgaben der Fachkraft mehr Aufgaben in derselben Lernzeit."
+        "Raul entscheidet, welche Strategie zu einer neuen Aufgabe passt, und erklärt seine Wahl.",
+        "Raul nimmt seine Fortschritte wahr und entwickelt daraus weitere Ziele.",
+        "Raul plant und überprüft seine Lernschritte immer selbstständiger.",
+        "Raul erledigt mit genauen Vorgaben der Fachkraft mehr Aufgaben in derselben Zeit."
       ],
       "correct": [
         0,

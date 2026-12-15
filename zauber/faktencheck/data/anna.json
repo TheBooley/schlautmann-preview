@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "86e15397535a55a2cae791e23753aa4149a8a7abba07084f197a8ad460150c52",
+  "questionVersion": "5fb9b2b7c61ea299a2a6e80baca8a4519dd1f170a72731a8437b6f3ada0aec71",
   "questions": [
     {
       "title": "Ein Können, das kaum sichtbar wird",
-      "prompt": "Anna erklärt zu Hause auch neue Textaufgaben und entwickelt eigene Beispiele. Im Unterricht meldet sie sich selten, weil sie vermutet, andere wüssten es besser.",
-      "question": "Welche Deutung erklärt die Diskrepanz in Annas Geschichte am treffendsten?",
+      "prompt": "Anna erklärt zu Hause auch neue Textaufgaben und findet eigene Beispiele. Im Unterricht meldet sie sich selten. Sie glaubt, dass die anderen es besser wissen.",
+      "question": "Wie lässt sich dieser Unterschied am besten erklären?",
       "options": [
-        "Die Schwierigkeiten liegen hauptsächlich im Aufbau neuer Lernstrategien für das eigenständige Erschließen von Wissen.",
-        "Die zurückhaltende Beteiligung spricht dafür, dass Anna vor allem fachliche Unterrichtsinhalte noch nicht sicher beherrscht.",
-        "Die Leistungen zu Hause zeigen eher eine sichere Reproduktion als ein eigenständiges Verständnis.",
-        "Das vorhandene Können ist größer als das Zutrauen in die eigenen Fähigkeiten; die Selbstwahrnehmung beeinflusst dessen Nutzung."
+        "Anna fehlen vor allem Lernstrategien, mit denen sie sich Wissen selbst erarbeiten kann.",
+        "Anna meldet sich selten, weil sie vor allem die fachlichen Inhalte noch nicht sicher beherrscht.",
+        "Zu Hause gibt Anna gelerntes Wissen sicher wieder, ohne die Inhalte selbstständig zu verstehen.",
+        "Anna kann mehr, als sie sich zutraut. Ihr Bild von sich selbst beeinflusst, wie sie ihre Fähigkeiten nutzt."
       ],
       "correct": [
         3
@@ -28,13 +28,13 @@
     },
     {
       "title": "Wozu dient der Schutzschild?",
-      "prompt": "Ein Kind sagt, dass es eine Aufgabe erst abgeben möchte, wenn alles stimmt. Es überarbeitet richtige Lösungen und verliert dabei Zeit.",
-      "question": "Welche möglichen Funktionen des Verhaltens entsprechen Annas Perfektionismus?",
+      "prompt": "Ein Kind möchte seine Aufgabe erst abgeben, wenn alles stimmt. Es überarbeitet sogar richtige Lösungen und verliert dabei viel Zeit.",
+      "question": "Welche Funktion kann Annas Perfektionismus haben?",
       "options": [
-        "Es gewinnt ein subjektives Gefühl von Kontrolle über eine als unsicher erlebte Situation.",
-        "Es versucht, mögliche Beschämung oder Enttäuschung durch besonders gründliches Arbeiten abzuwenden.",
-        "Es versucht, seine Leistung durch das Erproben verschiedener Lösungsvarianten flexibler zu gestalten.",
-        "Es versucht, den eigenen Wert durch das Vermeiden von Fehlern abzusichern."
+        "Das Kind versucht, in einer unsicheren Situation ein Gefühl von Kontrolle zu gewinnen.",
+        "Es arbeitet besonders gründlich, um sich vor Beschämung oder Enttäuschung zu schützen.",
+        "Es probiert verschiedene Lösungswege aus, um flexibler arbeiten zu können.",
+        "Es versucht, seinen eigenen Wert zu sichern, indem es Fehler vermeidet."
       ],
       "correct": [
         0,
@@ -46,13 +46,13 @@
     },
     {
       "title": "Wenn Fehler den Alarm auslösen",
-      "prompt": "In der Förderstunde löst ein Kind Aufgaben flüssig. Sobald es eine Bewertung erwartet, reagiert es auf kleine Fehler auffällig angespannt und verliert den Faden.",
-      "question": "Welche Beschreibungen greifen den neurowissenschaftlichen Deep Dive des Buches auf?",
+      "prompt": "In der Förderstunde löst ein Kind Aufgaben flüssig. Sobald es eine Bewertung erwartet, reagiert es auf kleine Fehler sehr angespannt. Es verliert den Faden.",
+      "question": "Wie erklärt der neurowissenschaftliche Deep Dive im Buch diese Reaktion?",
       "options": [
-        "Fehlersignale werden bei starker emotionaler Bewertung als bedeutsame Alarmsignale verarbeitet.",
-        "Die Stressreaktion unterstützt in dieser Situation besonders die flexible Nutzung des Arbeitsgedächtnisses.",
-        "Die im Buch beschriebene Aktivierung der Stressachse gehört zur Erklärung des erhöhten Drucks.",
-        "Die starke Reaktion auf Fehler weist auf eine erhöhte Fehlertoleranz des Belohnungssystems hin."
+        "Bei starker emotionaler Bewertung können Fehlersignale wie Alarmsignale wirken.",
+        "Die Stressreaktion unterstützt hier die flexible Nutzung des Arbeitsgedächtnisses.",
+        "Die Aktivierung der Stressachse gehört zur Erklärung des erhöhten Drucks.",
+        "Die starke Reaktion auf Fehler spricht für eine erhöhte Fehlertoleranz des Belohnungssystems."
       ],
       "correct": [
         0,
@@ -63,13 +63,13 @@
     },
     {
       "title": "Was genau war falsch?",
-      "prompt": "Zwei Kinder machen denselben Rechenfehler. Eines ärgert sich über den Rechenweg. Das andere erlebt den Fehler als Hinweis darauf, als Person unzulänglich zu sein.",
-      "question": "Welche Unterscheidungen sind für die weitere Begleitung besonders wichtig?",
+      "prompt": "Zwei Kinder machen denselben Rechenfehler. Eines ärgert sich über den Rechenweg. Das andere denkt: „Ich bin einfach nicht gut genug.“",
+      "question": "Was sollten wir bei beiden Kindern unterscheiden?",
       "options": [
-        "Bei beiden verweist der Fehler zunächst auf eine konkrete fachliche Stelle.",
-        "Die Reaktion des zweiten Kindes verweist zusätzlich darauf, welche Bedeutung es seiner Leistung für seinen eigenen Wert gibt.",
-        "Der gemeinsame Rechenfehler beschreibt bei beiden dieselbe Funktion für ihre Selbstwahrnehmung.",
-        "Die stärkere emotionale Reaktion zeigt, dass das zweite Kind mehr fachliche Unsicherheit erlebt."
+        "Bei beiden zeigt der Fehler zunächst eine konkrete Stelle im Rechenweg.",
+        "Beim zweiten Kind geht es zusätzlich darum, welchen Wert es sich selbst beimisst.",
+        "Der gleiche Rechenfehler hat für beide Kinder dieselbe Bedeutung für ihr Selbstbild.",
+        "Das zweite Kind reagiert stärker, weil es fachlich unsicherer ist."
       ],
       "correct": [
         0,
@@ -81,12 +81,12 @@
     {
       "title": "Unser Warum-Tier",
       "prompt": "Ein Kind möchte jede Aufgabe perfekt lösen, um sich sicher zu fühlen.",
-      "question": "Welche Fragen helfen uns im Sinne des Buches weiter?",
+      "question": "Welche Fragen würde unser Warum-Tier stellen?",
       "options": [
-        "Welche Rückmeldung bestätigt dem Kind, dass es seinen eigenen Leistungsmaßstab zuverlässig erfüllt?",
-        "Welche zusätzlichen Kontrollschritte helfen dem Kind, die angestrebte Fehlerfreiheit besser zu erreichen?",
-        "Wie lässt sich der Bereich stabilisieren, in dem das Kind Sicherheit braucht?",
-        "Welche innere Not erlebt das Kind, und welche Funktion hat das Verhalten für es?"
+        "Welche Rückmeldung bestätigt dem Kind, dass es seinen eigenen Leistungsmaßstab erfüllt?",
+        "Welche weiteren Kontrollen helfen ihm, möglichst keine Fehler mehr zu machen?",
+        "Was hilft dem Kind, dort mehr Sicherheit zu gewinnen, wo es sie braucht?",
+        "Welche innere Not erlebt das Kind? Wozu dient ihm sein Verhalten?"
       ],
       "correct": [
         2,
@@ -98,7 +98,7 @@
     {
       "title": "Worte für den nächsten Versuch",
       "prompt": "Ein Kind hat in einer Matheaufgabe einen falschen Zwischenschritt gewählt. Es fürchtet sich davor, die Aufgabe erneut zu bearbeiten.",
-      "question": "Welche Rückmeldungen bleiben auf der Sachebene und entlasten zugleich die Leistungsbewertung?",
+      "question": "Welche Rückmeldungen bleiben bei der Aufgabe und nehmen dem Kind Druck?",
       "options": [
         "„Du kannst das eigentlich. Zeig dir selbst, dass du es auch heute hinbekommst.“",
         "„An dieser Stelle hat sich der Rechenweg verändert. Lass uns den Schritt gemeinsam anschauen.“",
@@ -115,12 +115,12 @@
     {
       "title": "Der passende Werkzeugkoffer",
       "prompt": "Für Anna werden in der Praxis andere Instrumente ausgewählt als bei Delia und Livio.",
-      "question": "Welche Aussagen beschreiben die Funktion dieser Instrumente in Annas Hilfeplanung?",
+      "question": "Wozu dienen die Instrumente, die Anna im Coaching kennenlernt?",
       "options": [
-        "Aus der Auswertung wird ein fester, fachübergreifend gleich anzuwendender Lerntyp abgeleitet.",
-        "Das Lernerfolgspuzzle dient der Erfassung von Lernkompetenzen und Hindernissen.",
-        "Der Lerntypentest erfasst die individuellen basalen Teilleistungen, die für eine Dyskalkuliediagnostik benötigt werden.",
-        "Die gemeinsame Auswertung unterstützt Anna dabei, ihre Stärken und Lernbedingungen zu erkennen."
+        "Aus den Ergebnissen ergibt sich ein fester Lerntyp, der für alle Schulfächer gilt.",
+        "Das Lernerfolgspuzzle hilft, Lernkompetenzen und Hindernisse zu erkennen.",
+        "Der Lerntypentest erfasst die basalen Teilleistungen für die Dyskalkuliediagnostik.",
+        "Die gemeinsame Auswertung hilft Anna, ihre Stärken und hilfreiche Lernbedingungen zu erkennen."
       ],
       "correct": [
         1,
@@ -132,12 +132,12 @@
     {
       "title": "Ein erreichbarer Anfang",
       "prompt": "Anna betrachtet vor einer Arbeit den ganzen Aufgabenberg und fühlt sich zunehmend unter Druck.",
-      "question": "Welcher nächste Coaching-Schritt verbindet Annas Umgang mit dem Leistungsdruck und die Entwicklung ihrer eigenen Lernsteuerung?",
+      "question": "Welcher nächste Schritt hilft Anna, den Druck zu verringern und ihr Lernen selbst zu steuern?",
       "options": [
-        "Den ersten erreichbaren Schritt gemeinsam festlegen, die Strategie erproben und ihre Wirkung mit Anna auswerten.",
-        "Mit Anna eine feste Bearbeitungszeit für den gesamten Stoff vereinbaren und den Erfolg anhand der erledigten Aufgaben beurteilen.",
-        "Die Fachkraft gliedert den gesamten Lernstoff für Anna und legt die Arbeitsschritte fest, die Anna zu Hause abarbeitet.",
-        "Anna entwickelt ein Kontrollschema, mit dem sie vor jedem nächsten Schritt die Fehlerfreiheit ihrer bisherigen Arbeit sichert."
+        "Anna und die Coachin vereinbaren einen erreichbaren ersten Schritt. Sie erproben die Strategie und schauen gemeinsam, wie sie wirkt.",
+        "Sie vereinbaren eine feste Zeit für den gesamten Stoff. Die Zahl der erledigten Aufgaben zeigt den Erfolg.",
+        "Die Coachin teilt den gesamten Lernstoff ein. Anna arbeitet die vorgegebenen Schritte zu Hause ab.",
+        "Anna entwickelt ein Kontrollschema, mit dem sie vor jedem neuen Schritt ihre bisherige Arbeit auf Fehler prüft."
       ],
       "correct": [
         0
@@ -149,12 +149,12 @@
     {
       "title": "Was Anna über sich lernt",
       "prompt": "Anna hat eine Aufgabe erfolgreich bewältigt. Sie soll anschließend nachvollziehen, was ihr dabei geholfen hat.",
-      "question": "Welche Zuordnungen unterscheiden die Aspekte ihrer Entwicklung sinnvoll?",
+      "question": "Was lernt Anna über sich und ihr Lernen?",
       "options": [
-        "Das bewusste Wahrnehmen des eigenen Anteils am Erfolg unterstützt Selbstwirksamkeit.",
-        "Eine möglichst positive Einschätzung unabhängig vom tatsächlich Geleisteten ist das Ziel realistischer Selbsteinschätzung.",
-        "Das Erkennen einer hilfreichen Vorgehensweise gehört zur Reflexion über das eigene Lernen.",
-        "Der Vergleich zwischen bisherigem Selbstbild und beobachtetem Können liefert Anlass, ihre Selbstwahrnehmung zu überprüfen."
+        "Wenn sie ihren eigenen Anteil am Erfolg erkennt, stärkt das ihre Selbstwirksamkeit.",
+        "Bei einer realistischen Selbsteinschätzung geht es darum, sich möglichst positiv zu sehen, unabhängig von der tatsächlichen Leistung.",
+        "Wenn sie erkennt, welche Vorgehensweise ihr geholfen hat, denkt sie über ihr eigenes Lernen nach.",
+        "Der Vergleich zwischen ihrem Selbstbild und dem, was sie tatsächlich kann, hilft ihr, ihre Selbstwahrnehmung zu überprüfen."
       ],
       "correct": [
         0,
@@ -166,13 +166,13 @@
     },
     {
       "title": "Ein erster Förderweg",
-      "prompt": "Ein Kind zeigt fachliches Verständnis, gerät bei Leistungsanforderungen unter starken inneren Druck und findet noch keine verlässliche Strategie für Prüfungssituationen.",
-      "question": "Welche Hilfe entspricht dem Schwerpunkt von Annas Geschichte?",
+      "prompt": "Ein Kind versteht den Stoff. Sobald seine Leistung bewertet wird, gerät es stark unter Druck. Für Prüfungssituationen fehlt ihm noch eine verlässliche Strategie.",
+      "question": "Welche Hilfe passt am ehesten zu Annas Geschichte?",
       "options": [
-        "Nachhilfe mit Schwerpunkt auf Wissenslücken, Wiederholung der Inhalte und fachlichen Lösungswegen.",
-        "Psychotherapie mit Schwerpunkt auf der Aufarbeitung belastender Erinnerungen als vermutete Ursache der Prüfungsprobleme.",
-        "Lerntherapie mit Schwerpunkt auf basalen Wahrnehmungs- und Verarbeitungsleistungen, um die unterschiedliche Leistung in den beiden Situationen auszugleichen.",
-        "Lerncoaching, das Selbstwahrnehmung, realistische Ziele und die Nutzung vorhandenen Wissens in den Mittelpunkt stellt."
+        "Nachhilfe hilft dem Kind, Wissenslücken zu schließen und fachliche Lösungswege zu üben.",
+        "Psychotherapie arbeitet frühere belastende Erinnerungen als vermutete Ursache der Prüfungsprobleme auf.",
+        "Lerntherapie fördert basale Wahrnehmungs- und Verarbeitungsleistungen, um die Leistungsunterschiede auszugleichen.",
+        "Lerncoaching hilft dem Kind, sich realistischer einzuschätzen, erreichbare Ziele zu setzen und sein vorhandenes Wissen zu nutzen."
       ],
       "correct": [
         3

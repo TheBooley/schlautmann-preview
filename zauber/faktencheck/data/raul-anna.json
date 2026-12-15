@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "eaaafccb365135000e6f1302d528d0eab5851a7423654210d1bbbb6a9eed6259",
+  "questionVersion": "d289fc605cbf63b366ea4279521feb3bc25ac538cc6993bb7b36e25e6da3fc0d",
   "questions": [
     {
       "title": "Was beide verbindet",
       "prompt": "Anna und Raul verstehen Inhalte, wenn sie mit ihnen arbeiten. Trotzdem geraten beide beim eigenständigen Lernen ins Straucheln.",
-      "question": "Welche gemeinsame Erklärung trägt das Vergleichskapitel?",
+      "question": "Was haben die Schwierigkeiten von Anna und Raul gemeinsam?",
       "options": [
-        "Beide zeigen fehlende fachliche Grundlagen, die im Vergleich als gemeinsamer Kern der Schwierigkeiten beschrieben werden.",
-        "Beide Fälle haben im Buch ihren Schwerpunkt auf der Bearbeitung früherer traumatisierender Erlebnisse.",
-        "Beide zeigen eine Diskrepanz zwischen grundsätzlichem Potenzial und dessen Nutzung im Schulalltag.",
-        "Bei beiden ist die Verfügbarkeit von Wissen mit der Zuverlässigkeit der inneren Lernsteuerung verbunden."
+        "Bei beiden fehlen fachliche Grundlagen. Das Buch beschreibt sie als gemeinsamen Kern ihrer Schwierigkeiten.",
+        "Bei beiden steht die Aufarbeitung früherer traumatisierender Erlebnisse im Mittelpunkt.",
+        "Beide können mehr, als sie im Schulalltag zeigen.",
+        "Bei beiden hängt der Zugang zu ihrem Wissen davon ab, wie zuverlässig sie ihr Lernen steuern können."
       ],
       "correct": [
         2,
@@ -29,13 +29,13 @@
     },
     {
       "title": "Welche Beobachtung macht den Unterschied?",
-      "prompt": "Zwei Kinder bearbeiten eine Aufgabe unter Anleitung. Das erste findet bei geringem Bewertungsdruck eigenständig einen Lösungsweg. Das zweite benötigt auch dann Hilfen bei der Reihenfolge und der Auswahl der nächsten Schritte.",
-      "question": "Welche Hypothese folgt dem Vergleich von Anna und Raul am ehesten?",
+      "prompt": "Zwei Kinder bearbeiten eine Aufgabe unter Anleitung. Das erste findet bei wenig Bewertungsdruck selbst einen Lösungsweg. Das zweite braucht auch in Ruhe Hilfe, um die nächsten Schritte auszuwählen und zu ordnen.",
+      "question": "Welche Vermutung passt am besten zum Vergleich von Anna und Raul?",
       "options": [
-        "Beim ersten Kind spricht die Beobachtung eher für unter Druck erschwerten Zugang zu vorhandenen Strukturen; beim zweiten eher für noch aufzubauende Lernwerkzeuge.",
-        "Beim ersten Kind steht die fehlende Lernarchitektur im Vordergrund; beim zweiten die emotionale Überlagerung vorhandener Strukturen.",
-        "Bei beiden Kindern ist der Aufbau von Lernwerkzeugen der gemeinsame Schwerpunkt; die unterschiedliche Reaktion auf Bewertungsdruck ist dafür weniger bedeutsam.",
-        "Beim ersten Kind spricht die Entlastung für fehlende Fachkenntnisse, beim zweiten die hilfreiche Anleitung für einen Schwerpunkt auf der Wissensebene."
+        "Beim ersten Kind erschwert Druck den Zugang zu vorhandenen Strukturen. Das zweite braucht möglicherweise noch neue Lernwerkzeuge.",
+        "Dem ersten Kind fehlt die Lernarchitektur. Beim zweiten sind die vorhandenen Strukturen durch emotionale Belastung blockiert.",
+        "Beide brauchen vor allem neue Lernwerkzeuge. Ihre unterschiedliche Reaktion auf Bewertungsdruck spielt dabei eine kleinere Rolle.",
+        "Beim ersten Kind spricht die Entlastung für fehlende Fachkenntnisse. Beim zweiten weist die hilfreiche Anleitung auf den Wissenspfad hin."
       ],
       "correct": [
         0
@@ -45,13 +45,13 @@
     },
     {
       "title": "Ein gleiches Werkzeug mit zwei Aufgaben",
-      "prompt": "Eine Lerncoachin nutzt bei zwei Kindern eine kurze sichtbare Schrittfolge. Ein Kind erinnert sich dadurch in einer Prüfung an sein Vorgehen, das andere lernt überhaupt erst, wie man Aufgaben eigenständig vorbereitet.",
-      "question": "Welche Deutungen passen zur Verbindung von Anna und Raul?",
+      "prompt": "Eine Lerncoachin nutzt bei zwei Kindern dieselbe kurze, sichtbare Schrittfolge. Ein Kind erinnert sich dadurch in der Prüfung an sein Vorgehen. Das andere lernt erst mit dieser Hilfe, Aufgaben selbst vorzubereiten.",
+      "question": "Wie hilft dasselbe Werkzeug den beiden Kindern?",
       "options": [
-        "Die Schrittfolge dient bei beiden dem Aufbau einer neuen Strategie.",
-        "Beim ersten Kind unterstützt es die Verfügbarkeit einer vorhandenen Struktur unter Belastung.",
-        "Beim zweiten Kind unterstützt es den Aufbau eines bislang fehlenden selbstständigen Vorgehens.",
-        "Die unterschiedliche Funktion macht es sinnvoll, Verlauf und Selbstständigkeit bei beiden Kindern gesondert zu betrachten."
+        "Die Schrittfolge dient bei beiden dazu, eine neue Strategie aufzubauen.",
+        "Dem ersten Kind hilft sie, eine vorhandene Strategie unter Belastung zu nutzen.",
+        "Das zweite Kind baut mit ihr ein selbstständiges Vorgehen auf, das ihm bisher gefehlt hat.",
+        "Da das Werkzeug unterschiedlich wirkt, lohnt es sich, die Fortschritte und die Selbstständigkeit beider Kinder getrennt zu beobachten."
       ],
       "correct": [
         1,
@@ -64,12 +64,12 @@
     {
       "title": "Zwei Kinder beginnen nicht",
       "prompt": "Ein Kind fürchtet sich davor, die erste Lösung falsch zu wählen. Das andere sitzt vor mehreren Aufgaben und weiß nicht, welche zuerst zu bearbeiten ist.",
-      "question": "Welche ersten Förderimpulse passen zu den jeweils beschriebenen Hindernissen?",
+      "question": "Was hilft den beiden Kindern beim Anfangen?",
       "options": [
-        "Beim ersten Kind einen bewertungsarmen Versuch ermöglichen und die persönliche Bedeutung eines Fehlers erkunden.",
-        "Beim zweiten Kind einen klaren Startpunkt gemeinsam entwickeln und die Auswahl begründen lassen.",
-        "Beim ersten Kind einen klaren Startpunkt entwickeln und dessen Einhaltung als Maß für die Bewältigung der Fehlerangst nutzen.",
-        "Beim zweiten Kind über eine Entlastung seiner Leistungsmaßstäbe den selbstständigen Aufgabenbeginn anbahnen."
+        "Das erste Kind darf etwas ohne Bewertung ausprobieren. Die Fachkraft erkundet, was ein Fehler für das Kind bedeutet.",
+        "Das zweite Kind entwickelt mit der Fachkraft einen klaren Startpunkt und erklärt seine Wahl.",
+        "Das erste Kind entwickelt einen Startpunkt. Ob es ihn einhält, dient als Maß für den Rückgang seiner Fehlerangst.",
+        "Beim zweiten Kind hilft vor allem die Entlastung seiner Leistungsansprüche, um selbstständig zu beginnen."
       ],
       "correct": [
         0,
@@ -80,13 +80,13 @@
     },
     {
       "title": "Die Aufgabe gelingt mit Hilfe",
-      "prompt": "Zwei Kinder lösen dieselbe Aufgabe mit einer erwachsenen Person. Die Fachkraft möchte verstehen, welche mentalen Werkzeuge bereits eigenständig verfügbar sind.",
-      "question": "Welche Vorgehensweisen helfen bei der Differenzierung?",
+      "prompt": "Zwei Kinder lösen dieselbe Aufgabe mit einer erwachsenen Person. Die Fachkraft möchte wissen, welche mentalen Werkzeuge beide schon selbst nutzen können.",
+      "question": "Wie lässt sich das herausfinden?",
       "options": [
-        "Die Bearbeitungszeit bei unterschiedlichen fachlichen Aufgaben vergleichen und daraus die emotionale Belastbarkeit ableiten.",
-        "Die Zahl richtig gelöster Aufgaben unter unveränderter Anleitung als Maß für die selbstständige Lernsteuerung heranziehen.",
-        "Die Aufgaben unter ruhigen und unter üblichen schulischen Bedingungen vergleichen.",
-        "Die Menge und Art benötigter Hinweise beobachten und gezielt verändern."
+        "Die Fachkraft vergleicht die Bearbeitungszeit bei unterschiedlichen Aufgaben und leitet daraus die emotionale Belastbarkeit ab.",
+        "Sie zählt die richtigen Lösungen bei gleichbleibender Anleitung, um die Selbstständigkeit zu messen.",
+        "Sie vergleicht, wie die Aufgaben unter ruhigen und unter üblichen schulischen Bedingungen gelingen.",
+        "Sie beobachtet, wie viel und welche Art von Hilfe die Kinder brauchen, und verändert die Hilfe gezielt."
       ],
       "correct": [
         2,
@@ -99,12 +99,12 @@
     {
       "title": "Die Regie braucht Ruhe und Struktur",
       "prompt": "Bei einem Kind zerfällt unter Zeitdruck ein vertrauter Lösungsweg. Ein anderes hat auch ohne Druck Mühe, einen Aufgabenberg zu ordnen.",
-      "question": "Welche Förderprinzipien aus der Checkliste sind für beide Fälle relevant, wenn auch mit unterschiedlichen Schwerpunkten?",
+      "question": "Welche Förderprinzipien aus der Checkliste sind für beide Kinder hilfreich?",
       "options": [
-        "Sichtbare und nachvollziehbare Lernstrategien, deren eigenständige Nutzung erprobt wird.",
-        "Systematisch steigende Anforderungsdichte als gemeinsames Training der Selbststeuerung.",
-        "Ein Umgang mit Fehlern, der weiteres Erproben ermöglicht.",
-        "Überschaubare Schritte und klare Startpunkte."
+        "Die Kinder erproben sichtbare, nachvollziehbare Lernstrategien und lernen, sie selbst zu nutzen.",
+        "Die Kinder trainieren ihre Selbststeuerung, indem immer mehr Anforderungen gleichzeitig gestellt werden.",
+        "Beide dürfen Fehler machen und danach weiter ausprobieren.",
+        "Beide profitieren von überschaubaren Schritten und klaren Startpunkten."
       ],
       "correct": [
         0,
@@ -117,12 +117,12 @@
     {
       "title": "Zwei Ziele, zwei Verlaufsbeobachtungen",
       "prompt": "Eine Fachkraft begleitet ein Kind mit Anna-ähnlichem Leistungsdruck und ein Kind mit Raul-ähnlichen Organisationsproblemen.",
-      "question": "Welche Verlaufsbeobachtungen passen besonders gut zu den unterschiedlichen Förderschwerpunkten?",
+      "question": "Welche Fortschritte passen zu den unterschiedlichen Förderzielen?",
       "options": [
-        "Beim zweiten Kind die Verbesserung des Selbstwertempfindens als Maß für die selbstständige Lernorganisation nutzen.",
-        "Das zweite Kind zerlegt eine neue Aufgabe zunehmend selbstständig in sinnvolle Arbeitsschritte.",
-        "Das erste Kind wagt bei einer bewerteten Aufgabe einen eigenen Lösungsversuch und kann nach einem Fehler weiterarbeiten.",
-        "Beim ersten Kind die Anzahl selbst erstellter Lernpläne als Maß für die Verringerung seiner Fehlerangst nutzen."
+        "Beim zweiten Kind zeigt ein besseres Selbstwertgefühl, wie selbstständig es sein Lernen organisiert.",
+        "Das zweite Kind teilt eine neue Aufgabe immer selbstständiger in sinnvolle Arbeitsschritte ein.",
+        "Das erste Kind wagt bei einer bewerteten Aufgabe einen eigenen Versuch und arbeitet nach einem Fehler weiter.",
+        "Beim ersten Kind zeigt die Zahl der selbst erstellten Lernpläne, wie weit seine Fehlerangst abgenommen hat."
       ],
       "correct": [
         1,
@@ -134,12 +134,12 @@
     {
       "title": "Zwei Wege, Potenzial zu entfalten",
       "prompt": "Denken Sie an ein Kind, das Sie beim Lernen erlebt haben. Vielleicht erinnert es Sie an Anna, an Raul oder an beide. Ihre persönliche Erinnerung bleibt bei Ihnen.",
-      "question": "Welche Fragen ermöglichen einen begründeten Transfer?",
+      "question": "Welche Fragen helfen Ihnen, die passende Unterstützung für dieses Kind zu finden?",
       "options": [
-        "Wie kann die Entwicklung anhand eigener Ziele und beobachtbarer Fortschritte gemeinsam überprüft werden?",
-        "Unter welchen Bedingungen werden vorhandene Fähigkeiten zugänglich, und was verändert sich durch konkrete Hilfen?",
-        "Welche Beobachtungen sprechen für vorhandene Fähigkeiten und welche für noch fehlende Lernwerkzeuge?",
-        "Welcher Buchfall erklärt anhand des äußeren Verhaltens die Schwierigkeiten dieses Kindes?"
+        "Wie können wir seine eigenen Ziele und die beobachteten Fortschritte gemeinsam überprüfen?",
+        "Wann kann es seine Fähigkeiten nutzen? Was verändert sich durch konkrete Hilfen?",
+        "Was spricht für vorhandene Fähigkeiten, und welche Lernwerkzeuge fehlen noch?",
+        "Welche Geschichte im Buch erklärt anhand des äußeren Verhaltens die Schwierigkeiten dieses Kindes?"
       ],
       "correct": [
         0,
