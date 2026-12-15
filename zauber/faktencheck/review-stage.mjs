@@ -88,7 +88,8 @@ function renderQuestion() {
     "../../assets/zauber/faktencheck-preview/studio.webp",
     "../../assets/zauber/faktencheck-preview/mobile.webp",
     "../../assets/zauber/faktencheck-preview/sessel.webp",
-    "../../assets/zauber/faktencheck-preview/garten.webp"
+    "../../assets/zauber/faktencheck-preview/garten.webp",
+    "../../assets/zauber/faktencheck-preview/eva-haus.webp"
   ]);
   anchor.hidden = !approvedAnchors.has(question.anchor);
   if (anchor.hidden) anchor.removeAttribute("src");
