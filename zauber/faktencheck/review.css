@@ -50,5 +50,8 @@
 #quiz-anchor { max-height: 135px; object-fit: contain; }
 @media (max-width: 520px) { #quiz-anchor { max-height: 100px; } }
 
+/* Keep keyboard/JS focus targets clear of the shared sticky header. */
+#main-content, #quiz-question-title, #quiz-result-title { scroll-margin-top: 6rem; }
+
 @font-face {font-family:"Newsreader";font-style:normal;font-weight:400 600;font-display:swap;src:url("../../assets/fonts/faktencheck-preview/Newsreader[opsz,wght].ttf") format("truetype");}
 @font-face {font-family:"Source Sans 3";font-style:normal;font-weight:400 700;font-display:swap;src:url("../../assets/fonts/faktencheck-preview/SourceSans3[wght].ttf") format("truetype");}

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "82c4aa0c852cdeb914e6ad19a0816887bba247e63ed359e05afbfe643dc92ce1",
+  "questionVersion": "fbc1dc3812a1176eec92d8618712d7f4cfa774f6379e71a6bdc4f893359e0d1a",
   "questions": [
     {
       "title": "Zwei Lernwege, ein Arbeitsblatt",
@@ -32,7 +32,7 @@
       "question": "Welche Untersuchungsbedingungen trennen den Aufbau fachlicher Grundlagen am besten von der selbstständigen Lernsteuerung?",
       "options": [
         "Bei gleicher fachlicher Anforderung untersuchen, welche Schritte mit einem visuellen Hinweis und welche auch ohne ihn gelingen.",
-        "Gemeinsam gelöste Aufgaben mit unveränderten Hilfen wiederholen und die Bearbeitungszeit vergleichen.",
+        "Gemeinsam gelöste Aufgaben mit unveränderten Hinweisen wiederholen und die Bearbeitungszeit vergleichen.",
         "Die zu Hause entstandenen Fehler mit einer neuen, schwierigeren Aufgabenserie in der Praxis vergleichen.",
         "Ähnliche Aufgaben zunächst ohne Hilfe, dann mit einer abgestuften Planungshilfe bearbeiten lassen und die benötigten Hinweise beobachten."
       ],
@@ -162,7 +162,7 @@
       "source": "Die Luft, S. 301–303; 4 Pfade und die Luft, S. 303–304."
     },
     {
-      "title": "Drei Gespräche über denselben Fehler",
+      "title": "Worte nach einem Fehler",
       "prompt": "Ein Kind schreibt ein Wort falsch und wird still. Vier mögliche Rückmeldungen stehen zur Wahl. Die bisherigen Fehler waren in der Förderung häufig Anlass für beschämende Rückmeldungen.",
       "question": "Welche Formulierungen richten sich auf den konkreten Lernschritt und eröffnen zugleich einen sicheren Handlungsspielraum?",
       "options": [
@@ -249,12 +249,12 @@
     {
       "title": "Wenn die Erklärung nicht mehr trägt",
       "prompt": "Ein Kind wurde bisher wegen fehlender Lernorganisation unterstützt. Inzwischen zeigt es einen stabilen Lernplan, verliert aber bei bestimmten sprachlichen Aufgaben trotz guter Vorbereitung regelmäßig den Faden.",
-      "question": "Welche neue Hypothese und welcher Prüfschritt passen zusammen?",
+      "question": "Welche Hypothese und welcher erste Prüfschritt greifen die neuen Beobachtungen am besten auf?",
       "options": [
-        "Eine Wissenslücke im Unterrichtsstoff ist nachgewiesen: Die Inhalte wiederholen und die Leistung erneut erheben.",
-        "Die Lernorganisation ist noch instabil: Planungshilfen für alle Fächer intensivieren und die Aufgabenerledigung beobachten.",
-        "Die Schwierigkeiten entstehen durch geringes Interesse: Sprachaufgaben stärker an den Interessen des Kindes ausrichten.",
-        "Bei bestimmten sprachlichen Anforderungen könnte zusätzlicher Förderbedarf bestehen: Fehlermuster, Grundlagen und Bedingungen gezielt untersuchen."
+        "Eine Wissenslücke als Ausgangspunkt annehmen: Den aktuellen Unterrichtsstoff wiederholen und die Leistung erneut erheben.",
+        "Eine instabile Lernorganisation annehmen: Planungshilfen für alle Fächer intensivieren und die Aufgabenerledigung beobachten.",
+        "Fehlende Motivation als Ausgangspunkt annehmen: Sprachaufgaben stärker an den Interessen des Kindes ausrichten.",
+        "Zusätzlichen Förderbedarf bei bestimmten sprachlichen Anforderungen prüfen: Fehlermuster, Grundlagen und Bedingungen gezielt untersuchen."
       ],
       "correct": [
         3

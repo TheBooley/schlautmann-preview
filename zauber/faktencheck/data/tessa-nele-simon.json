@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "5265873658f24e3c59045f7ce3f915abac0b817c31d814b39a7c671d9a4f0160",
+  "questionVersion": "8bda60e334632535a581ffdf906fdc1153a3f144e7a684a4e316e87c01939875",
   "questions": [
     {
       "title": "Drei Kinder, drei Ausgangslagen",
@@ -87,7 +87,7 @@
       "options": [
         "Die Ausdrucksformen dienen dazu, die Belastung der Kinder über verschiedene Methoden hinweg auf einer gemeinsamen Skala zu erfassen.",
         "Die Bilder bieten feste Bedeutungszuordnungen, die die Fachperson als Orientierung an das jeweilige Kind vermittelt.",
-        "Die Fachperson greift auf, wie das jeweilige Kind sein Erleben beschreiben kann, und entwickelt daraus eine gemeinsame Verständigung.",
+        "Die Fachperson greift die Ausdrucksform des jeweiligen Kindes auf und entwickelt daraus eine gemeinsame Verständigung über sein Erleben.",
         "Die Ausdrucksformen erlauben eine fachliche Einordnung der Entstehung der Belastung anhand der gewählten Symbole."
       ],
       "correct": [

@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "5c35f85507f393a739ab30ab9510889da12093660cd2599ce902717282cb1d0d",
+  "questionVersion": "0bd87274401661adb9499c61cd0c8d109ed9536c6a5b1101dbb8dc67530ee7ce",
   "questions": [
     {
       "title": "Ein neuer Blick auf den Auftrag",
@@ -171,7 +171,7 @@
       "prompt": "Simon beschreibt einen Minion, der bei Mathe Angst hat, und einen anderen, der sich für spannende Aufgaben interessiert.",
       "question": "Welche Deutung entspricht dem Ego-State-Gedanken im Buch am besten?",
       "options": [
-        "Die Anteile sind ein Modell, mit dessen Hilfe unterschiedliche Bedürfnisse, Schutzfunktionen und Ressourcen verstanden werden können.",
+        "Das Modell hilft, unterschiedliche Bedürfnisse, Schutzfunktionen und Ressourcen als Aspekte einer Person zu verstehen.",
         "Die Anteile sind ein diagnostisches Modell, das verschiedene Persönlichkeiten eines Kindes voneinander unterscheidet.",
         "Die Zusammenarbeit wird gefördert, indem die Anteile ihre unterschiedlichen Bedürfnisse zugunsten eines gemeinsamen Verhaltens aufgeben.",
         "Die Anteile werden nach ihren günstigen oder ungünstigen Wirkungen unterschieden, mit dem Ziel, die belastenden durch stärkende zu ersetzen."

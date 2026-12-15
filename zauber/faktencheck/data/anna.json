@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "ac4f75853adaa1fa2d27c0bbbda88e1400b172adb54ecb151bc344c2ea1c73fb",
+  "questionVersion": "86e15397535a55a2cae791e23753aa4149a8a7abba07084f197a8ad460150c52",
   "questions": [
     {
       "title": "Ein Können, das kaum sichtbar wird",
@@ -66,8 +66,8 @@
       "prompt": "Zwei Kinder machen denselben Rechenfehler. Eines ärgert sich über den Rechenweg. Das andere erlebt den Fehler als Hinweis darauf, als Person unzulänglich zu sein.",
       "question": "Welche Unterscheidungen sind für die weitere Begleitung besonders wichtig?",
       "options": [
-        "Bei beiden zeigt der Fehler zunächst eine konkrete fachliche Stelle, die betrachtet werden kann.",
-        "Die Reaktion des zweiten Kindes liefert einen zusätzlichen Hinweis auf die Bedeutung, die es seiner Leistung für seinen eigenen Wert gibt.",
+        "Bei beiden verweist der Fehler zunächst auf eine konkrete fachliche Stelle.",
+        "Die Reaktion des zweiten Kindes verweist zusätzlich darauf, welche Bedeutung es seiner Leistung für seinen eigenen Wert gibt.",
         "Der gemeinsame Rechenfehler beschreibt bei beiden dieselbe Funktion für ihre Selbstwahrnehmung.",
         "Die stärkere emotionale Reaktion zeigt, dass das zweite Kind mehr fachliche Unsicherheit erlebt."
       ],
@@ -85,8 +85,8 @@
       "options": [
         "Welche Rückmeldung bestätigt dem Kind, dass es seinen eigenen Leistungsmaßstab zuverlässig erfüllt?",
         "Welche zusätzlichen Kontrollschritte helfen dem Kind, die angestrebte Fehlerfreiheit besser zu erreichen?",
-        "Wie können wir den Bereich stabilisieren, in dem das Kind Sicherheit braucht?",
-        "Welche innere Not lindert das Verhalten möglicherweise?"
+        "Wie lässt sich der Bereich stabilisieren, in dem das Kind Sicherheit braucht?",
+        "Welche innere Not erlebt das Kind, und welche Funktion hat das Verhalten für es?"
       ],
       "correct": [
         2,

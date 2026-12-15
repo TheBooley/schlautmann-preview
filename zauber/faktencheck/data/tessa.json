@@ -8,7 +8,7 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "52a3607f5d9957814fd12736d9973b17a8d31aa9a0ef07b62f11d5b446e71fa6",
+  "questionVersion": "2ba0635b8b25abe54581d07044948165dfbb706659848cffaa15b25e73f355bf",
   "questions": [
     {
       "title": "Feine Fühler und ihre Grenzen",
@@ -51,7 +51,7 @@
       "question": "Welche Deutung passt zur Metapher und zur beschriebenen Entwicklung bei Tessa am besten?",
       "options": [
         "Die anfängliche Antwort weist auf eine situationsübergreifende Schwierigkeit beim Wahrnehmen eigener Gefühle hin.",
-        "Eine hohe gleichzeitige Belastung durch Eindrücke erschwert möglicherweise den Zugang zu einzelnen Empfindungen und ihrer sprachlichen Beschreibung.",
+        "Die Metapher veranschaulicht, wie viele gleichzeitige Eindrücke den Zugang zu einzelnen Empfindungen und ihrer sprachlichen Beschreibung erschweren.",
         "Die differenziertere Antwort entsteht vor allem dadurch, dass die ruhige Umgebung die zuvor empfundenen Gefühle verdrängt.",
         "Die Pause dient vor allem dem Aufbau des sprachlichen Wortschatzes, mit dem das Kind seine Gefühle beschreibt."
       ],
