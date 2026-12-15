@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "0bd87274401661adb9499c61cd0c8d109ed9536c6a5b1101dbb8dc67530ee7ce",
+  "questionVersion": "3b666db5f9a81b5be42aa6a7ed2de923897aefa96baf1c95fc7764060a1d7a6a",
   "questions": [
     {
       "title": "Ein neuer Blick auf den Auftrag",
-      "prompt": "Simon versteht einzelne Rechenaufgaben, reagiert aber zunehmend mit Wut und Rückzug. Erst im erneuten Elterngespräch erfährt die Praxis von Panikattacken, Mobbing und Schulverweigerung.",
-      "question": "Welche Entscheidungen entsprechen dem Wendepunkt seiner Geschichte?",
+      "prompt": "Simon versteht einzelne Rechenaufgaben, reagiert aber immer häufiger mit Wut und Rückzug. Erst bei einem weiteren Elterngespräch erfährt die Praxis von seinen Panikattacken, dem Mobbing und der Schulverweigerung.",
+      "question": "Was sollte sich nun an der Begleitung ändern?",
       "options": [
-        "Die zusätzlichen Informationen zum Anlass nehmen, das mathematische Leistungsprofil als nächsten Schritt unter unveränderten Bedingungen erneut zu erheben.",
-        "Den erweiterten Hilfebedarf mit Eltern und zuständigen Fachpersonen klären und den bisherigen Auftrag gegebenenfalls anpassen.",
-        "Die Relevanz der schulischen und emotionalen Beobachtungen auch dann gemeinsam erkunden, wenn sie außerhalb des ursprünglichen Förderauftrags liegen.",
-        "Die früheren Befunde unter der Annahme neu bewerten, dass Simons Schwierigkeiten vor allem emotional entstanden sind."
+        "Die neuen Informationen sind Anlass für einen weiteren Rechentest unter denselben Bedingungen.",
+        "Eltern und zuständige Fachpersonen klären den zusätzlichen Hilfebedarf und passen bei Bedarf den Auftrag an.",
+        "Auch Beobachtungen aus Schule und emotionalem Erleben werden gemeinsam betrachtet, selbst wenn sie nicht zum ursprünglichen Auftrag gehören.",
+        "Die früheren Befunde werden unter der Annahme neu bewertet, dass Simons Schwierigkeiten vor allem emotional bedingt sind."
       ],
       "correct": [
         1,
@@ -30,12 +30,12 @@
     {
       "title": "Ein Raum, in dem etwas anderes möglich wird",
       "prompt": "Simon sitzt im grünen Ohrensessel und beschäftigt sich mit seinen eigenen Bildern und Figuren, statt Rechenaufgaben zu bearbeiten.",
-      "question": "Was steht bei diesem Einstieg im Vordergrund?",
+      "question": "Was braucht Simon in dieser ersten Phase besonders?",
       "options": [
-        "Ein Rahmen, in dem die spontane Spielbeteiligung als Maß für seine Bereitschaft zur späteren mathematischen Mitarbeit dient.",
-        "Ein Beziehungsrahmen, in dem Simon Sicherheit erfahren und eigenes Erleben ausdrücken darf.",
-        "Ein Rahmen, in dem die Fachperson über das freie Spiel Simons kognitive Lernvoraussetzungen erhebt.",
-        "Ein spielerischer Rahmen zum Aufbau mathematischer Grundlagen, in dem schulische Arbeitsweisen vorerst in den Hintergrund treten."
+        "Ein spielerisches Angebot, bei dem seine Beteiligung zeigt, wie bereit er für spätere Matheaufgaben ist.",
+        "Eine verlässliche Beziehung, in der er Sicherheit erlebt und sein eigenes Erleben ausdrücken darf.",
+        "Ein freies Spiel, anhand dessen die Fachperson seine kognitiven Lernvoraussetzungen erfasst.",
+        "Einen spielerischen Aufbau mathematischer Grundlagen, bei dem schulische Arbeitsweisen zunächst in den Hintergrund treten."
       ],
       "correct": [
         1
@@ -46,12 +46,12 @@
     {
       "title": "Weg von und hin zu",
       "prompt": "Eine Familie sucht Hilfe für ein Kind mit anhaltenden Panikattacken. Zugleich möchte das Kind im Alltag selbstständiger werden und wieder seinen Interessen nachgehen.",
-      "question": "Welche Aussagen greifen die im Buch erläuterte Abgrenzung von Therapie und Coaching auf?",
+      "question": "Was unterscheidet Therapie und Coaching, und wo ergänzen sie sich?",
       "options": [
-        "Die Verbindung beider Arbeitsweisen setzt eine für die jeweilige Tätigkeit geeignete Qualifikation und Berechtigung voraus.",
-        "Coaching-Elemente unterstützen etwa die Entwicklung von Ressourcen und selbst formulierten Zielen.",
-        "Die Ausrichtung auf persönliche Ziele macht die Bearbeitung einer psychischen Erkrankung zu Coaching.",
-        "Psychotherapeutische Arbeit richtet sich unter anderem auf die Behandlung belastender krankheitswertiger Symptome."
+        "Wer beide Arbeitsweisen verbindet, braucht für die jeweilige Tätigkeit die passende Qualifikation und Berechtigung.",
+        "Coaching unterstützt zum Beispiel dabei, eigene Ressourcen zu entdecken und persönliche Ziele zu entwickeln.",
+        "Wenn die Arbeit auf persönliche Ziele ausgerichtet ist, gehört auch die Behandlung einer psychischen Erkrankung zum Coaching.",
+        "Psychotherapie beschäftigt sich unter anderem mit der Behandlung psychischer Beschwerden, die Krankheitswert haben."
       ],
       "correct": [
         0,
@@ -64,12 +64,12 @@
     {
       "title": "Das Mammut und der rote Ordner",
       "prompt": "Ein Kind reagiert beim Anblick eines Aufgabenblatts körperlich angespannt, obwohl es sich in einem ruhigen Raum befindet. Eine ähnliche Aufgabe konnte es am Vortag lösen.",
-      "question": "Welche Erklärungen passen zu den beiden Metaphern?",
+      "question": "Wie lässt sich die Reaktion mit den beiden Metaphern erklären?",
       "options": [
-        "Die Alarmreaktion steht möglicherweise mit früheren emotional bedeutsamen Erfahrungen in Verbindung.",
-        "Unter ausgeprägter Belastung stehen erarbeitete Fähigkeiten weniger zuverlässig zur Verfügung.",
+        "Die Alarmreaktion kann mit früheren emotional bedeutsamen Erfahrungen zusammenhängen.",
+        "Unter starker Belastung kann das Kind erarbeitete Fähigkeiten weniger zuverlässig nutzen.",
         "Der rote Ordner steht für die bewusste Auswahl einer Lernstrategie.",
-        "Die Amygdala bewertet im Zusammenspiel mit weiteren Hirnsystemen die Bedeutung von Reizen für mögliche Bedrohungen."
+        "Die Amygdala bewertet zusammen mit anderen Hirnsystemen, ob Reize auf eine mögliche Bedrohung hinweisen."
       ],
       "correct": [
         0,
@@ -82,12 +82,12 @@
     {
       "title": "Schutzreaktionen im Klassenzimmer",
       "prompt": "Vier Kinder reagieren unter erheblichem Druck unterschiedlich: Sie werden laut, verlassen den Raum, erleben einen Blackout oder fügen sich äußerlich bei innerem Rückzug.",
-      "question": "Welche Zuordnungen entsprechen den im Buch dargestellten Schutzmustern?",
+      "question": "Welche Zuordnungen zu den Schutzreaktionen stimmen?",
       "options": [
-        "Lautes Abwehren – Angriff.",
-        "Äußerliches Sich-Fügen bei innerem Aufgeben – Unterwerfung.",
-        "Blackout – Erstarrung.",
-        "Verlassen des Raumes – Erstarrung."
+        "Lautes Abwehren ist ein Beispiel für Angriff.",
+        "Äußerlich mitzumachen und innerlich aufzugeben ist ein Beispiel für Unterwerfung.",
+        "Ein Blackout ist ein Beispiel für Erstarrung.",
+        "Den Raum zu verlassen ist ein Beispiel für Erstarrung."
       ],
       "correct": [
         0,
@@ -100,12 +100,12 @@
     {
       "title": "Die Geschichte im Spiel",
       "prompt": "Im fachlich begleiteten Spiel gestaltet Simon eine belastende Situation mit eigenen Figuren. Er entdeckt darin neue Handlungsmöglichkeiten.",
-      "question": "Welche Bedeutung hat das Spiel in diesem therapeutischen Rahmen?",
+      "question": "Was ermöglicht Simon das Spiel in diesem therapeutischen Rahmen?",
       "options": [
-        "Die dargestellten Spielszenen ermöglichen die Rekonstruktion des tatsächlichen Ereignisablaufs.",
+        "Die Spielszenen zeigen, wie sich das tatsächliche Ereignis abgespielt hat.",
         "Die Spielgeschichte ersetzt die ursprüngliche Erinnerung durch eine neue.",
-        "Die kindliche Ausdrucksform eröffnet Möglichkeiten, Erleben mitzuteilen, auch wenn passende Worte fehlen.",
-        "Das Erproben verschiedener Handlungsalternativen unterstützt das Erleben eigener Einflussmöglichkeiten."
+        "Simon kann sein Erleben im Spiel ausdrücken, auch wenn ihm die passenden Worte fehlen.",
+        "Wenn Simon verschiedene Handlungsmöglichkeiten ausprobiert, erlebt er, dass er selbst Einfluss nehmen kann."
       ],
       "correct": [
         2,
@@ -117,12 +117,12 @@
     {
       "title": "Wenn das Warum-Tier eine Pause braucht",
       "prompt": "Ein Kind ist während einer Lernaufgabe plötzlich stark aufgewühlt. Es antwortet kaum auf Fragen und findet seinen Lösungsweg nicht wieder.",
-      "question": "Welcher erste Schritt greift den Wechsel vom Warum zum Wie in Simons Geschichte auf?",
+      "question": "Was steht in diesem Moment an erster Stelle?",
       "options": [
-        "Die Anforderungen unterbrechen und mit dem Kind erkunden, welche Orientierung und Unterstützung ihm jetzt mehr Sicherheit geben.",
-        "Mit dem Kind den vorausgehenden Lernschritt und den möglichen Auslöser besprechen, um den Grund der Reaktion zu verstehen.",
-        "Eine einfachere Rechenaufgabe als Erfolgserlebnis anbieten und danach zur ursprünglichen Aufgabe zurückkehren.",
-        "Die vertrauten Erklärungen zur Stressreaktion nutzen, um das Kind in diesem Moment kognitiv anzuleiten."
+        "Die Fachkraft unterbricht die Anforderungen und erkundet mit dem Kind, was ihm jetzt Orientierung und Sicherheit gibt.",
+        "Die Fachkraft bespricht mit dem Kind den vorausgegangenen Lernschritt und den möglichen Auslöser, um die Ursache zu verstehen.",
+        "Die Fachkraft bietet eine einfachere Rechenaufgabe als Erfolgserlebnis an und kehrt danach zur ursprünglichen Aufgabe zurück.",
+        "Die Fachkraft nutzt vertraute Erklärungen zur Stressreaktion, um das Kind in diesem Moment gedanklich anzuleiten."
       ],
       "correct": [
         0
@@ -132,13 +132,13 @@
     },
     {
       "title": "Sicherheit erleben und verstehen",
-      "prompt": "Simon kann erklären, weshalb sein Körper auf Mathe mit Alarm reagiert. Dennoch erlebt er in bestimmten Situationen Anspannung. Im sicheren Rahmen lernt er, seine Körperreaktionen wahrzunehmen.",
-      "question": "Welche Aussagen verbinden die unterschiedlichen Ebenen seiner Begleitung?",
+      "prompt": "Simon kann erklären, weshalb sein Körper bei Mathe Alarm schlägt. Trotzdem erlebt er in manchen Situationen Anspannung. In einem sicheren Rahmen lernt er, seine Körperreaktionen wahrzunehmen.",
+      "question": "Was macht den Unterschied zwischen Verstehen und Erleben aus?",
       "options": [
-        "Die emotionale Sicherheit anhand der Qualität der rationalen Erklärung der eigenen Reaktionen erfassen.",
-        "Beziehung, Körpersignale und individuell passende Aktivitäten spielen in der beschriebenen körperorientierten Begleitung eine Rolle.",
-        "Ein besseres Verständnis der Reaktion und eine spürbare Sicherheitserfahrung sind unterscheidbare Entwicklungsziele.",
-        "Das Verstehen der Funktion der Amygdala als Maß für die Fähigkeit zur Regulation heranziehen."
+        "Wie gut Simon seine Reaktionen erklären kann, zeigt, wie sicher er sich emotional fühlt.",
+        "Beziehung, Körpersignale und individuell passende Aktivitäten spielen in der körperorientierten Begleitung eine Rolle.",
+        "Die eigenen Reaktionen besser zu verstehen und sich spürbar sicher zu fühlen sind verschiedene Entwicklungsziele.",
+        "Wie gut Simon die Funktion der Amygdala erklären kann, zeigt, wie gut er sich reguliert."
       ],
       "correct": [
         1,
@@ -151,11 +151,11 @@
     {
       "title": "Die eigenen Bilder und die eigene Entscheidung",
       "prompt": "Ein Kind interessiert sich für seine inneren Bilder. Die Eltern möchten wissen, was bei einer fachlich angeleiteten Hypnose geschieht und welche Rolle das Kind dabei hat.",
-      "question": "Welche Aussagen entsprechen der Aufklärung im Buch?",
+      "question": "Was erfahren die Eltern im Buch über Hypnose?",
       "options": [
-        "Die Möglichkeit, eigene Grenzen zu setzen, ist auf leichte Trance beschränkt.",
-        "Das Kind darf selbst bestimmen, welche persönlichen Inhalte es mitteilt.",
-        "Konzentrierte Aufmerksamkeit und das bewusste Wahrnehmen der Umgebung sind mit hypnotischem Erleben vereinbar.",
+        "Eigene Grenzen kann das Kind nur während einer leichten Trance setzen.",
+        "Das Kind entscheidet selbst, welche persönlichen Inhalte es mitteilt.",
+        "Konzentrierte Aufmerksamkeit und das bewusste Wahrnehmen der Umgebung sind auch in Hypnose möglich.",
         "Hypnose beruht in diesem Rahmen auf Zusammenarbeit und Zustimmung."
       ],
       "correct": [
@@ -169,12 +169,12 @@
     {
       "title": "Viele Anteile, eine Person",
       "prompt": "Simon beschreibt einen Minion, der bei Mathe Angst hat, und einen anderen, der sich für spannende Aufgaben interessiert.",
-      "question": "Welche Deutung entspricht dem Ego-State-Gedanken im Buch am besten?",
+      "question": "Was bedeuten die verschiedenen Anteile im Ego-State-Modell?",
       "options": [
-        "Das Modell hilft, unterschiedliche Bedürfnisse, Schutzfunktionen und Ressourcen als Aspekte einer Person zu verstehen.",
-        "Die Anteile sind ein diagnostisches Modell, das verschiedene Persönlichkeiten eines Kindes voneinander unterscheidet.",
-        "Die Zusammenarbeit wird gefördert, indem die Anteile ihre unterschiedlichen Bedürfnisse zugunsten eines gemeinsamen Verhaltens aufgeben.",
-        "Die Anteile werden nach ihren günstigen oder ungünstigen Wirkungen unterschieden, mit dem Ziel, die belastenden durch stärkende zu ersetzen."
+        "Das Modell hilft, unterschiedliche Bedürfnisse, Schutzfunktionen und Ressourcen als Seiten einer Person zu verstehen.",
+        "Das Modell unterscheidet diagnostisch die verschiedenen Persönlichkeiten eines Kindes.",
+        "Damit die Anteile zusammenarbeiten, geben sie ihre verschiedenen Bedürfnisse zugunsten eines gemeinsamen Verhaltens auf.",
+        "Die Anteile werden als hilfreich oder ungünstig eingestuft. Die belastenden Anteile sollen durch stärkende ersetzt werden."
       ],
       "correct": [
         0
@@ -185,12 +185,12 @@
     {
       "title": "Geheimwerkzeuge für den Alltag",
       "prompt": "Simon erkennt zunehmend, wann er wütend oder ängstlich wird. In ruhigeren Momenten bespricht und erprobt er andere Reaktionsmöglichkeiten.",
-      "question": "Welche Ziele verbinden die Teilearbeit mit den kognitiv-verhaltenstherapeutischen und spielerischen Elementen seiner Begleitung?",
+      "question": "Welche Ziele verbinden die verschiedenen Ansätze in Simons Begleitung?",
       "options": [
-        "Die erprobten Reaktionen als einheitliches Verhaltensschema festlegen, das Simon bei unterschiedlichen Gefühlen anwendet.",
-        "An konkreten Situationen alternative Handlungen ausprobieren und deren Nutzen reflektieren.",
-        "Ein Verständnis der eigenen Signale und der dazugehörigen Bedürfnisse entwickeln.",
-        "Den Erfolg anhand der Verringerung der Häufigkeit unangenehmer Gefühle beurteilen."
+        "Simon entwickelt ein einheitliches Verhaltensschema, das er bei verschiedenen Gefühlen einsetzt.",
+        "Simon probiert in konkreten Situationen andere Handlungen aus und denkt darüber nach, was ihm hilft.",
+        "Simon lernt, seine eigenen Signale und die dazugehörigen Bedürfnisse besser zu verstehen.",
+        "Wie selten Simon unangenehme Gefühle erlebt, dient als Maß für seinen Fortschritt."
       ],
       "correct": [
         1,
@@ -201,13 +201,13 @@
     },
     {
       "title": "Ein Erfolg mit mehreren Wurzeln",
-      "prompt": "Nach veränderter therapeutischer Begleitung und einem Schulwechsel beteiligt Simon sich stärker am Unterricht. Seine mathematischen Leistungen verbessern sich. Die Familie erhält weitere Förderempfehlungen.",
-      "question": "Welche Folgerungen berücksichtigt die Gesamtdarstellung seines Verlaufs?",
+      "prompt": "Nach einer veränderten therapeutischen Begleitung und einem Schulwechsel beteiligt sich Simon stärker am Unterricht. Seine mathematischen Leistungen verbessern sich. Die Familie erhält weitere Förderempfehlungen.",
+      "question": "Was lässt sich aus Simons Entwicklung ableiten?",
       "options": [
-        "Die verbleibenden fachlichen Förderziele sind anhand seines aktuellen Entwicklungsstands zu betrachten.",
-        "Aus dem gemeinsamen zeitlichen Verlauf der Maßnahmen den Anteil der einzelnen therapeutischen Methode an der Verbesserung bestimmen.",
-        "Die veränderte schulische Beziehung und die höhere emotionale Sicherheit gehören zu den Bedingungen, unter denen seine Fähigkeiten verfügbarer werden.",
-        "Die Veränderung der schulischen Noten als Maß für die Entwicklung der numerischen Lernvoraussetzungen verwenden."
+        "Die noch offenen fachlichen Förderziele richten sich nach Simons aktuellem Entwicklungsstand.",
+        "Aus dem zeitlichen Verlauf lässt sich bestimmen, welchen Anteil die einzelne therapeutische Methode an der Verbesserung hat.",
+        "Die veränderten Beziehungen in der Schule und mehr emotionale Sicherheit helfen, seine Fähigkeiten besser zu nutzen.",
+        "Die Veränderung der Schulnoten zeigt, wie weit sich seine grundlegenden Rechenfähigkeiten entwickelt haben."
       ],
       "correct": [
         0,

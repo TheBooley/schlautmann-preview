@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "8bda60e334632535a581ffdf906fdc1153a3f144e7a684a4e316e87c01939875",
+  "questionVersion": "6725f7161e7ad33c1e745ebbb0bd3aba8a831c2b6d179aeed0119dc96624aadb",
   "questions": [
     {
       "title": "Drei Kinder, drei Ausgangslagen",
       "prompt": "Erinnern Sie sich an die unterschiedlichen Schwerpunkte der drei Fallgeschichten. Die Kinder haben alle fachliche Lernschwierigkeiten, doch ihre Belastungen und Reaktionen unterscheiden sich.",
-      "question": "Welche Zuordnungen beschreiben die im Vergleichskapitel hervorgehobenen Schwerpunkte?",
+      "question": "Was steht bei den drei Kindern im Vergleich besonders im Vordergrund?",
       "options": [
-        "Nele – rasch einsetzende Wut als der im Vergleich besonders hervorgehobene Schutzmechanismus.",
-        "Nele – ein Angstsystem, in dem Schule mit Bedrohung verknüpft ist.",
-        "Simon – rasch einsetzende körperliche Stressreaktionen in Verbindung mit schulischen Erfahrungen.",
-        "Tessa – Erwartungen von außen, Anpassung und intensive Reizverarbeitung."
+        "Bei Nele hebt der Vergleich vor allem die schnell einsetzende Wut als Schutzmechanismus hervor.",
+        "Bei Nele ist die Schule im Angstsystem mit Bedrohung verknüpft.",
+        "Simon erlebt schnell einsetzende körperliche Stressreaktionen, die mit schulischen Erfahrungen zusammenhängen.",
+        "Bei Tessa spielen Erwartungen von außen, Anpassung und intensive Reizverarbeitung eine große Rolle."
       ],
       "correct": [
         1,
@@ -30,13 +30,13 @@
     },
     {
       "title": "Ein ähnliches Ergebnis",
-      "prompt": "Drei Kinder lösen eine Rechenaufgabe nicht. Das erste verwechselt Mengenbeziehungen auch in Ruhe, das zweite verliert unter Anspannung Zwischenschritte, das dritte erklärt den Lösungsweg außerhalb der Leistungssituation sicher.",
-      "question": "Welche Beobachtungs- und Prüfschritte passen zum Vergleich?",
+      "prompt": "Drei Kinder lösen eine Rechenaufgabe nicht. Das erste verwechselt auch in Ruhe Mengenbeziehungen. Das zweite verliert unter Anspannung die Zwischenschritte. Das dritte erklärt den Lösungsweg außerhalb der Leistungssituation sicher.",
+      "question": "Was sollte bei den drei Kindern genauer beobachtet werden?",
       "options": [
-        "Das erste Kind genauer hinsichtlich seines Zahl- und Mengenverständnisses untersuchen.",
-        "Die sichere mündliche Erklärung beim dritten Kind als Maß für seine eigenständige schriftliche Bearbeitung verwenden.",
-        "Beim zweiten Kind die Anforderungen an das Behalten von Zwischenschritten und die Belastungsbedingungen gemeinsam betrachten.",
-        "Bei allen Kindern beobachten, wie sich fachliche Leistung und emotionale Belastung in unterschiedlichen Situationen verändern."
+        "Beim ersten Kind wird das Zahl- und Mengenverständnis genauer untersucht.",
+        "Die sichere mündliche Erklärung des dritten Kindes zeigt, wie selbstständig es die Aufgabe schriftlich bearbeiten kann.",
+        "Beim zweiten Kind werden die Anforderungen an das Behalten von Zwischenschritten und seine Belastung gemeinsam betrachtet.",
+        "Bei allen Kindern wird beobachtet, wie sich die fachliche Leistung und emotionale Belastung in verschiedenen Situationen verändern."
       ],
       "correct": [
         0,
@@ -49,12 +49,12 @@
     {
       "title": "Die Funktion hinter dem Verhalten",
       "prompt": "Ein Kind lächelt und erledigt Aufgaben trotz großer innerer Anspannung. Ein anderes verlässt den Raum. Ein drittes wird laut, sobald es eine Aufgabe vorgelegt bekommt.",
-      "question": "Welche Deutung verbindet diese Verhaltensweisen mit den drei Geschichten?",
+      "question": "Was haben diese unterschiedlichen Reaktionen gemeinsam?",
       "options": [
-        "Den unterschiedlichen Hilfebedarf an der Dauer und Häufigkeit der Unterbrechungen schulischer Mitarbeit festmachen.",
-        "Die äußere Anpassung des ersten Kindes als Kriterium für die Abstufung der emotionalen Belastung nutzen.",
-        "Die verschiedenen Schutzreaktionen als Unterscheidungsmerkmal für die Art der zugrunde liegenden belastenden Erfahrungen betrachten.",
-        "Die unterschiedlichen Reaktionen lassen sich als mögliche Versuche verstehen, Belastung zu bewältigen; ihre jeweilige Funktion ist zu erkunden."
+        "Wie lange und wie oft die Kinder ihre Mitarbeit unterbrechen, zeigt, wie viel Hilfe sie jeweils brauchen.",
+        "Wie gut sich das erste Kind äußerlich anpasst, zeigt, wie stark es emotional belastet ist.",
+        "An den verschiedenen Schutzreaktionen lässt sich erkennen, welche Art von belastender Erfahrung dahintersteht.",
+        "Alle Reaktionen können Versuche sein, mit einer Belastung umzugehen. Welche Funktion sie erfüllen, sollte genauer erkundet werden."
       ],
       "correct": [
         3
@@ -65,12 +65,12 @@
     {
       "title": "Äußere Sicherheit ist mehr als ein ruhiger Raum",
       "prompt": "Ein Kind reagiert auf Stoffe und Geräusche empfindlich; ein zweites fürchtet den Schulweg; ein drittes erlebt bestimmte mathematische Anforderungen als bedrohlich.",
-      "question": "Welche Maßnahmen berücksichtigen die unterschiedlichen Ausgangslagen im Sinne der drei Geschichten?",
+      "question": "Was kann den drei Kindern helfen, mehr Sicherheit zu erleben?",
       "options": [
-        "Beim dritten Kind erkunden, welche Beziehungen und Lernbedingungen die Alarmreaktionen verstärken oder vermindern.",
-        "Beim ersten Kind gemeinsam eine sinnesfreundliche Lernumgebung entwickeln.",
-        "Bei allen Kindern verlässliche Abläufe und erreichbare Schritte mit dem individuellen Bedarf abstimmen.",
-        "Beim zweiten Kind die Dauer der schulischen Anwesenheit als Maßstab für die erlebte Sicherheit wählen."
+        "Beim dritten Kind wird erkundet, welche Beziehungen und Lernbedingungen seine Alarmreaktionen verstärken oder abschwächen.",
+        "Das erste Kind gestaltet gemeinsam mit der Fachkraft eine Umgebung, die zu seiner Sinneswahrnehmung passt.",
+        "Bei allen Kindern werden verlässliche Abläufe und erreichbare Schritte auf ihre individuellen Bedürfnisse abgestimmt.",
+        "Wie lange sich das zweite Kind in der Schule aufhält, zeigt, wie sicher es sich dort fühlt."
       ],
       "correct": [
         0,
@@ -83,12 +83,12 @@
     {
       "title": "Ein Zeichen statt vieler Worte",
       "prompt": "Tessa findet schwer eine passende Bezeichnung für ihre Gefühle. Nele entwickelt eine Farbsprache. Simon nutzt Figuren aus seiner Lebenswelt.",
-      "question": "Welche Gemeinsamkeit der drei Zugänge ist fachlich bedeutsam?",
+      "question": "Was haben diese drei Möglichkeiten, sich auszudrücken, gemeinsam?",
       "options": [
-        "Die Ausdrucksformen dienen dazu, die Belastung der Kinder über verschiedene Methoden hinweg auf einer gemeinsamen Skala zu erfassen.",
-        "Die Bilder bieten feste Bedeutungszuordnungen, die die Fachperson als Orientierung an das jeweilige Kind vermittelt.",
-        "Die Fachperson greift die Ausdrucksform des jeweiligen Kindes auf und entwickelt daraus eine gemeinsame Verständigung über sein Erleben.",
-        "Die Ausdrucksformen erlauben eine fachliche Einordnung der Entstehung der Belastung anhand der gewählten Symbole."
+        "Mit den verschiedenen Ausdrucksformen lässt sich die Belastung aller Kinder auf derselben Skala messen.",
+        "Die Bilder haben feste Bedeutungen, welche die Fachkraft dem Kind erklärt.",
+        "Die Fachkraft greift die Ausdrucksform des Kindes auf. So finden beide eine gemeinsame Sprache für sein Erleben.",
+        "Die gewählten Symbole geben Auskunft darüber, wie die Belastung entstanden ist."
       ],
       "correct": [
         2
@@ -99,11 +99,11 @@
     {
       "title": "Wenn Erwachsene mitschwingen",
       "prompt": "Ein Elternteil bemerkt beim Lernen die eigene Anspannung. Ein Kind beobachtet aufmerksam die Stimmung und versucht, den Erwachsenen zu beruhigen.",
-      "question": "Welche Reaktionen entsprechen dem gemeinsamen systemischen Blick?",
+      "question": "Welche Reaktionen entlasten das Kind von der Verantwortung für die Gefühle des Erwachsenen?",
       "options": [
         "„Du hast ein gutes Gespür für meine Stimmung. Hilf mir, dass wir beide ruhig bleiben.“",
         "„Ich merke, dass ich gerade angespannt bin. Ich mache eine kurze Pause und dann überlegen wir gemeinsam weiter.“",
-        "Die eigenen Belastungen mit geeigneten erwachsenen Bezugspersonen oder Fachleuten bearbeiten, um das Kind im Alltag zu entlasten.",
+        "Der Elternteil bespricht seine Belastungen mit geeigneten Erwachsenen oder Fachleuten, um das Kind im Alltag zu entlasten.",
         "„Ich bin angespannt, weil mir dein Lernen wichtig ist. Zeig mir mit der nächsten Aufgabe, dass ich mir weniger Sorgen machen kann.“"
       ],
       "correct": [
@@ -116,12 +116,12 @@
     {
       "title": "Was brauchen Kinder vor dem Lernen?",
       "prompt": "Ein Kind kommt nach einem belastenden Schultag zur Förderung. Es wirkt aufgewühlt, reagiert empfindlich auf Geräusche und findet schwer in die erste Aufgabe.",
-      "question": "Welche Ansätze lassen sich aus den Praxistipps für den unmittelbaren Lerneinstieg ableiten, ohne einen Therapiebedarf zu unterstellen?",
+      "question": "Was hilft dem Kind beim Ankommen, ohne gleich einen Therapiebedarf anzunehmen?",
       "options": [
-        "Eine kurze freiwillige, individuell passende Ankommensphase anbieten und beobachten, was dem Kind hilft.",
-        "Im Gespräch das Erleben möglichst genau versprachlichen lassen und danach mit der ersten Aufgabe beginnen.",
-        "Mit einer kurzen fachlichen Leistungsaufgabe den aktuellen Lernstand ermitteln und anschließend die passende Ankommensphase wählen.",
-        "Gemeinsam die störenden Reize und den nächsten überschaubaren Arbeitsschritt klären."
+        "Die Fachkraft bietet dem Kind eine freiwillige, passende Ankommensphase an und beobachtet, was ihm hilft.",
+        "Die Fachkraft lässt das Kind sein Erleben möglichst genau beschreiben. Danach beginnt es mit der ersten Aufgabe.",
+        "Eine kurze Leistungsaufgabe zeigt den aktuellen Lernstand. Anschließend wählt die Fachkraft die passende Ankommensphase.",
+        "Die Fachkraft klärt gemeinsam mit dem Kind, welche Reize stören und welcher kleine Arbeitsschritt als Nächstes möglich ist."
       ],
       "correct": [
         0,
@@ -133,12 +133,12 @@
     {
       "title": "Emotional entlastet und fachlich gefördert",
       "prompt": "Ein Kind beteiligt sich nach einer Phase emotionaler Stabilisierung wieder am Unterricht. Bei ruhigen Mengenaufgaben zeigen sich jedoch weiterhin grundlegende Unsicherheiten.",
-      "question": "Welche nächsten Schritte ergeben sich aus dem Vergleich von Tessa, Nele und Simon?",
+      "question": "Wie sollte die weitere Förderung aussehen?",
       "options": [
-        "Die emotionalen Fortschritte getrennt von den verbleibenden mathematischen Lernzielen betrachten.",
-        "Den Bedarf an gezielter Förderung des Mengenverständnisses anhand der aktuellen Leistungen prüfen.",
-        "Die fachliche Befundung im nächsten Schritt an eine abgeschlossene emotionale Stabilisierung knüpfen.",
-        "Die emotionale Unterstützung entsprechend dem Verlauf abstimmen, statt sie am Erreichen einer bestimmten Rechennote auszurichten."
+        "Die emotionalen Fortschritte und die noch offenen mathematischen Lernziele werden getrennt betrachtet.",
+        "Anhand der aktuellen Leistungen wird geprüft, ob das Mengenverständnis gezielt gefördert werden sollte.",
+        "Die fachliche Diagnostik findet erst statt, wenn die emotionale Stabilisierung abgeschlossen ist.",
+        "Die emotionale Unterstützung richtet sich nach der Entwicklung des Kindes, nicht nach einer bestimmten Rechennote."
       ],
       "correct": [
         0,
@@ -151,12 +151,12 @@
     {
       "title": "Ein Team mit einem gemeinsamen Blick",
       "prompt": "Bei einem Kind sind Rechenschwierigkeiten, ausgeprägte Angst und familiäre Belastungen bekannt. Lerntherapie, Schule und eine psychotherapeutische Fachperson sind beteiligt.",
-      "question": "Welche Vorgehensweise verbindet die Erkenntnisse aus den drei Geschichten besonders gut?",
+      "question": "Wie können die Beteiligten sinnvoll zusammenarbeiten?",
       "options": [
-        "Die jeweilige Beobachtungsperspektive, Zuständigkeit und Belastung des Kindes gemeinsam berücksichtigen und Ziele aufeinander abstimmen.",
-        "Jede Fachperson arbeitet nach ihren bisherigen Zielen weiter; die Familie koordiniert die verschiedenen Anforderungen im Alltag.",
-        "Alle Fachpersonen richten ihre Verlaufskontrolle auf ein gemeinsames schulisches Leistungskriterium aus, um die Fortschritte vergleichbar zu machen.",
-        "Eine beteiligte Stelle legt aus ihren Befunden die fachlichen und emotionalen Ziele fest; die übrigen Beteiligten richten ihre Maßnahmen danach aus."
+        "Sie berücksichtigen die unterschiedlichen Beobachtungen, Zuständigkeiten und die Belastung des Kindes. Ihre Ziele stimmen sie aufeinander ab.",
+        "Jede Fachperson arbeitet nach ihren bisherigen Zielen weiter. Die Familie koordiniert alle Anforderungen im Alltag.",
+        "Alle Fachpersonen messen den Fortschritt an demselben schulischen Leistungskriterium.",
+        "Eine Stelle legt anhand ihrer Befunde die fachlichen und emotionalen Ziele fest. Die übrigen richten ihre Maßnahmen danach aus."
       ],
       "correct": [
         0

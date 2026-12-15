@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "b1c7079a73040452d42cba3e8caa6d0ee061a231d61e880c5b5ba6d7371cf2a7",
+  "questionVersion": "7ae86d862a15b648c0a1532e8c782251b29e8c30c162842abde304b950dcc1ff",
   "questions": [
     {
       "title": "Wenn die Hilfe selbst zur Hürde wird",
-      "prompt": "Nele hat Befunde zu Legasthenie und Dyskalkulie. Auch in der vertraulich gestalteten Praxis klammert sie sich an ihre Mutter und meidet den Trainingsraum.",
-      "question": "Welche Folgerungen sind aus den Beobachtungen für die weitere Planung begründet?",
+      "prompt": "Bei Nele wurden Legasthenie und Dyskalkulie festgestellt. Auch in der vertraut gestalteten Praxis klammert sie sich an ihre Mutter und möchte nicht in den Trainingsraum.",
+      "question": "Was bedeutet das für die weitere Begleitung?",
       "options": [
-        "Das Ausmaß der Angst und die Bedingungen, unter denen Nele sich sicher erlebt, brauchen eine eigene Abklärung.",
-        "Die Schwierigkeiten beim Betreten des Trainingsraums als Hinweis nutzen, dass die Rechen- und Schreibbefunde die Angst abbilden.",
-        "Die bisherige Lerntherapie in kürzere, gleichartig aufgebaute Präsenztermine aufteilen und ihre Mitarbeit zum Ausgangspunkt der weiteren Hilfeplanung machen.",
-        "Die nachgewiesenen Lernschwierigkeiten bleiben ein Förderthema, auch wenn ein anderes Bedürfnis vorübergehend Vorrang erhält."
+        "Es ist wichtig, Neles Angst genauer zu verstehen und herauszufinden, wann sie sich sicher fühlt.",
+        "Neles Schwierigkeiten beim Betreten des Trainingsraums zeigen, dass ihre Rechen- und Schreibbefunde ihre Angst widerspiegeln.",
+        "Die Lerntherapie wird in kürzere, gleich aufgebaute Präsenztermine aufgeteilt. Die weitere Hilfe richtet sich danach, wie gut Nele mitarbeitet.",
+        "Die Lernschwierigkeiten bleiben ein Thema, auch wenn ein anderes Bedürfnis vorübergehend wichtiger ist."
       ],
       "correct": [
         0,
@@ -30,12 +30,12 @@
     {
       "title": "Wenn der Körper spricht",
       "prompt": "Ein Kind hat regelmäßig Bauchschmerzen am Schulmorgen. Am Wochenende sind sie seltener. Die Eltern fragen, ob es sich um Schulangst handelt.",
-      "question": "Welche Vorgehensweise ist fachlich angemessen?",
+      "question": "Wie lässt sich verantwortungsvoll mit diesen Beschwerden umgehen?",
       "options": [
-        "Aus dem zeitlichen Muster auf eine psychosomatische Ursache schließen und die seelische Abklärung vorziehen.",
-        "Medizinisch abklären und das emotionale Erleben nach Abschluss der Behandlung betrachten.",
-        "Schulische Anforderungen verändern und anhand der Wirkung die Ursache der Beschwerden bestimmen.",
-        "Körperliche Ursachen medizinisch abklären und zugleich die zeitlichen und situativen Zusammenhänge der Beschwerden erkunden."
+        "Das zeitliche Muster spricht für eine psychosomatische Ursache. Deshalb wird zuerst die seelische Belastung abgeklärt.",
+        "Die körperlichen Beschwerden werden medizinisch abgeklärt. Das emotionale Erleben wird erst nach Abschluss der Behandlung betrachtet.",
+        "Die schulischen Anforderungen werden verändert. Ihre Wirkung zeigt, welche Ursache die Beschwerden haben.",
+        "Körperliche Ursachen werden medizinisch abgeklärt. Gleichzeitig wird erkundet, wann und in welchen Situationen die Beschwerden auftreten."
       ],
       "correct": [
         3
@@ -45,13 +45,13 @@
     },
     {
       "title": "Abwehr hat verschiedene Gesichter",
-      "prompt": "Vier Kinder zeigen im Zusammenhang mit belastenden Lernanforderungen unterschiedliches Verhalten. Die Beispiele sollen mögliche Funktionen veranschaulichen; sie erlauben keine Diagnose.",
-      "question": "Welche Zuordnungen entsprechen Anna Freuds Abwehrmechanismen, wie sie im Buch erläutert werden?",
+      "prompt": "Vier Kinder reagieren unterschiedlich auf belastende Lernanforderungen. Ihre Reaktionen können verschiedene Funktionen haben. Eine Diagnose lässt sich daraus nicht ableiten.",
+      "question": "Welche Beispiele passen zu den Abwehrmechanismen nach Anna Freud, die im Buch vorgestellt werden?",
       "options": [
-        "Ein Kind spricht unter Druck wieder deutlich kleinkindhafter – Regression.",
-        "Ein Kind schafft durch fachliche Erklärungen über seine Schwierigkeiten Abstand zum eigenen belastenden Erleben – Intellektualisierung.",
-        "Ein Kind überspielt die Angst vor einer Blamage mit einer besonders demonstrativen Clownrolle – Überkompensation.",
-        "Ein Kind entlädt nach dem Unterricht seinen Ärger zu Hause bei den Geschwistern – Projektion."
+        "Ein Kind spricht unter Druck wieder wie ein viel jüngeres Kind. Das ist ein Beispiel für Regression.",
+        "Ein Kind erklärt seine Schwierigkeiten fachlich, um Abstand zu seinen belastenden Gefühlen zu gewinnen. Das ist Intellektualisierung.",
+        "Ein Kind überspielt die Angst vor einer Blamage, indem es besonders auffällig den Clown spielt. Das ist Überkompensation.",
+        "Ein Kind lässt nach der Schule seinen Ärger an den Geschwistern aus. Das ist Projektion."
       ],
       "correct": [
         0,
@@ -64,12 +64,12 @@
     {
       "title": "Ein anderer Ort für dieselbe Lernaufgabe",
       "prompt": "Bei Nele werden Mathematik und Rechtschreibung zeitweise online zu Hause gefördert. In der Praxis stehen andere Übungen und therapeutische Arbeit im Vordergrund.",
-      "question": "Was ist der fachliche Gedanke hinter dieser Anpassung?",
+      "question": "Warum wurden Neles Lernorte unterschiedlich gewählt?",
       "options": [
-        "Die Präsenztermine dienen dem schrittweisen Aufbau einer höheren Trennungstoleranz, gemessen an der Dauer der Abwesenheit ihrer Mutter.",
-        "Der Wechsel zum Online-Unterricht dient der Unterscheidung zwischen einer angstbedingten und einer neurobiologischen Ursache der Lernprobleme.",
-        "Die Trennung der Lernorte ermöglicht, fachliche Förderung fortzuführen und zugleich belastende Verknüpfungen mit dem Praxisbesuch zu verändern.",
-        "Die Lernorte werden nach dem Bedarf an räumlichem Material für Mathematik und schriftsprachlichen Übungen für Deutsch verteilt."
+        "In der Praxis lernt Nele schrittweise, die Trennung auszuhalten. Der Fortschritt wird an der Abwesenheitsdauer ihrer Mutter gemessen.",
+        "Der Online-Unterricht zeigt, ob Neles Lernschwierigkeiten durch Angst oder neurobiologisch bedingt sind.",
+        "Nele kann zu Hause fachlich weiterlernen. Gleichzeitig lassen sich in der Praxis die belastenden Verknüpfungen mit dem Besuch verändern.",
+        "Die Lernorte richten sich danach, wo räumliches Rechenmaterial und Übungen zur Rechtschreibung besser eingesetzt werden können."
       ],
       "correct": [
         2
@@ -80,12 +80,12 @@
     {
       "title": "Ein Erlebnis und sein Echo",
       "prompt": "Nach einem überwältigenden Erlebnis treten bei einem Kind ungewollte Erinnerungsbilder auf. Eine vertraute Stimme versetzt es plötzlich in starke Anspannung.",
-      "question": "Welche Unterscheidungen greifen die Begriffserklärungen des Buches auf?",
+      "question": "Welche Aussagen passen zu den Begriffserklärungen im Buch?",
       "options": [
-        "Der heutige Reiz und das frühere belastende Ereignis sind als zwei unterschiedliche Aspekte der Reaktion zu betrachten.",
-        "Intrusionen beschreiben das ungewollte Wiederauftauchen von Erinnerungsinhalten oder damit verbundenem Erleben.",
-        "Die körperliche Reaktion ist auch dann ernst zu nehmen, wenn die gegenwärtige Situation keine entsprechende äußere Bedrohung enthält.",
-        "Retraumatisierung bezeichnet die bewusste sprachliche Rekonstruktion einer früheren Belastung als Teil der Befunderhebung."
+        "Der heutige Auslöser und das frühere belastende Ereignis sind zwei verschiedene Aspekte der Reaktion.",
+        "Intrusionen sind Erinnerungen oder damit verbundene Erlebnisse, die ungewollt wieder auftauchen.",
+        "Die körperliche Reaktion verdient Beachtung, auch wenn gerade keine entsprechende äußere Gefahr besteht.",
+        "Retraumatisierung bedeutet, dass jemand zur Befunderhebung bewusst über eine frühere Belastung spricht."
       ],
       "correct": [
         0,
@@ -98,12 +98,12 @@
     {
       "title": "Ein Bild aus mehreren Symptombereichen",
       "prompt": "Ein Kind berichtet von wiederkehrenden belastenden Träumen, meidet einen Ort, der an das Erlebnis erinnert, und erschrickt auffällig leicht.",
-      "question": "Welche Zuordnungen entsprechen dem im Buch dargestellten Überblick über PTBS und die zusätzlichen Merkmale der komplexen PTBS?",
+      "question": "Welche Zuordnungen zu PTBS und komplexer PTBS stimmen?",
       "options": [
-        "Belastende Träume mit Bezug zum Ereignis – Wiedererleben.",
-        "Meiden eines Erinnerungsortes – Übererregung.",
-        "Erhöhte Schreckhaftigkeit – Übererregung.",
-        "Störungen der Emotionsregulation – im Buch genannter zusätzlicher Bereich der Selbstorganisation bei komplexer PTBS nach ICD-11."
+        "Belastende Träume über das Ereignis gehören zum Wiedererleben.",
+        "Das Meiden eines Ortes, der an das Ereignis erinnert, gehört zur Übererregung.",
+        "Eine erhöhte Schreckhaftigkeit gehört zur Übererregung.",
+        "Schwierigkeiten bei der Emotionsregulation gehören nach ICD-11 zu den zusätzlichen Merkmalen der komplexen PTBS."
       ],
       "correct": [
         0,
@@ -116,12 +116,12 @@
     {
       "title": "Was der Trauma-Trichter verdeutlicht",
       "prompt": "Zwei Kinder erleben eine vergleichbare Belastung. Eines findet mit Unterstützung rasch wieder in seinen Alltag, das andere reagiert über längere Zeit angespannt und zieht sich zurück.",
-      "question": "Welche Aspekte sind für das Verständnis der unterschiedlichen Verläufe relevant?",
+      "question": "Was hilft, die unterschiedlichen Reaktionen der Kinder zu verstehen?",
       "options": [
-        "Die verfügbaren Bewältigungsmöglichkeiten und die Unterstützung vor und nach dem Ereignis.",
-        "Die Belastungsintensität und die Bedeutung des Erlebten für das jeweilige Kind.",
-        "Die äußerlich beobachtbare Belastungsintensität als gemeinsames Maß für den jeweiligen Unterstützungsbedarf der beiden Kinder.",
-        "Frühere Erfahrungen und wiederkehrende Belastungen im weiteren Umfeld."
+        "Welche Möglichkeiten hatten die Kinder, mit der Belastung umzugehen? Welche Unterstützung hatten sie vor und nach dem Ereignis?",
+        "Wie stark war die Belastung, und welche Bedeutung hatte das Erlebte für das jeweilige Kind?",
+        "Wie stark war die von außen beobachtbare Belastung? Sie dient als gemeinsames Maß für den Hilfebedarf beider Kinder.",
+        "Welche früheren Erfahrungen und wiederkehrenden Belastungen spielen im Umfeld eine Rolle?"
       ],
       "correct": [
         0,
@@ -135,12 +135,12 @@
     {
       "title": "Nele findet ihre eigene Sprache",
       "prompt": "Eine Fachkraft möchte Gefühle mit einer Zahlenskala erfassen. Nele lehnt Zahlen ab, beschreibt aber farbige Veränderungen ihres Körpererlebens sehr genau.",
-      "question": "Welche Entscheidung passt zu der im Buch geschilderten Vorgehensweise?",
+      "question": "Wie geht die Fachkraft in Neles Geschichte damit um?",
       "options": [
-        "Die Farben auf eine vorab festgelegte Skala übertragen, damit die Einschätzung mit der anderer Kinder vergleichbar ist.",
-        "Nele zunächst ein alternatives Zahlenmaterial anbieten, mit dem sie ihre Zustände anhand des Launometers einordnen lernt.",
-        "Die individuellen Farbbeschreibungen nutzen, um mit Nele ihre Zustände und Veränderungen zu erkunden.",
-        "Die Farbwechsel nutzen, um einzelne Symptome einer standardisierten Traumafolgeskala zuzuordnen."
+        "Sie überträgt die Farben auf eine feste Skala, damit Neles Angaben mit denen anderer Kinder vergleichbar sind.",
+        "Sie bietet Nele anderes Zahlenmaterial an, damit Nele ihre Gefühle mithilfe des Launometers einordnen lernt.",
+        "Sie nutzt Neles eigene Farbsprache, um mit ihr gemeinsam ihre Gefühle und deren Veränderungen zu erkunden.",
+        "Sie ordnet die Farbwechsel einzelnen Symptomen auf einer standardisierten Traumafolgeskala zu."
       ],
       "correct": [
         2
@@ -151,12 +151,12 @@
     {
       "title": "Das schwingende Mobile",
       "prompt": "Ein Elternteil begleitet ein Kind mit ausgeprägter Schulangst morgens sehr eng. Ein Geschwisterkind erlebt weniger gemeinsame Zeit. Die Schule erhöht wegen der Fehlzeiten den Druck.",
-      "question": "Welche Überlegungen greifen die systemische Metapher auf?",
+      "question": "Was verdeutlicht das Mobile in dieser Situation?",
       "options": [
-        "Eine abgestimmte Hilfeplanung bezieht bei Bedarf mehrere Fachstellen ein und überprüft die Auswirkungen auf das System.",
-        "Die jeweiligen Reaktionen verändern die Bedingungen, unter denen das Kind und sein Umfeld mit der Belastung umgehen.",
-        "Die Veränderung der schulischen Anwesenheit als gemeinsames Verlaufsmaß für die Belastung von Kind, Familie und Schule festlegen.",
-        "Auch die Bedürfnisse der Geschwister und die Belastung der Erwachsenen gehören in den gemeinsamen Blick."
+        "Bei Bedarf stimmen mehrere Fachstellen ihre Hilfen ab und beobachten, was sich dadurch im Umfeld verändert.",
+        "Die Reaktionen der einzelnen Beteiligten verändern die Bedingungen, unter denen alle mit der Belastung umgehen.",
+        "Die schulische Anwesenheit zeigt, wie sich die Belastung des Kindes, der Familie und der Schule entwickelt.",
+        "Auch die Bedürfnisse der Geschwister und die Belastung der Erwachsenen sind wichtig."
       ],
       "correct": [
         0,
@@ -169,12 +169,12 @@
     {
       "title": "Eine hilfreiche Erfahrung weitergeben?",
       "prompt": "Neles Mutter hat erlebt, dass ihr die Konfrontation mit Angst im Rahmen einer Therapie geholfen hat. Bei ihrer Tochter führt ein vergleichbares Drängen zu deutlicher Überforderung.",
-      "question": "Was folgt aus diesem Unterschied für eine verantwortungsvolle Begleitung?",
+      "question": "Was bedeutet der Unterschied zwischen Mutter und Tochter für Neles Begleitung?",
       "options": [
-        "Die bei Nele beobachtete Überforderung als Argument für eine Behandlung mit Schwerpunkt auf Beruhigung statt weiterer Abklärung verwenden.",
-        "Das Ausmaß der Anspannung als zentrales Kriterium verwenden, um zu beurteilen, wie wirksam die Konfrontation für Nele ist.",
-        "Aus der positiven Erfahrung der Mutter eine gemeinsame Strategie für den Umgang mit Angst entwickeln und diese für Nele in kleinere Konfrontationsschritte übersetzen.",
-        "Neles Erleben, Sicherheit und Belastbarkeit mit qualifizierten Fachpersonen betrachten und daraus Indikation und Gestaltung weiterer Maßnahmen ableiten."
+        "Neles Überforderung spricht dafür, sie vor allem zu beruhigen, statt ihren weiteren Behandlungsbedarf abzuklären.",
+        "Wie stark Nele angespannt ist, dient als wichtigstes Maß dafür, wie gut eine Konfrontation bei ihr wirkt.",
+        "Die hilfreiche Erfahrung der Mutter wird auf Nele übertragen. Die Konfrontation findet bei ihr in kleineren Schritten statt.",
+        "Qualifizierte Fachpersonen betrachten Neles Erleben, Sicherheit und Belastbarkeit. Darauf stimmen sie die weiteren Maßnahmen ab."
       ],
       "correct": [
         3
@@ -185,12 +185,12 @@
     {
       "title": "Zwei Funktionen eines Symptoms",
       "prompt": "Ein Kind vermeidet eine angstauslösende Situation. Es erlebt dadurch unmittelbare innere Entlastung und erhält zusätzlich intensive Zuwendung seiner Bezugsperson.",
-      "question": "Welche Zuordnungen und Aussagen entsprechen dem im Buch beschriebenen Krankheitsgewinn?",
+      "question": "Was gehört zum primären und was zum sekundären Krankheitsgewinn?",
       "options": [
-        "Der Wunsch nach Zuwendung – primärer Krankheitsgewinn, da er ein inneres Bedürfnis beschreibt.",
-        "Das zeitgleiche Leiden an der Angst und ihr kurzfristiger Nutzen sind miteinander vereinbar.",
-        "Die innere Entlastung durch das Fernbleiben – primärer Krankheitsgewinn.",
-        "Die zusätzliche Zuwendung – sekundärer Krankheitsgewinn."
+        "Der Wunsch nach Zuwendung gehört zum primären Krankheitsgewinn, weil er ein inneres Bedürfnis ist.",
+        "Ein Kind kann unter seiner Angst leiden und trotzdem kurzfristig von einem Symptom profitieren.",
+        "Die innere Entlastung durch das Fernbleiben gehört zum primären Krankheitsgewinn.",
+        "Die zusätzliche Zuwendung gehört zum sekundären Krankheitsgewinn."
       ],
       "correct": [
         1,
@@ -203,12 +203,12 @@
     {
       "title": "Sicherheit, die auch ohne Angst erreichbar ist",
       "prompt": "Ein Kind sucht bei Anspannung sehr viel Nähe. Sobald es ruhiger wird, ziehen sich die Erwachsenen wieder ihren Aufgaben zu. Das Kind erlebt Trennung als bedrohlich.",
-      "question": "Welche Fragen verbinden verlässliche Nähe, passende Schritte in Richtung Eigenständigkeit und den Blick auf die Beziehungsmuster im Sinne von Neles Geschichte?",
+      "question": "Wie lassen sich verlässliche Nähe und mehr Eigenständigkeit miteinander verbinden?",
       "options": [
-        "Welche kleinen Schritte in Richtung Eigenständigkeit sind für das Kind bei tragfähiger Sicherheit bewältigbar?",
-        "Wie lässt sich Zuwendung gezielt an Fortschritte bei der Eigenständigkeit knüpfen?",
-        "Welche Belastungs- und Beziehungsmuster sollten mit den beteiligten Fachpersonen gemeinsam verstanden werden?",
-        "Wie lässt sich verlässliche Nähe auch außerhalb von Angstsituationen im Alltag erleben?"
+        "Welche kleinen Schritte in Richtung Eigenständigkeit traut sich das Kind bei ausreichender Sicherheit zu?",
+        "Wie lässt sich die Zuwendung an Fortschritte bei der Eigenständigkeit knüpfen?",
+        "Welche Belastungen und Beziehungsmuster sollten die beteiligten Fachpersonen gemeinsam erkunden?",
+        "Wie kann das Kind auch dann verlässliche Nähe erleben, wenn es gerade keine Angst hat?"
       ],
       "correct": [
         0,

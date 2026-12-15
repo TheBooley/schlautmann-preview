@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "2ba0635b8b25abe54581d07044948165dfbb706659848cffaa15b25e73f355bf",
+  "questionVersion": "efdb8192b4de9d84fb6fc3843ca66cca724a89809029dac870d67e23c0156bfa",
   "questions": [
     {
       "title": "Feine Fühler und ihre Grenzen",
       "prompt": "Tessa erlebt bestimmte Stoffe, Licht und Geräusche intensiv. In ruhiger Umgebung arbeitet sie konzentrierter. Im Buch wird sie als hochsensibel beschrieben.",
-      "question": "Welche fachlichen Einordnungen entsprechen dem Abschnitt über Sensory Processing Sensitivity (SPS)?",
+      "question": "Welche Aussagen passen zum Abschnitt über Hochsensibilität (SPS)?",
       "options": [
-        "Individuell passende Reizreduktion und Pausen sind sinnvolle Ansatzpunkte für die beobachtete Belastung.",
-        "Die Verbesserung bei Reizreduktion eignet sich zur Differenzialdiagnose zwischen SPS und ADHS.",
-        "SPS beschreibt im Buch eine Störung der Reizverarbeitung im Bereich der neuronalen Entwicklungsstörungen.",
-        "SPS bezeichnet ein Persönlichkeitsmerkmal, das unabhängig von einer klinischen Diagnose beschrieben werden kann."
+        "Weniger Reize und passende Pausen können Tessa entlasten.",
+        "Dass es ihr bei weniger Reizen besser geht, hilft dabei, SPS von ADHS diagnostisch zu unterscheiden.",
+        "Das Buch beschreibt SPS als Störung der Reizverarbeitung im Bereich der neuronalen Entwicklungsstörungen.",
+        "SPS beschreibt ein Persönlichkeitsmerkmal, unabhängig von einer klinischen Diagnose."
       ],
       "correct": [
         0,
@@ -29,13 +29,13 @@
     },
     {
       "title": "Wenn Rechnen und Fühlen zusammenkommen",
-      "prompt": "Tessa hat eine Dyskalkulie und erlebt gleichzeitig viele Sinnes- und Beziehungseindrücke sehr intensiv. Beim Rechnen verliert sie unter Belastung den Faden.",
-      "question": "Welche Überlegungen verbinden die neurobiologischen und emotionalen Aspekte ihrer Geschichte?",
+      "prompt": "Tessa hat eine Dyskalkulie. Gleichzeitig nimmt sie viele Sinneseindrücke und Stimmungen sehr intensiv wahr. Unter Belastung verliert sie beim Rechnen den Faden.",
+      "question": "Welche Aspekte sollten bei Tessa gemeinsam betrachtet werden?",
       "options": [
-        "Die familiäre Belastung ist eine zusätzliche Herausforderung, die neben dem fachlichen Förderbedarf zu berücksichtigen ist.",
-        "Den Lernzuwachs bei verringerter Reizbelastung als Maß für den Entwicklungsstand der numerischen Basisfähigkeiten verwenden.",
-        "Das Leistungsvermögen in verschiedenen Situationen liefert Hinweise darauf, wie fachliche Anforderungen und Belastungsbedingungen zusammenwirken.",
-        "Die im Buch erläuterte Rolle des intraparietalen Sulcus gehört zur Betrachtung der numerischen Verarbeitung."
+        "Neben ihrem fachlichen Förderbedarf ist auch die familiäre Belastung wichtig.",
+        "Wie stark Tessa bei weniger Reizen dazulernt, zeigt, wie weit ihre grundlegenden Rechenfähigkeiten entwickelt sind.",
+        "Tessas Leistung in verschiedenen Situationen zeigt, wie Lernanforderungen und Belastung zusammenwirken können.",
+        "Die im Buch beschriebene Rolle des intraparietalen Sulcus gehört zur Betrachtung der Zahlenverarbeitung."
       ],
       "correct": [
         0,
@@ -48,12 +48,12 @@
     {
       "title": "Die Dusche aus bunten Farben",
       "prompt": "Ein Kind antwortet auf die Frage nach seinem Gefühl mit „Ich weiß nicht“. Nach einer ruhigen Pause gelingt es ihm, mehrere Körperempfindungen und Gefühle genauer zu benennen.",
-      "question": "Welche Deutung passt zur Metapher und zur beschriebenen Entwicklung bei Tessa am besten?",
+      "question": "Welche Erklärung passt am besten zur Metapher der bunten Dusche?",
       "options": [
-        "Die anfängliche Antwort weist auf eine situationsübergreifende Schwierigkeit beim Wahrnehmen eigener Gefühle hin.",
-        "Die Metapher veranschaulicht, wie viele gleichzeitige Eindrücke den Zugang zu einzelnen Empfindungen und ihrer sprachlichen Beschreibung erschweren.",
-        "Die differenziertere Antwort entsteht vor allem dadurch, dass die ruhige Umgebung die zuvor empfundenen Gefühle verdrängt.",
-        "Die Pause dient vor allem dem Aufbau des sprachlichen Wortschatzes, mit dem das Kind seine Gefühle beschreibt."
+        "Die erste Antwort zeigt, dass das Kind in unterschiedlichen Situationen Schwierigkeiten hat, seine eigenen Gefühle wahrzunehmen.",
+        "Viele gleichzeitige Eindrücke erschweren es dem Kind, einzelne Empfindungen wahrzunehmen und zu benennen.",
+        "In der ruhigen Umgebung werden die vorher empfundenen Gefühle verdrängt. Deshalb antwortet das Kind genauer.",
+        "Die Pause dient vor allem dazu, den Wortschatz für Gefühle zu erweitern."
       ],
       "correct": [
         1
@@ -64,12 +64,12 @@
     {
       "title": "Resonanz oder Gewissheit?",
       "prompt": "Eine Lehrkraft nimmt wahr, dass ein Kind nach einem Gespräch angespannt wirkt. Sie spürt selbst Unruhe und vermutet, dass das Kind Angst hat.",
-      "question": "Welche Schritte verbinden Resonanz mit einem differenzierten Verständnis von Empathie?",
+      "question": "Wie kann die Lehrkraft mit ihrer eigenen Resonanz umgehen?",
       "options": [
-        "Die Intensität der eigenen Resonanz als Maß für die Stärke der beim Kind vermuteten Angst verwenden.",
-        "Zwischen unmittelbarem Mitschwingen und dem bewussten Verstehen der Perspektive des Kindes unterscheiden.",
-        "Die Möglichkeit berücksichtigen, dass das eigene Erleben von der tatsächlichen Situation des Kindes abweicht.",
-        "Das eigene Gefühl als Hinweis verstehen und die Vermutung über das Erleben des Kindes offen überprüfen."
+        "Wie stark die Lehrkraft ihre eigene Unruhe spürt, zeigt, wie groß die Angst des Kindes ist.",
+        "Sie unterscheidet zwischen ihrem unmittelbaren Mitschwingen und dem bewussten Versuch, die Perspektive des Kindes zu verstehen.",
+        "Sie bedenkt, dass ihr eigenes Empfinden vom tatsächlichen Erleben des Kindes abweichen kann.",
+        "Sie nimmt ihr Gefühl als Hinweis und erkundet offen, wie das Kind die Situation erlebt."
       ],
       "correct": [
         1,
@@ -81,13 +81,13 @@
     },
     {
       "title": "Zwischen den Stimmungen",
-      "prompt": "Ein Elternteil ist psychisch belastet und bemüht sich, dem Kind eine verlässliche Begleitung zu bieten. Das Kind beobachtet die Stimmung des Erwachsenen sehr aufmerksam und tut sich schwer, eigene Gefühle zu benennen.",
-      "question": "Welche Informationen sind für eine systemische Hilfeplanung besonders wertvoll?",
+      "prompt": "Ein Elternteil ist psychisch belastet und bemüht sich um eine verlässliche Begleitung seines Kindes. Das Kind beobachtet die Stimmung des Erwachsenen sehr aufmerksam. Eigene Gefühle zu benennen fällt ihm schwer.",
+      "question": "Welche Fragen sind für eine systemische Hilfeplanung wichtig?",
       "options": [
-        "Wie sich aus der Stimmung des Kindes die Ursache seiner Dyskalkulie bestimmen lässt.",
-        "Welche Unterstützung dem Erwachsenen hilft, die Verantwortung für seine eigenen Gefühle zu tragen.",
-        "Wie das Kind seine eigenen Gefühle und die wahrgenommenen Stimmungen im Umfeld erlebt.",
-        "Welche verlässlichen Beziehungen und Entlastungsmöglichkeiten der Familie zur Verfügung stehen."
+        "Wie lässt sich aus der Stimmung des Kindes die Ursache seiner Dyskalkulie ableiten?",
+        "Welche Hilfe braucht der Erwachsene, um selbst die Verantwortung für seine Gefühle zu tragen?",
+        "Wie erlebt das Kind seine eigenen Gefühle und die Stimmungen in seinem Umfeld?",
+        "Welche verlässlichen Beziehungen und Möglichkeiten zur Entlastung hat die Familie?"
       ],
       "correct": [
         1,
@@ -100,12 +100,12 @@
     {
       "title": "Zwei Arten von Sicherheit",
       "prompt": "Ein Kind lernt in einer ruhigen Ecke mit angenehmem Licht. Es bleibt jedoch aufmerksam für die Stimmung seiner Bezugsperson und fragt häufig, ob zu Hause alles in Ordnung sei.",
-      "question": "Welche Zuordnungen treffen die im Buch beschriebene doppelte Sicherheit?",
+      "question": "Was gehört zur inneren und was zur äußeren Sicherheit?",
       "options": [
-        "Innere Sicherheit – feste Zeiten und klare äußere Absprachen.",
-        "Innere Sicherheit – klare Beziehungssignale und die Möglichkeit, eigene Gefühle zu erleben und einzuordnen.",
-        "Äußere Sicherheit – verlässliche Abläufe und eine sinnesfreundliche Umgebung.",
-        "Äußere Sicherheit – Gefühle benennen und die Verantwortung dafür bei der erwachsenen Bezugsperson belassen."
+        "Feste Zeiten und klare äußere Absprachen gehören zur inneren Sicherheit.",
+        "Klare Beziehungssignale helfen dem Kind, eigene Gefühle wahrzunehmen und einzuordnen. Das gehört zur inneren Sicherheit.",
+        "Verlässliche Abläufe und eine sinnesfreundliche Umgebung gehören zur äußeren Sicherheit.",
+        "Gefühle zu benennen und die Verantwortung dafür beim Erwachsenen zu lassen gehört zur äußeren Sicherheit."
       ],
       "correct": [
         1,
@@ -116,8 +116,8 @@
     },
     {
       "title": "Mama ist heute traurig",
-      "prompt": "Ein Kind bemerkt die traurige Stimmung seiner Mutter und fragt, ob es etwas tun könne, damit es ihr besser geht.",
-      "question": "Welche Antworten lassen Verantwortung für das Gefühl bei der Erwachsenen und geben dem Kind zugleich Orientierung?",
+      "prompt": "Ein Kind merkt, dass seine Mutter traurig ist. Es fragt, was es tun kann, damit es ihr besser geht.",
+      "question": "Was kann die Mutter sagen, damit das Kind Orientierung bekommt, ohne für ihre Gefühle verantwortlich zu werden?",
       "options": [
         "„Ich bin gerade traurig. Ich kümmere mich um meine Gefühle. Du darfst weiterspielen.“",
         "„Ich merke, dass du meine Stimmung spürst. Bleib bei mir, dann kommen wir beide wieder in eine gute Stimmung.“",
@@ -133,13 +133,13 @@
     },
     {
       "title": "Wenn Sommerregen zu Hagel wird",
-      "prompt": "Ein Elternteil sagt in angespanntem Ton: „Ich weiß, dass du es kannst. Versuch es noch einmal.“ Das Kind wird still und zieht sich zurück. Beim nächsten Versuch in entspannter Atmosphäre probiert es den Lösungsweg aus.",
-      "question": "Welche Überlegungen eignen sich, um die Wirkung der Sprache zu verstehen?",
+      "prompt": "Ein Elternteil sagt angespannt: „Ich weiß, dass du es kannst. Versuch es noch einmal.“ Das Kind wird still und zieht sich zurück. In einer entspannten Situation probiert es beim nächsten Mal den Lösungsweg aus.",
+      "question": "Was zeigt das Beispiel über die Wirkung unserer Worte?",
       "options": [
-        "Die Stimme, die Situation und die Beziehung beeinflussen, wie die Aussage erlebt wird.",
-        "Die Reaktion des Kindes liefert einen Anlass, Absicht und tatsächliche Wirkung getrennt zu betrachten.",
-        "Die entlastende Bedeutung der Worte als Maß dafür verwenden, wie beruhigend die Botschaft für das Kind ist.",
-        "Die unterschiedliche Beteiligung auf eine veränderte Wortbedeutung der wiederholten Aussage zurückführen."
+        "Stimme, Situation und Beziehung beeinflussen, wie das Kind die Aussage erlebt.",
+        "Die Reaktion des Kindes lädt dazu ein, die Absicht des Erwachsenen und die tatsächliche Wirkung getrennt zu betrachten.",
+        "Die ermutigende Bedeutung der Worte zeigt, wie beruhigend sie auf das Kind wirken.",
+        "Dass sich das Kind beim zweiten Mal anders verhält, liegt daran, dass die wiederholten Worte eine andere Bedeutung haben."
       ],
       "correct": [
         0,
@@ -151,12 +151,12 @@
     {
       "title": "Das Haus ohne Dach",
       "prompt": "Ein Kind übernimmt wiederholt gehörte Bewertungen über sich. Jahre später hinterfragt es einzelne dieser Überzeugungen.",
-      "question": "Welche Aussagen greifen die Hausmetapher von Barbara Scholl im Buch auf?",
+      "question": "Was beschreibt die Hausmetapher nach Barbara Scholl?",
       "options": [
-        "Das zunehmende Hinterfragen eröffnet dem Kind zusätzliche Möglichkeiten, solche Vorstellungen neu einzuordnen.",
-        "Auch nach der Entwicklung bewussterer Bewertungsmöglichkeiten bleibt die Wirkung von Sprache auf das Selbstbild bedeutsam.",
-        "Wiederkehrende Worte, Tonfall und Beziehungserfahrungen prägen die Entwicklung innerer Vorstellungen.",
-        "Mit dem Schließen des Daches lösen sich die früher erworbenen Selbstbilder auf."
+        "Wenn das Kind Aussagen zunehmend hinterfragt, kann es frühere Vorstellungen über sich neu einordnen.",
+        "Auch wenn das Kind Aussagen bewusster bewerten kann, beeinflusst Sprache weiterhin sein Selbstbild.",
+        "Wiederkehrende Worte, Tonfall und Beziehungserfahrungen prägen das Bild, das sich das Kind von sich macht.",
+        "Sobald sich das Dach schließt, lösen sich die früher erworbenen Selbstbilder auf."
       ],
       "correct": [
         0,
@@ -169,7 +169,7 @@
     {
       "title": "Worte, die einen nächsten Schritt eröffnen",
       "prompt": "Ein Kind braucht bei einer Aufgabe mehr Zeit als seine Mitschüler. Es macht einen Fehler und schaut zur erwachsenen Person.",
-      "question": "Welche Aussagen beschreiben die Situation und eröffnen einen nächsten Lernschritt, ohne eine Eigenschaft des Kindes festzuschreiben?",
+      "question": "Welche Worte helfen dem Kind weiter, ohne ihm eine Eigenschaft zuzuschreiben?",
       "options": [
         "„Du arbeitest eben sehr gründlich. Deshalb brauchst du länger als die anderen.“",
         "„Schau auf diesen Zwischenschritt. Welchen Rechenweg möchtest du als Nächstes ausprobieren?“",
@@ -185,13 +185,13 @@
     },
     {
       "title": "Die Beobachterrolle",
-      "prompt": "In einer fachlich begleiteten gemeinsamen Einheit übernimmt Tessas Mutter zeitweise stellvertretend eine Rolle. Tessa beobachtet und hält Plüschtiere, die für Gefühle stehen.",
-      "question": "Welche Aussage beschreibt die im Buch geschilderte Stellvertretertechnik und ihre Einordnung am besten?",
+      "prompt": "In einer therapeutisch begleiteten Einheit übernimmt Tessas Mutter zeitweise stellvertretend eine Rolle. Tessa beobachtet und hält Plüschtiere, die für Gefühle stehen.",
+      "question": "Wozu dient die Stellvertretertechnik in Tessas Geschichte?",
       "options": [
-        "Das Vorgehen ist im Buch als individuell gewählte therapeutische Situation beschrieben, in der Tessa aus der Beobachterrolle Zugang zum emotionalen Geschehen erhalten sollte.",
-        "Die Stellvertretung dient dazu, Tessas frühere Erfahrungen anhand der Reaktionen der Mutter zu rekonstruieren.",
-        "Die beobachtete emotionale Resonanz der Tochter dient als Maß dafür, wie weit sich die therapeutische Veränderung der Mutter auf sie überträgt.",
-        "Die stellvertretende Übernahme einer Rolle dient hier in erster Linie der Veränderung der mütterlichen Erziehungsgewohnheiten."
+        "Die individuell gewählte therapeutische Situation soll Tessa ermöglichen, das emotionale Geschehen aus der Beobachterrolle zu erleben.",
+        "An den Reaktionen ihrer Mutter lässt sich rekonstruieren, welche Erfahrungen Tessa früher gemacht hat.",
+        "Tessas emotionale Reaktion zeigt, wie stark sich die therapeutische Veränderung der Mutter auf sie überträgt.",
+        "Die stellvertretende Rolle dient vor allem dazu, die Erziehungsgewohnheiten der Mutter zu verändern."
       ],
       "correct": [
         0
@@ -201,13 +201,13 @@
     },
     {
       "title": "Was verändert sich im Mobile?",
-      "prompt": "Tessa lernt, Gefühle zu benennen und passende Rückzugsmöglichkeiten zu nutzen. Ihre Mutter verändert ihre Sprache, fällt aber in belastenden Momenten in frühere Muster zurück. Tessas Rechenschwierigkeiten bestehen teilweise fort.",
-      "question": "Welche Beobachtungen und Verlaufsziele verbinden die beteiligten Ebenen sinnvoll?",
+      "prompt": "Tessa lernt, Gefühle zu benennen und sich bei Bedarf zurückzuziehen. Ihre Mutter verändert ihre Sprache, fällt unter Belastung aber in alte Muster zurück. Auch Tessas Rechenschwierigkeiten sind noch nicht überwunden.",
+      "question": "Welche Entwicklungen sollten weiter beobachtet werden?",
       "options": [
-        "Die Reizentlastung als gemeinsames Verlaufsmaß für Zahlverständnis und Beziehungsgestaltung nutzen.",
-        "Tessas wachsende Fähigkeit, ihr Erleben einzuordnen und Bedürfnisse auszudrücken, als eigene Entwicklung betrachten.",
-        "Die mathematischen Lernziele anhand der Entwicklung des Zahlverständnisses überprüfen.",
-        "Die Entwicklung von Sprache, Beziehung und Unterstützung im familiären Alltag berücksichtigen."
+        "Wie gut Tessa mit weniger Reizen zurechtkommt, dient als gemeinsames Maß für ihr Zahlverständnis und ihre Beziehungen.",
+        "Wie gut Tessa ihr eigenes Erleben versteht und ihre Bedürfnisse ausdrückt, ist ein eigener Entwicklungsbereich.",
+        "An der Entwicklung ihres Zahlverständnisses lässt sich überprüfen, wie weit sie ihre mathematischen Lernziele erreicht.",
+        "Auch die Sprache, die Beziehungen und die Unterstützung im Familienalltag verdienen Aufmerksamkeit."
       ],
       "correct": [
         1,
