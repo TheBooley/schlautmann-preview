@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "b466a83d09e5ff66397b619c4c1db6018e3ab560c8116628d445de6bb02743bd",
+  "questionVersion": "533271fb897b506540324d6ef367560848aded02067607bddeedfbf6a5c63dde",
   "questions": [
     {
       "title": "Was erzählt uns eine wechselnde Schreibweise?",
-      "prompt": "Ein Kind schreibt ein Wort in einem Text dreimal unterschiedlich. Beim Vorlesen erkennt es das Wort sicher.",
-      "question": "Welche Schritte liefern besonders nützliche Informationen für die Förderplanung?",
+      "prompt": "Ein Kind schreibt dasselbe Wort in einem Text dreimal unterschiedlich. Beim Vorlesen erkennt es das Wort sicher.",
+      "question": "Was sollte die Lerntherapeutin genauer untersuchen?",
       "options": [
-        "Prüfen, wie stabil Lautanalyse, Verschriftung und gespeicherte Wortbilder beim Schreiben verfügbar sind.",
-        "Die wechselnde Schreibweise als Folge eines instabilen Abrufs orthographischer Regeln behandeln.",
-        "Aus sicherer Worterkennung auf sichere Laut-Buchstaben-Zuordnung beim Schreiben schließen.",
-        "Die verwendeten Rechtschreibstrategien und die Fehlerstellen qualitativ untersuchen."
+        "Sie prüft, wie sicher das Kind Laute analysiert, verschriftet und gespeicherte Wortbilder abruft.",
+        "Sie behandelt die wechselnde Schreibweise als Folge unsicher gespeicherter Rechtschreibregeln.",
+        "Aus dem sicheren Lesen schließt sie, dass das Kind Laute beim Schreiben sicher den Buchstaben zuordnet.",
+        "Sie schaut sich die Fehler und die verwendeten Rechtschreibstrategien genauer an."
       ],
       "correct": [
         0,
@@ -29,13 +29,13 @@
     },
     {
       "title": "Zwei Ebenen eines Problems",
-      "prompt": "Ein Kind schreibt nach längerer Förderung deutlich sicherer. Es vermeidet schriftliche Aufgaben in der Schule weiterhin und erwartet, dass es sich dabei blamiert.",
-      "question": "Welche Einordnung greift den Zusammenhang von Primär- und Sekundärsymptomatik auf?",
+      "prompt": "Ein Kind schreibt nach längerer Förderung deutlich sicherer. Trotzdem meidet es schriftliche Aufgaben in der Schule. Es fürchtet, sich zu blamieren.",
+      "question": "Was zeigt das über Primär- und Sekundärsymptomatik?",
       "options": [
-        "Die Entwicklung der emotionalen Belastung als Maß für den Erwerb von Rechtschreibstrategien verwenden.",
-        "Die Vermeidung verringert Lerngelegenheiten und ist deshalb für den weiteren fachlichen Verlauf relevant.",
-        "Die Erwartung des Scheiterns verdient neben der fachlichen Leistung einen eigenen Blick.",
-        "Die Sekundärsymptomatik in die Verlaufskontrolle aufnehmen, ihre Bearbeitung aber bis zum Erreichen normgerechter Schreibwerte zurückstellen."
+        "An der emotionalen Entwicklung lässt sich erkennen, wie gut das Kind Rechtschreibstrategien gelernt hat.",
+        "Weil das Kind Aufgaben meidet, hat es weniger Lerngelegenheiten. Das kann seine fachliche Entwicklung beeinflussen.",
+        "Die Angst vor dem Scheitern verdient ebenso Beachtung wie die fachliche Leistung.",
+        "Die emotionale Belastung wird beobachtet. Hilfe dafür folgt, sobald die Schreibwerte im Normbereich liegen."
       ],
       "correct": [
         1,
@@ -47,12 +47,12 @@
     {
       "title": "Was bedeutet die Bezeichnung?",
       "prompt": "Bei einem Kind sind die Leseleistungen unauffällig, während standardisierte Schreibtests erhebliche Schwierigkeiten zeigen. In den Unterlagen finden sich unterschiedliche Bezeichnungen für LRS.",
-      "question": "Welche Aussagen sind mit der Begriffsklärung des Buches vereinbar?",
+      "question": "Welche Aussagen passen zur Begriffsklärung im Buch?",
       "options": [
-        "Die ICD-11 führt Lernentwicklungsstörungen im Bereich der neuronalen Entwicklungsstörungen.",
-        "Eine isolierte Beeinträchtigung der Rechtschreibung ist auch bei unauffälligen Leseleistungen zu berücksichtigen.",
+        "Die ICD-11 zählt Lernentwicklungsstörungen zu den neuronalen Entwicklungsstörungen.",
+        "Ein Kind kann Schwierigkeiten mit der Rechtschreibung haben, obwohl es unauffällig liest.",
         "LRS bezeichnet im Buch die neurobiologische Ursache einer Lernschwierigkeit.",
-        "Die Einteilung in Lese- und Rechtschreibprobleme orientiert sich an einem gemeinsamen schriftsprachlichen Gesamtwert."
+        "Die Unterscheidung zwischen Lese- und Rechtschreibproblemen beruht auf einem gemeinsamen Gesamtwert."
       ],
       "correct": [
         0,
@@ -63,13 +63,13 @@
     },
     {
       "title": "Der Wert und der Aufwand",
-      "prompt": "Ein Kind erreicht in einem Rechtschreibtest PR 35. Es benötigt für schriftliche Aufgaben viel Zeit, klagt vor der Schule über Bauchweh und berichtet von großer Anstrengung.",
-      "question": "Welche Aussagen sind anhand dieser Angaben fachlich begründet?",
+      "prompt": "Ein Kind erreicht in einem Rechtschreibtest PR 35. Für schriftliche Aufgaben braucht es viel Zeit. Vor der Schule hat es Bauchweh und berichtet, wie sehr es sich anstrengt.",
+      "question": "Was sagen uns diese Beobachtungen?",
       "options": [
-        "Der Prozentrang beschreibt den Anteil der im Test korrekt geschriebenen Wörter.",
-        "Der hohe berichtete Aufwand ist ein zusätzlicher Anhaltspunkt für die Hilfeplanung.",
-        "Der Prozentrang beschreibt die Stellung des Testergebnisses in einer Vergleichsgruppe.",
-        "Die zeitliche Verbindung mit Schule liefert eine gesicherte ätiologische Einordnung des Bauchwehs."
+        "Der Prozentrang gibt an, wie viel Prozent der Wörter das Kind richtig geschrieben hat.",
+        "Auch die große Anstrengung des Kindes ist für die Förderplanung wichtig.",
+        "Der Prozentrang zeigt, wo das Testergebnis innerhalb einer Vergleichsgruppe liegt.",
+        "Weil das Bauchweh vor der Schule auftritt, ist seine Ursache geklärt."
       ],
       "correct": [
         1,
@@ -80,13 +80,13 @@
     },
     {
       "title": "Gleiches Testergebnis, verschiedene Strategien",
-      "prompt": "Zwei Kinder erreichen in der Hamburger Schreibprobe einen vergleichbaren Gesamtwert. Eines schreibt viele lautgetreue Wörter richtig, das andere kennt einige Regeln, verschriftet einfache Lautfolgen aber unsicher.",
-      "question": "Was liefert die qualitative Strategieauswertung unmittelbar?",
+      "prompt": "Zwei Kinder erreichen in der Hamburger Schreibprobe einen ähnlichen Gesamtwert. Eines schreibt viele lautgetreue Wörter richtig. Das andere kennt einige Regeln, verschriftet einfache Lautfolgen aber unsicher.",
+      "question": "Was erfahren wir aus der qualitativen Strategieauswertung?",
       "options": [
-        "Eine Einordnung des jeweils erforderlichen Aufwands beim Bearbeiten der Aufgaben.",
-        "Eine Einordnung der Leseflüssigkeit im Verhältnis zur Rechtschreibleistung.",
-        "Eine Messung der akustischen und optischen Wahrnehmungsverarbeitung.",
-        "Ein differenziertes Profil der beim Schreiben eingesetzten Rechtschreibstrategien."
+        "Wir erfahren, wie viel Kraft das jeweilige Kind für die Aufgaben aufwendet.",
+        "Wir erfahren, wie flüssig das Kind im Verhältnis zu seiner Rechtschreibung liest.",
+        "Wir erfahren, wie gut das Kind akustische und optische Reize verarbeitet.",
+        "Wir erfahren, welche Rechtschreibstrategien das Kind wie sicher einsetzt."
       ],
       "correct": [
         3
@@ -97,12 +97,12 @@
     {
       "title": "Ein Blick in Delias Urwald",
       "prompt": "Ein Kind hört eine Lautfolge und soll sie später in Buchstaben umsetzen. Seine Hör- und Sehorgane sind medizinisch unauffällig.",
-      "question": "Welche Zuordnungen beschreiben unterschiedliche Anforderungen in diesem Prozess zutreffend?",
+      "question": "Welche Teilleistungen passen zu den beschriebenen Aufgaben?",
       "options": [
-        "Die gehörte Information bis zur Verschriftung verfügbar halten – akustisches Gedächtnis beziehungsweise Arbeitsgedächtnis.",
-        "Die Abfolge gehörter Laute erfassen – akustische Serialität.",
-        "Ähnlich klingende Laute wie k und g auseinanderhalten – akustische Differenzierung.",
-        "Das Bild eines zuvor gesehenen Wortes behalten – optische Differenzierung."
+        "Das Kind behält gehörte Informationen bis zum Schreiben. Dafür braucht es das akustische Gedächtnis beziehungsweise das Arbeitsgedächtnis.",
+        "Es erfasst die Reihenfolge gehörter Laute. Das ist akustische Serialität.",
+        "Es unterscheidet ähnlich klingende Laute wie k und g. Das ist akustische Differenzierung.",
+        "Es behält das Bild eines zuvor gesehenen Wortes. Das ist optische Differenzierung."
       ],
       "correct": [
         0,
@@ -115,13 +115,13 @@
     },
     {
       "title": "Der Eisbecher und seine Zutaten",
-      "prompt": "Ein Kind schreibt einfache lautgetreue Wörter unsicher. Bei bekannten Wörtern wendet es gelegentlich die Großschreibungsregel an und erkennt einzelne Wortbausteine.",
-      "question": "Welche Folgerungen verbinden die drei Rechtschreibstrategien mit der Förderplanung?",
+      "prompt": "Ein Kind schreibt einfache lautgetreue Wörter unsicher. Bei bekannten Wörtern beachtet es manchmal die Großschreibung. Es erkennt auch einzelne Wortbausteine.",
+      "question": "Was bedeutet das für die Förderung der drei Rechtschreibstrategien?",
       "options": [
-        "Die Großschreibung als orthographische Strategie bildet das Fundament, auf dem die lautgetreue Verschriftung aufbaut.",
-        "Das Erkennen von Wortbausteinen ist der alphabetischen Strategie zuzuordnen, da es die Lautfolge eines Wortes erschließt.",
-        "Die alphabetische Strategie verdient besondere Aufmerksamkeit, obwohl das Kind einzelne Regeln anwenden kann.",
-        "Die Entwicklung alphabetischer, orthographischer und morphematischer Strategien ist getrennt zu beobachten und sinnvoll aufeinander abzustimmen."
+        "Die Großschreibung gehört zur orthographischen Strategie. Auf ihr baut das lautgetreue Schreiben auf.",
+        "Wortbausteine zu erkennen gehört zur alphabetischen Strategie, weil sie die Lautfolge erschließen.",
+        "Obwohl das Kind einzelne Regeln anwenden kann, braucht die alphabetische Strategie besondere Aufmerksamkeit.",
+        "Die drei Strategien sollten einzeln beobachtet und in der Förderung aufeinander abgestimmt werden."
       ],
       "correct": [
         2,
@@ -132,13 +132,13 @@
     },
     {
       "title": "Wo beginnt die Förderung?",
-      "prompt": "Zwei Kinder machen ähnliche Rechtschreibfehler. Ein Kind hat die Regel in der Schule verpasst; es nutzt sie nach der Erklärung auch bei neuen Wörtern. Das andere zeigt anhaltende Schwierigkeiten bei der Lautanalyse und der lautgetreuen Verschriftung.",
-      "question": "Welche Förderentscheidungen sind durch die Beobachtungen besonders gut begründet?",
+      "prompt": "Zwei Kinder machen ähnliche Rechtschreibfehler. Das erste hat eine Regel im Unterricht verpasst. Nach einer Erklärung wendet es die Regel auch bei neuen Wörtern an. Das zweite hat weiterhin Mühe, Laute zu analysieren und aufzuschreiben.",
+      "question": "Welche Hilfe passt zu den beiden Kindern?",
       "options": [
-        "Aus der ähnlichen Fehlerzahl einen vergleichbaren Entwicklungsstand der alphabetischen Strategie ableiten.",
-        "Beim zweiten Kind verdienen die Grundlagen des Schriftspracherwerbs eine differenzierte lerntherapeutische Abklärung.",
-        "Bei beiden zunächst den Erwerb der orthographischen Regel prüfen und denselben regelbezogenen Übungsplan erproben.",
-        "Für das erste Kind ist eine verständliche Vermittlung und Erprobung der fehlenden Regel ein passender Ansatz."
+        "Die ähnliche Fehlerzahl spricht für einen ähnlichen Stand der alphabetischen Strategie.",
+        "Beim zweiten Kind sollten die Grundlagen des Schriftspracherwerbs lerntherapeutisch abgeklärt werden.",
+        "Bei beiden wird dieselbe Rechtschreibregel überprüft und derselbe Übungsplan erprobt.",
+        "Dem ersten Kind hilft zunächst eine verständliche Erklärung der fehlenden Regel. Anschließend kann es diese erproben."
       ],
       "correct": [
         1,
@@ -149,13 +149,13 @@
     },
     {
       "title": "Ein Lernfortschritt und eine offene Frage",
-      "prompt": "Ein Kind entwickelt tragfähige Schreibstrategien, reagiert aber weiterhin mit starker Anspannung auf schriftliche Leistungssituationen.",
-      "question": "Welche nächsten Schritte entsprechen der vernetzten Begleitung im Buch?",
+      "prompt": "Ein Kind entwickelt sichere Schreibstrategien. Trotzdem reagiert es weiterhin mit starker Anspannung, wenn seine schriftliche Leistung bewertet wird.",
+      "question": "Wie lässt sich die Begleitung sinnvoll fortsetzen?",
       "options": [
-        "Die Angst bei entsprechender Indikation im Rahmen qualifizierter psychotherapeutischer Begleitung bearbeiten lassen.",
-        "Die emotionale Entwicklung anhand der Fehlerquote in den zunehmend erfolgreich bearbeiteten Schreibaufgaben einschätzen.",
-        "Die fachliche Unterstützung anhand ihres bisherigen Verlaufs überprüfen und weiter an den noch offenen Lernzielen ausrichten.",
-        "Gemeinsam klären, in welchen Situationen die Angst auftritt und welche zusätzliche Unterstützung angezeigt ist."
+        "Wenn es angezeigt ist, erhält das Kind qualifizierte psychotherapeutische Hilfe für seine Angst.",
+        "Die Fachkraft beurteilt die emotionale Entwicklung anhand der Fehlerzahl beim Schreiben.",
+        "Die Lerntherapeutin schaut auf den bisherigen Fortschritt und richtet die Förderung an den noch offenen Lernzielen aus.",
+        "Die Beteiligten klären gemeinsam, wann die Angst auftritt und welche zusätzliche Unterstützung das Kind braucht."
       ],
       "correct": [
         0,
@@ -167,13 +167,13 @@
     },
     {
       "title": "Zwei Lernorte, ein Kind",
-      "prompt": "Die Lerntherapeutin beobachtet im Einzelsetting sichere Schreibstrategien. Die Lehrkraft berichtet, dass das Kind im Diktat weiterhin Fehler macht und den Anschluss verliert.",
-      "question": "Welche Beobachtungen helfen, die unterschiedliche Verfügbarkeit der Schreibstrategien in den beiden Situationen zu verstehen und den Transfer zu prüfen?",
+      "prompt": "In der Lerntherapie setzt ein Kind seine Schreibstrategien sicher ein. Die Lehrkraft berichtet jedoch, dass es im Diktat weiterhin Fehler macht und den Anschluss verliert.",
+      "question": "Was hilft, den Unterschied zu verstehen und den Transfer in die Schule zu fördern?",
       "options": [
-        "Unterschiede in den Anforderungen und Unterstützungsbedingungen der beiden Situationen erfassen.",
-        "Erproben und beobachten, wie erarbeitete Strategien in den schulischen Alltag übertragen werden.",
-        "Aus den unterschiedlichen Ergebnissen die wirksamere der beiden Methoden bestimmen.",
-        "Die Anzahl bearbeiteter Wörter als Maß für den Entwicklungsstand der Schreibstrategien vergleichen."
+        "Die Beteiligten vergleichen die Anforderungen und die Hilfen an beiden Lernorten.",
+        "Sie erproben gemeinsam, wie das Kind seine Strategien im Unterricht einsetzen kann.",
+        "Aus den unterschiedlichen Ergebnissen lässt sich ablesen, welche der beiden Methoden wirksamer ist.",
+        "Die Zahl der bearbeiteten Wörter zeigt, wie weit sich die Schreibstrategien entwickelt haben."
       ],
       "correct": [
         0,
@@ -185,12 +185,12 @@
     {
       "title": "Zeit als Unterstützung",
       "prompt": "Ein Kind nutzt bei schriftlichen Aufgaben mehr Bearbeitungszeit als seine Mitschüler. Unter diesen Bedingungen kann es erarbeitete Strategien besser einsetzen.",
-      "question": "Welche Aussage unterscheidet den Nachteilsausgleich von der lerntherapeutischen Förderung am präzisesten?",
+      "question": "Was unterscheidet den Nachteilsausgleich von der Lerntherapie?",
       "options": [
-        "Beide Maßnahmen gleichen die Lernvoraussetzungen auf vergleichbare Weise aus; sie unterscheiden sich vor allem im Lernort.",
-        "Die zusätzliche Zeit verändert die Bedingungen der Leistungsdarstellung; die Förderung arbeitet gezielt am Erwerb und an der Nutzung von Lernstrategien.",
-        "Zusätzliche Bearbeitungszeit ist eine Form des Trainings, bei der dieselbe Lernanforderung länger auf die Teilleistungen einwirkt.",
-        "Nachteilsausgleich dient der Veränderung der fachlichen Anforderung, während Lerntherapie dieselbe Anforderung mit mehr Zeit bearbeitet."
+        "Beide Maßnahmen gleichen die Lernvoraussetzungen auf ähnliche Weise aus. Sie unterscheiden sich hauptsächlich im Lernort.",
+        "Mehr Zeit verändert die Bedingungen, unter denen das Kind seine Leistung zeigt. Lerntherapie fördert den Aufbau und die Nutzung von Strategien.",
+        "Mehr Zeit ist ein Training der Teilleistungen, weil das Kind länger an derselben Aufgabe arbeitet.",
+        "Der Nachteilsausgleich verändert die fachliche Anforderung. Die Lerntherapie arbeitet mit derselben Anforderung, gibt dem Kind aber mehr Zeit."
       ],
       "correct": [
         1
@@ -200,13 +200,13 @@
     },
     {
       "title": "Delias Befunde zusammendenken",
-      "prompt": "Delias Anamnese war unauffällig. Die Lesetestung war unauffällig, die Rechtschreibleistung deutlich unterdurchschnittlich. Der Teilleistungstest wies Schwierigkeiten in akustischer Differenzierung, Serialität und optischem Gedächtnis aus.",
-      "question": "Welche Folgerungen entsprechen der im Buch beschriebenen diagnostischen Vorgehensweise?",
+      "prompt": "Delias Anamnese und Lesetest waren unauffällig. Ihre Rechtschreibleistung lag deutlich unter dem Durchschnitt. Der Teilleistungstest zeigte Schwierigkeiten bei der akustischen Differenzierung, der Serialität und dem optischen Gedächtnis.",
+      "question": "Wie lassen sich diese Befunde sinnvoll zusammenführen?",
       "options": [
         "Symptomtest und Teilleistungstest beantworten unterschiedliche Fragen für die Förderplanung.",
-        "Die Lesetestung eignet sich in diesem Fall als Ersatz für die ergänzende Untersuchung der schriftsprachlichen Wahrnehmungsverarbeitung.",
-        "Der Teilleistungstest bildet das individuelle Profil der alphabetischen, orthographischen und morphematischen Strategien ab.",
-        "Die unauffällige Anamnese ist ein Teilbefund; die beobachteten Lernschwierigkeiten verdienen dennoch eine gezielte Untersuchung."
+        "Der unauffällige Lesetest ersetzt hier die weitere Untersuchung der Wahrnehmungsverarbeitung.",
+        "Der Teilleistungstest zeigt, wie weit die drei Rechtschreibstrategien entwickelt sind.",
+        "Auch bei einer unauffälligen Anamnese sollten die beobachteten Lernschwierigkeiten gezielt untersucht werden."
       ],
       "correct": [
         0,
@@ -218,12 +218,12 @@
     {
       "title": "Was kostet eine Förderstunde eigentlich?",
       "prompt": "Zwei lerntherapeutische Praxen bieten eine vergleichbare Monatspauschale an. Sind die Angebote deshalb auch vergleichbar?",
-      "question": "Welche Informationen fehlen uns für einen sinnvollen Vergleich?",
+      "question": "Was sollten Familien für einen fairen Vergleich noch wissen?",
       "options": [
-        "Die Ferien- und Ausfallregelungen.",
-        "Die enthaltenen Zusatzleistungen.",
-        "Die vereinbarte Vertragslaufzeit.",
-        "Der Umfang der vereinbarten Förderzeit."
+        "Wie werden Ferien und ausgefallene Stunden geregelt?",
+        "Welche zusätzlichen Leistungen sind im Preis enthalten?",
+        "Wie lange läuft der Vertrag?",
+        "Wie viel Förderzeit ist vereinbart?"
       ],
       "correct": [
         0,

@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "3f57ca0cfddde379135d08cd155b6c317ba74fc1a7eb62b5d89443b238f8b418",
+  "questionVersion": "bfaf5269406c40fdb12a4dfa43baad82f3ca93d7a7d178eb5ac9b60c3cdbba51",
   "questions": [
     {
       "title": "Zwei verschiedene Lernbereiche",
       "prompt": "Delia zeigt anhaltende Schwierigkeiten beim Schreiben, Livio beim Mengen- und Zahlverständnis. Bei beiden werden spezifische Lernvoraussetzungen genauer untersucht.",
-      "question": "Welche Schlussfolgerungen verbindet das Vergleichskapitel?",
+      "question": "Was können wir aus dem Vergleich von Delia und Livio lernen?",
       "options": [
-        "Die neurobiologische Einordnung liefert zugleich die Information, welche fachlichen Strategien die Kinder beim Schreiben oder Rechnen nutzen.",
-        "Beide Fallgeschichten beschreiben spezifische Lernschwierigkeiten und nicht eine umfassende Aussage über die allgemeine Intelligenz.",
-        "Die emotionalen Auswirkungen beider Lernschwierigkeiten verdienen unabhängig vom betroffenen Schulfach Aufmerksamkeit.",
-        "Ein gemeinsamer Teilleistungsbefund beschreibt bei beiden auch denselben Entwicklungsstand der jeweiligen schulischen Strategie."
+        "Die neurobiologische Einordnung zeigt zugleich, welche Schreib- oder Rechenstrategien die Kinder nutzen.",
+        "Beide Geschichten beschreiben spezifische Lernschwierigkeiten. Sie sagen nicht aus, wie intelligent die Kinder insgesamt sind.",
+        "Bei beiden Kindern verdienen die emotionalen Folgen Aufmerksamkeit, unabhängig vom betroffenen Schulfach.",
+        "Wenn beide einen ähnlichen Teilleistungsbefund haben, sind auch ihre jeweiligen schulischen Strategien gleich weit entwickelt."
       ],
       "correct": [
         1,
@@ -30,12 +30,12 @@
     {
       "title": "Was steckt hinter zwei Fehlern?",
       "prompt": "Ein Kind verwechselt ähnlich klingende Laute beim Schreiben. Ein anderes vergleicht Mengen nur durch aufwendiges Zählen und hat Schwierigkeiten bei Zahlgrößen.",
-      "question": "Welche Zuordnungen greifen die typischen Kernprozesse des Vergleichskapitels auf?",
+      "question": "Welche Zusammenhänge stimmen?",
       "options": [
-        "Phonologisches Bewusstsein – besonders bedeutsam für die Schriftsprachentwicklung.",
-        "Intuitives Mengenverständnis – besonders für den Zahlbegriff bedeutsam.",
-        "Graphem-Phonem-Zuordnung – im Vergleich besonders dem Schriftspracherwerb zugeordnet.",
-        "Approximate Number System – unmittelbarer Abruf gelernter Rechenfakten."
+        "Phonologisches Bewusstsein ist besonders wichtig für die Schriftsprachentwicklung.",
+        "Intuitives Mengenverständnis ist besonders wichtig für den Zahlbegriff.",
+        "Die Graphem-Phonem-Zuordnung ist im Vergleich vor allem dem Schriftspracherwerb zugeordnet.",
+        "Das Approximate Number System ermöglicht den direkten Abruf gelernter Rechenfakten."
       ],
       "correct": [
         0,
@@ -48,12 +48,12 @@
     {
       "title": "Eine Tasse bleibt eine Tasse",
       "prompt": "Erinnern Sie sich an die Schülerin, die den Henkel einer Tasse mit dem Bauch der Buchstaben p und q verglich?",
-      "question": "Welche Überlegungen verbindet das Beispiel mit dem Vergleich von Delia und Livio?",
+      "question": "Was lässt sich aus dem Tassenbeispiel für Delia und Livio ableiten?",
       "options": [
-        "Wie bei Gegenständen bleibt auch bei p und q die Bedeutung bei veränderter Orientierung erhalten.",
-        "Die typischen Teilleistungsprofile der beiden Lernstörungen sind Orientierungshilfen und keine überschneidungsfreien Kategorien.",
-        "Die Zeichenverwechslung ist ein Fehler der Lautanalyse, da p und q unterschiedliche Laute repräsentieren.",
-        "Eine Schwierigkeit der Raumlage verdient auch bei einem Kind mit Schriftsprachproblemen Beachtung."
+        "Wie bei Gegenständen bleibt auch bei p und q die Bedeutung erhalten, wenn man ihre Ausrichtung verändert.",
+        "Typische Teilleistungsprofile geben Orientierung. Sie können sich bei LRS und Dyskalkulie aber auch überschneiden.",
+        "Weil p und q verschiedene Laute bezeichnen, liegt die Zeichenverwechslung an der Lautanalyse.",
+        "Auch bei einem Kind mit Schriftsprachproblemen kann die Raumlage eine wichtige Rolle spielen."
       ],
       "correct": [
         1,
@@ -66,12 +66,12 @@
     {
       "title": "Zwei Forschungsblicke ins Gehirn",
       "prompt": "Die Vergleichstabelle nennt den intraparietalen Sulcus, den präfrontalen Cortex, den linken temporo-parietalen Bereich und das Broca-Areal.",
-      "question": "Welche Zuordnungen entsprechen den im Buch dargestellten Schwerpunkten?",
+      "question": "Welche Zuordnungen beschreibt die Vergleichstabelle im Buch?",
       "options": [
-        "Präfrontaler Cortex – im Kontext der bei Rechenanforderungen beteiligten Kontroll- und Planungsprozesse.",
-        "Linker temporo-parietaler Bereich – im Zusammenhang mit phonologischer und schriftsprachlicher Verarbeitung.",
-        "Broca-Areal – im Vergleich der intuitiven Mengenverarbeitung zugeordnet.",
-        "Intraparietaler Sulcus – im Zusammenhang mit Zahlgrößen und Mengenverarbeitung."
+        "Der präfrontale Cortex ist bei Rechenaufgaben an Planung und Kontrolle beteiligt.",
+        "Der linke temporo-parietale Bereich ist an der Verarbeitung von Lauten und Schriftsprache beteiligt.",
+        "Das Broca-Areal wird in der Tabelle der intuitiven Mengenverarbeitung zugeordnet.",
+        "Der intraparietale Sulcus ist an der Verarbeitung von Mengen und Zahlgrößen beteiligt."
       ],
       "correct": [
         0,
@@ -84,12 +84,12 @@
     {
       "title": "42 Gen-Orte sind kein Befundbericht",
       "prompt": "Das Buch berichtet von einer großen genetischen Legasthenie-Studie mit 42 assoziierten Gen-Orten. Es stellt außerdem die weniger umfangreiche spezifische Genforschung zur Dyskalkulie dar.",
-      "question": "Welche Schlussfolgerung ist durch diese Darstellung am besten gestützt?",
+      "question": "Was lässt sich aus diesen Forschungsbefunden ableiten?",
       "options": [
-        "Mehrere genetische Einflüsse tragen zur Erklärung bei; Gruppenbefunde und individuelle Diagnose sind zu unterscheiden.",
-        "Aus dem unterschiedlichen Umfang der Genforschung lässt sich die Stärke des erblichen Einflusses auf beide Lernstörungen vergleichen.",
-        "Die Zahl der gefundenen Gen-Orte beschreibt den Anteil der Kinder, bei denen genetische Faktoren die Lernschwierigkeiten erklären.",
-        "Genetische Überschneidungen bedeuten, dass der fachliche Kernprozess beider Lernstörungen derselbe ist."
+        "Mehrere genetische Einflüsse spielen eine Rolle. Erkenntnisse über Gruppen ersetzen keine individuelle Diagnose.",
+        "Der unterschiedliche Umfang der Studien zeigt, wie stark beide Lernstörungen jeweils erblich bedingt sind.",
+        "Die Zahl der Gen-Orte gibt an, bei wie vielen Kindern die Lernschwierigkeiten genetisch erklärt werden können.",
+        "Genetische Überschneidungen zeigen, dass bei beiden Lernstörungen derselbe fachliche Kernprozess betroffen ist."
       ],
       "correct": [
         0
@@ -100,12 +100,12 @@
     {
       "title": "Überschneidungen und offene Fragen",
       "prompt": "Ein Kind mit Rechtschreibproblemen zeigt auch Aufmerksamkeitsprobleme. Ein Kind mit Rechenschwierigkeiten hat zusätzliche sprachliche Schwierigkeiten. Die Familien fragen nach den genetischen Zusammenhängen.",
-      "question": "Welche Antworten passen zu den im Buch hervorgehobenen Erkenntnissen?",
+      "question": "Was lässt sich den Familien anhand des Buches erklären?",
       "options": [
-        "Die beim Kind beobachteten Schwierigkeiten in weiteren Entwicklungsbereichen sind unabhängig von der genetischen Forschung fachlich zu berücksichtigen.",
-        "Genetische Überschneidungen beschreiben zugleich, welche Entwicklungsbereiche beim einzelnen Kind betroffen sind.",
+        "Weitere Schwierigkeiten des Kindes verdienen auch unabhängig von genetischen Erkenntnissen fachliche Beachtung.",
+        "Genetische Überschneidungen zeigen zugleich, welche Entwicklungsbereiche beim einzelnen Kind betroffen sind.",
         "Das Buch beschreibt die Genforschung zur Dyskalkulie als ähnlich umfangreich wie die zur Legasthenie.",
-        "Die im Buch dargestellte Legasthenie-Forschung beschreibt genetische Überschneidungen mit ADHS und Sprach-/Lesefähigkeiten."
+        "Die im Buch vorgestellte Forschung zu Legasthenie zeigt genetische Überschneidungen mit ADHS sowie Sprach- und Lesefähigkeiten."
       ],
       "correct": [
         0,
@@ -117,12 +117,12 @@
     {
       "title": "Was verbindet die Hilfe, was unterscheidet sie?",
       "prompt": "Zwei Kinder erhalten Förderung: Das erste braucht Unterstützung beim lautgetreuen Schreiben, das zweite beim Verständnis von Mengen und Zahlbeziehungen. Beide erleben bei unübersichtlichen Aufgaben rasch Überforderung.",
-      "question": "Welche Kombination entspricht einer individuell passenden Hilfeplanung?",
+      "question": "Wie lässt sich die Hilfe für beide Kinder sinnvoll gestalten?",
       "options": [
-        "Für beide ein gemeinsames Programm zur Lernorganisation als fachlichen Ausgangspunkt wählen und die unterschiedlichen Symptome als Transferaufgaben verwenden.",
-        "Für beide die Aufgaben überschaubar strukturieren und die jeweiligen fachlichen Grundlagen gezielt bearbeiten.",
-        "Die emotionale Belastung bei beiden berücksichtigen und die Wirkung der jeweiligen fachlichen Hilfe gesondert überprüfen.",
-        "Die jeweiligen Fehler hauptsächlich durch ein für beide Kinder gleich aufgebautes Training der Symbolzuordnung bearbeiten."
+        "Beide beginnen mit demselben Programm zur Lernorganisation. Ihre unterschiedlichen Schwierigkeiten dienen als Transferaufgaben.",
+        "Beide erhalten überschaubare Aufgaben. Die jeweiligen fachlichen Grundlagen werden gezielt gefördert.",
+        "Die emotionale Belastung beider Kinder wird berücksichtigt. Die Wirkung ihrer fachlichen Förderung wird getrennt überprüft.",
+        "Beide Kinder bearbeiten ihre Fehler vor allem mit einem gleich aufgebauten Training der Symbolzuordnung."
       ],
       "correct": [
         1,
@@ -134,12 +134,12 @@
     {
       "title": "Ein Kind aus Ihrem Alltag",
       "prompt": "Vielleicht denken Sie gerade an ein Kind mit Lese-, Schreib- oder Rechenschwierigkeiten. In einer Situation wirkt es unsicher, in einer anderen zeigt es erstaunliche Fähigkeiten. Ihre Erinnerung bleibt bei Ihnen.",
-      "question": "Welche Fragen helfen, aus dem Vergleich eine tragfähige nächste Beobachtung abzuleiten?",
+      "question": "Welche Fragen helfen Ihnen, dieses Kind genauer zu verstehen?",
       "options": [
-        "Welches typische Teilleistungsprofil lässt sich aus dem Erscheinungsbild dieses Kindes ableiten?",
-        "Welche konkreten Lernanforderungen gelingen, und bei welchen treten die Schwierigkeiten auf?",
-        "Welche Informationen über Lernvoraussetzungen, Denkwege und Belastung fehlen mir noch?",
-        "Welche bisherigen Hilfen verändern die Leistung oder das Erleben, und was sollte deshalb genauer überprüft werden?"
+        "Welches typische Teilleistungsprofil lässt sich aus dem ersten Eindruck ableiten?",
+        "Welche konkreten Lernaufgaben gelingen ihm? Wann treten Schwierigkeiten auf?",
+        "Was weiß ich noch nicht über seine Lernvoraussetzungen, Denkwege und Belastung?",
+        "Welche bisherigen Hilfen verändern seine Leistung oder sein Erleben? Was sollte ich deshalb genauer anschauen?"
       ],
       "correct": [
         1,

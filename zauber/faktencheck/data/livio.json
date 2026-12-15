@@ -8,17 +8,17 @@
   "passPercent": 80,
   "status": "redaktioneller-entwurf",
   "review": "Überarbeitete Entwicklungsvorschau zur fachlichen Abnahme.",
-  "questionVersion": "2e94d833a751bb0fc0e5717024640a4730ca3cf506c66d42d5bc0bab7377dfac",
+  "questionVersion": "2e698bfcd090e60d96a63f720773fd46f8ca5afb96ed5c132cf7c9a2ccf60cfe",
   "questions": [
     {
       "title": "Ein gemeinsamer Anfang",
-      "prompt": "Livio begegnet der Therapeutin zunächst sehr zurückhaltend. Sie stimmt ihre Körpersprache und Stimme behutsam auf ihn ab, lässt ihm Zeit und reduziert den direkten Blickkontakt.",
-      "question": "Welche Einordnung beschreibt das Pacing in dieser Situation besonders genau?",
+      "prompt": "Livio ist beim ersten Termin sehr zurückhaltend. Die Therapeutin passt ihre Körpersprache und Stimme behutsam an. Sie lässt ihm Zeit und nimmt weniger direkten Blickkontakt auf.",
+      "question": "Was bedeutet Pacing in dieser Situation?",
       "options": [
-        "Pacing bezeichnet hier die Anpassung des Schwierigkeitsgrads an das mathematische Leistungsniveau.",
-        "Die Fachkraft führt durch eigenes Modellverhalten eine neue Gesprächsstruktur ein, an die Livio sich anpassen soll.",
-        "Die therapeutische Fachkraft passt ihr Verhalten an Livios aktuelle Signale an, um Kontakt und Sicherheit aufzubauen.",
-        "Die Fachkraft erhebt über das nonverbale Verhalten vor allem den Stand seiner sprachlichen Entwicklung."
+        "Die Therapeutin passt den Schwierigkeitsgrad der Aufgaben an Livios Rechenfähigkeiten an.",
+        "Die Therapeutin zeigt Livio eine neue Gesprächsweise, an die er sich anpassen soll.",
+        "Die Therapeutin richtet ihr Verhalten nach Livios aktuellen Signalen aus, damit Kontakt und Sicherheit entstehen.",
+        "Die Therapeutin beurteilt anhand seines nonverbalen Verhaltens vor allem seine sprachliche Entwicklung."
       ],
       "correct": [
         2
@@ -29,12 +29,12 @@
     {
       "title": "Ein Befund und seine Vorgeschichte",
       "prompt": "Ein Kind wurde sehr früh geboren und erzielt in einem standardisierten Rechentest deutlich unterdurchschnittliche Werte. Es benutzt ungewöhnliche Rechenstrategien.",
-      "question": "Welche Entscheidungen entsprechen der multifaktoriellen Betrachtung im Buch?",
+      "question": "Wie lässt sich der Befund unter Berücksichtigung mehrerer möglicher Ursachen einordnen?",
       "options": [
-        "Den Rechentest als Einordnung der beobachteten Leistung nutzen und die verwendeten Strategien ergänzend untersuchen.",
-        "Das Ausmaß des Rechenrückstands nutzen, um den Anteil frühgeburtsbedingter Faktoren am Befund zu bestimmen.",
-        "Die Entwicklungsgeschichte als möglichen Risikofaktor berücksichtigen und mit den weiteren Befunden zusammenführen.",
-        "Die Frühgeburt als gemeinsame Erklärung der Auffälligkeiten einordnen und die weiteren Befunde dieser Hypothese zuordnen."
+        "Der Rechentest zeigt den Leistungsstand. Zusätzlich werden die Rechenstrategien untersucht.",
+        "Aus dem Ausmaß des Rechenrückstands lässt sich der Anteil der Frühgeburt am Befund bestimmen.",
+        "Die Frühgeburt wird als möglicher Risikofaktor zusammen mit den anderen Befunden betrachtet.",
+        "Die Frühgeburt wird als gemeinsame Erklärung angenommen. Die anderen Befunde werden dieser Vermutung zugeordnet."
       ],
       "correct": [
         0,
@@ -45,13 +45,13 @@
     },
     {
       "title": "Zahlen benennen und Zahlen verstehen",
-      "prompt": "Ein Kind sagt die Zahlwortreihe flüssig auf und schreibt Ziffern sicher. Es beurteilt eine groß gedruckte 3 als größer als eine klein gedruckte 9 und zählt einfache Mengenoperationen einzeln ab.",
-      "question": "Welche Bereiche verdienen aufgrund dieser Beobachtungen eine gezielte Betrachtung?",
+      "prompt": "Ein Kind sagt die Zahlwortreihe flüssig auf und schreibt Ziffern sicher. Es hält eine groß gedruckte 3 für größer als eine klein gedruckte 9. Einfache Mengenoperationen zählt es einzeln ab.",
+      "question": "Was sollte genauer untersucht werden?",
       "options": [
-        "Das Verständnis von Mengenbeziehungen und Mengenoperationen.",
-        "Die Bedeutung von Zahlgrößen unabhängig von der grafischen Größe des Symbols.",
-        "Die Automatisierung der Zahlwortreihe und der geschriebenen Ziffern.",
-        "Das Verstehen der Zahlzeichen als Mengenrepräsentationen, über ihre Benennung hinaus."
+        "Versteht das Kind Mengenbeziehungen und Mengenoperationen?",
+        "Versteht es die Größe einer Zahl unabhängig davon, wie groß die Ziffer gedruckt ist?",
+        "Wie gut hat es die Zahlwortreihe und das Schreiben von Ziffern automatisiert?",
+        "Versteht es, für welche Menge eine Ziffer steht, oder kennt es nur ihren Namen?"
       ],
       "correct": [
         0,
@@ -64,12 +64,12 @@
     {
       "title": "Livios Urwald",
       "prompt": "Beim Rechnen müssen Zahlen erkannt, gespeichert und in einer sinnvollen Reihenfolge verarbeitet werden. Auch räumliche Beziehungen spielen eine Rolle.",
-      "question": "Welche Zuordnungen entsprechen den im Buch beschriebenen Teilleistungen?",
+      "question": "Welche Zuordnungen zu den Teilleistungen stimmen?",
       "options": [
-        "Ähnliche Zahlwörter auseinanderhalten – akustische Differenzierung.",
-        "Die Reihenfolge gesehener Ziffern erfassen – optische Serialität.",
-        "Die räumliche Lage von Gegenständen zueinander erfassen – Raumorientierung.",
-        "Eine zuvor gehörte Zahlenfolge behalten – akustische Serialität."
+        "Ähnliche Zahlwörter auseinanderzuhalten erfordert akustische Differenzierung.",
+        "Die Reihenfolge gesehener Ziffern zu erfassen erfordert optische Serialität.",
+        "Die räumliche Lage von Gegenständen zueinander zu erfassen gehört zur Raumorientierung.",
+        "Eine gehörte Zahlenfolge zu behalten gehört zur akustischen Serialität."
       ],
       "correct": [
         0,
@@ -83,12 +83,12 @@
     {
       "title": "Zuerst ohne Zahlzeichen",
       "prompt": "Livio beginnt mit nonsymbolischen Materialien. Später arbeitet er handelnd mit Mengen und schließlich auch auf Papier.",
-      "question": "Welche Aussagen treffen den Sinn dieser individuellen Förderabfolge?",
+      "question": "Warum war dieser Aufbau für Livio sinnvoll?",
       "options": [
-        "Die nonsymbolische Arbeit bildet vor allem die motorischen Bewegungen beim Schreiben der Ziffern nach.",
-        "Die Abfolge der Darstellungsebenen richtet sich nach dem für die Altersstufe vorgesehenen schulischen Zahlenraum.",
-        "Die Arbeit ohne Ziffern eröffnet die Möglichkeit, zunächst bestimmte Wahrnehmungsanforderungen zu bearbeiten und Sicherheit aufzubauen.",
-        "Die anschließenden handelnden Übungen verbinden grundlegende Erfahrungen mit dem mathematischen Inhalt."
+        "Die Arbeit ohne Ziffern dient vor allem dazu, die Schreibbewegungen für Ziffern vorzubereiten.",
+        "Die Reihenfolge der Darstellungen richtet sich nach dem schulischen Zahlenraum für Livios Alter.",
+        "Ohne Ziffern kann Livio zunächst bestimmte Wahrnehmungsleistungen üben und Sicherheit gewinnen.",
+        "Beim anschließenden Handeln mit Mengen verbindet er diese Erfahrungen mit mathematischen Inhalten."
       ],
       "correct": [
         2,
@@ -100,12 +100,12 @@
     {
       "title": "Livios eigene Logik",
       "prompt": "Ein Kind kommt bei mehreren Rechenaufgaben zu falschen Ergebnissen. Es erklärt einen wiederkehrenden selbst entwickelten Rechenweg, der in bestimmten Fällen funktioniert.",
-      "question": "Welche Arbeitsschritte nutzen diesen Befund im Sinne der Livio-Logik?",
+      "question": "Wie kann die Fachkraft Livios eigene Logik für die Förderung nutzen?",
       "options": [
-        "Die eigene Denkleistung des Kindes anerkennen und daran einen nachvollziehbaren tragfähigen Rechenweg entwickeln.",
-        "Die Regelmäßigkeiten und Grenzen des bisherigen Vorgehens gemeinsam untersuchen.",
-        "Die fehlerhaften Aufgaben nach Rechenart gruppieren und daraus die innere Logik des Kindes ableiten.",
-        "Die selbst entwickelte Strategie als gleichwertigen Rechenweg akzeptieren, sobald sie für das Kind nachvollziehbar ist."
+        "Sie würdigt seinen Denkweg und entwickelt mit ihm daraus eine mathematisch tragfähige Strategie.",
+        "Sie untersucht gemeinsam mit ihm, wann sein Weg funktioniert und wo er an Grenzen stößt.",
+        "Sie sortiert die fehlerhaften Aufgaben nach Rechenart und leitet daraus seinen Denkweg ab.",
+        "Sie akzeptiert seine eigene Strategie als gleichwertigen Rechenweg, sobald er sie nachvollziehbar erklären kann."
       ],
       "correct": [
         0,
@@ -117,12 +117,12 @@
     {
       "title": "Dieselbe Menge in anderer Form",
       "prompt": "Ein Kind legt zu zehn Kreisen zehn Dreiecke. Nachdem die Dreiecke zusammengeschoben wurden, meint es, die beiden Reihen enthielten unterschiedlich viele Teile.",
-      "question": "Welches Lernziel passt unmittelbar zu dieser Beobachtung?",
+      "question": "Welches Lernziel passt am besten zu dieser Beobachtung?",
       "options": [
-        "Die Ordinalzahl als Bezeichnung einer Position in einer Reihe sicher anwenden.",
-        "Die Zahlwortreihe in beide Richtungen möglichst flüssig aufsagen.",
-        "Den Operatoraspekt einer Zahl durch wiederholte Handlungen darstellen.",
-        "Die Gleichheit einer Anzahl trotz unterschiedlicher Anordnung und Form verstehen."
+        "Das Kind lernt, mit Ordinalzahlen eine Position in einer Reihe anzugeben.",
+        "Das Kind lernt, die Zahlwortreihe vorwärts und rückwärts flüssig aufzusagen.",
+        "Das Kind lernt, den Operatoraspekt einer Zahl durch wiederholte Handlungen darzustellen.",
+        "Das Kind versteht, dass die Anzahl gleich bleibt, auch wenn Form und Anordnung sich ändern."
       ],
       "correct": [
         3
@@ -133,12 +133,12 @@
     {
       "title": "Die unterschiedlichen Aufgaben der Sieben",
       "prompt": "Eine Sieben begegnet einem Kind auf dem Bus, am Maßband, beim Wettlauf und in einer Mengenaufgabe.",
-      "question": "Welche Zuordnungen sind korrekt?",
+      "question": "Welche Zahlenaspekte passen zu diesen Beispielen?",
       "options": [
-        "Der siebte Platz im Wettlauf – Ordinalzahl.",
-        "Die Buslinie 7 – Maßzahl.",
-        "Sieben Zentimeter – Maßzahl.",
-        "Sieben Murmeln – Kardinalzahl."
+        "Der siebte Platz im Wettlauf steht für eine Ordinalzahl.",
+        "Die Nummer der Buslinie 7 ist eine Maßzahl.",
+        "Sieben Zentimeter sind eine Maßangabe.",
+        "Sieben Murmeln stehen für eine Kardinalzahl."
       ],
       "correct": [
         0,
@@ -150,13 +150,13 @@
     },
     {
       "title": "Das ANS",
-      "prompt": "Zwei Kinder vergleichen auf einen kurzen Blick Mengen von Gegenständen, ohne Zeit zum Abzählen zu haben. Anschließend sollen sie exakt ermitteln, wie viele Gegenstände vorhanden sind.",
-      "question": "Welche Leistung beschreibt die Funktion des Approximate Number System unmittelbar?",
+      "prompt": "Zwei Kinder vergleichen auf einen kurzen Blick Mengen von Gegenständen. Zum Abzählen bleibt keine Zeit. Danach sollen sie die genaue Anzahl ermitteln.",
+      "question": "Welche Fähigkeit gehört zum Approximate Number System (ANS)?",
       "options": [
-        "Die genaue Bestimmung einer größeren Menge durch Zuordnung von Zahlwörtern zu Gegenständen.",
-        "Das ungefähre Einschätzen des Mengenunterschieds ohne exaktes Zählen.",
-        "Die Verknüpfung eines Zahlwortes mit seiner schriftlichen Ziffer.",
-        "Das unmittelbare Erkennen einer vertrauten Rechenoperation aus dem Langzeitgedächtnis."
+        "Es ermöglicht, eine größere Menge durch Abzählen genau zu bestimmen.",
+        "Es ermöglicht, Mengenunterschiede ohne genaues Zählen ungefähr einzuschätzen.",
+        "Es verbindet ein Zahlwort mit der geschriebenen Ziffer.",
+        "Es ermöglicht den direkten Abruf einer gelernten Rechenoperation aus dem Langzeitgedächtnis."
       ],
       "correct": [
         1
@@ -167,12 +167,12 @@
     {
       "title": "Wenn der Zahlensinn mehr Kraft verlangt",
       "prompt": "Im Deep Dive beschreibt das Buch Unterschiede in der Beteiligung bestimmter Hirnareale beim Rechnen. Livio benötigt für mathematische Aufgaben erhebliche Konzentration.",
-      "question": "Welche Zuordnungen greifen die dort dargestellten Zusammenhänge auf?",
+      "question": "Welche Zusammenhänge beschreibt der Deep Dive im Buch?",
       "options": [
-        "Visuell-räumliches Arbeitsgedächtnis – langfristiger Abruf automatisierter Rechenfakten.",
-        "Intraparietaler Sulcus – primäre Verarbeitung phonologischer Strukturen beim Lesen.",
-        "Intraparietaler Sulcus – Verarbeitung von Mengen und Zahlgrößen.",
-        "Verstärkte Beanspruchung frontaler Bereiche – Beteiligung von Planung und kognitiver Kontrolle."
+        "Das visuell-räumliche Arbeitsgedächtnis ruft automatisierte Rechenfakten langfristig ab.",
+        "Der intraparietale Sulcus ist vor allem an der Verarbeitung von Lautstrukturen beim Lesen beteiligt.",
+        "Der intraparietale Sulcus ist an der Verarbeitung von Mengen und Zahlgrößen beteiligt.",
+        "Frontale Hirnbereiche unterstützen Planung und kognitive Kontrolle. Sie können beim Rechnen stärker beansprucht werden."
       ],
       "correct": [
         2,
@@ -184,12 +184,12 @@
     {
       "title": "Wenn eine Rechnung im Text versteckt ist",
       "prompt": "Ein Kind löst eine isolierte Subtraktionsaufgabe sicher. Bei einer Sachaufgabe mit derselben mathematischen Struktur wählt es eine andere Operation.",
-      "question": "Welche Beobachtungen helfen, die zusätzliche Schwierigkeit genauer einzuordnen?",
+      "question": "Was sollte die Fachkraft beobachten, um die Schwierigkeit besser zu verstehen?",
       "options": [
-        "Wie es den beschriebenen Sachverhalt durch eine Skizze, Mengen oder eine Rechnung darstellt.",
-        "Ob es die ausgewählte Rechenoperation auch bei reinen Rechenaufgaben sicher ausführt.",
-        "Wie es sprachliche Beziehungen und relevante Angaben im Text versteht.",
-        "Wie sicher die Zahlwortreihe ist, als Maß für das Verständnis der Sachaufgabe."
+        "Wie stellt das Kind die Situation mit einer Skizze, Mengen oder einer Rechnung dar?",
+        "Beherrscht es die gewählte Rechenoperation auch bei reinen Rechenaufgaben?",
+        "Wie versteht es die sprachlichen Beziehungen und wichtigen Angaben im Text?",
+        "Wie sicher beherrscht es die Zahlwortreihe als Maß für sein Verständnis der Sachaufgabe?"
       ],
       "correct": [
         0,
@@ -201,13 +201,13 @@
     },
     {
       "title": "Vom Rechnen zur Teilhabe",
-      "prompt": "Ein Kind entwickelt im Zusammenhang mit anhaltenden Rechenproblemen erhebliche Schulangst und zieht sich im schulischen Alltag zunehmend zurück. Seine Familie möchte wissen, worauf der im Buch erläuterte Weg der Eingliederungshilfe schaut.",
-      "question": "Welche Informationen sind für die dort dargestellte Einzelfallbetrachtung neben der Rechenleistung besonders relevant?",
+      "prompt": "Ein Kind entwickelt im Zusammenhang mit seinen Rechenschwierigkeiten starke Schulangst. Es zieht sich im Schulalltag immer mehr zurück. Die Familie fragt nach der im Buch beschriebenen Eingliederungshilfe.",
+      "question": "Was ist dort neben der Rechenleistung für die Betrachtung des Einzelfalls wichtig?",
       "options": [
-        "Die Auswirkungen der seelischen Beeinträchtigung auf die bestehende oder zu erwartende gesellschaftliche Teilhabe.",
-        "Die Dauer und fachliche Einschätzung der seelischen Beeinträchtigung.",
-        "Die Höhe des Prozentrangs als standardisiertes Maß der gesellschaftlichen Teilhabe.",
-        "Die medizinische Bezeichnung der Lernstörung als Kriterium für die Dauer der seelischen Beeinträchtigung."
+        "Wie wirkt sich die seelische Beeinträchtigung auf die aktuelle oder zu erwartende gesellschaftliche Teilhabe aus?",
+        "Wie lange besteht die seelische Beeinträchtigung, und wie wird sie fachlich eingeschätzt?",
+        "Wie hoch ist der Prozentrang als standardisiertes Maß der gesellschaftlichen Teilhabe?",
+        "Welche Diagnose der Lernstörung gibt Auskunft über die Dauer der seelischen Beeinträchtigung?"
       ],
       "correct": [
         0,
