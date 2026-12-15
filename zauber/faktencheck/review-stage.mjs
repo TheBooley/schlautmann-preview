@@ -80,7 +80,15 @@ function renderQuestion() {
   byId("quiz-prompt").textContent = question.prompt;
   byId("quiz-question").textContent = question.question;
   const anchor = byId("quiz-anchor");
-  const approvedAnchors = new Set(["../../assets/zauber/urwaldmetapher.png", "../../assets/zauber/puzzleteile.webp", "../../assets/zauber/trauma-trichter.webp"]);
+  const approvedAnchors = new Set([
+    "../../assets/zauber/urwaldmetapher.png",
+    "../../assets/zauber/puzzleteile.webp",
+    "../../assets/zauber/trauma-trichter.webp",
+    "../../assets/zauber/faktencheck-preview/tasse.webp",
+    "../../assets/zauber/faktencheck-preview/studio.webp",
+    "../../assets/zauber/faktencheck-preview/mobile.webp",
+    "../../assets/zauber/faktencheck-preview/sessel.webp"
+  ]);
   anchor.hidden = !approvedAnchors.has(question.anchor);
   if (anchor.hidden) anchor.removeAttribute("src");
   else anchor.src = question.anchor;
