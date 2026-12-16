@@ -8,6 +8,11 @@ import {
   validDraft,
   writeProgress,
 } from "./review-engine.mjs";
+import {
+  renderQuestionChoices,
+  renderQuestionReview,
+  selectedOptionIndexes,
+} from "./quiz-ui.mjs";
 
 const byId = id => document.getElementById(id);
 const formatPercent = value => new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 }).format(value);
@@ -67,8 +72,7 @@ function saveDraft() {
 }
 
 function syncVisibleAnswers() {
-  answers[index] = [...byId("quiz-choices").querySelectorAll("input")]
-    .flatMap((element, itemIndex) => element.checked ? [itemIndex] : []);
+  answers[index] = selectedOptionIndexes(byId("quiz-choices"));
 }
 
 function renderQuestion() {
@@ -94,23 +98,11 @@ function renderQuestion() {
   if (anchor.hidden) anchor.removeAttribute("src");
   else anchor.src = question.anchor;
   const choices = byId("quiz-choices");
-  choices.replaceChildren();
-  question.options.forEach((option, optionIndex) => {
-    const label = document.createElement("label");
-    label.className = "quiz-choice";
-    const input = document.createElement("input");
-    input.type = "checkbox";
-    input.checked = answers[index].includes(optionIndex);
-    input.addEventListener("change", () => {
+  renderQuestionChoices(choices, question.options, answers[index], () => {
       syncVisibleAnswers();
       saveDraft();
       byId("quiz-error").textContent = "";
-    });
-    const text = document.createElement("span");
-    text.textContent = option;
-    label.append(input, text);
-    choices.append(label);
-  });
+    }, { choiceClass: "quiz-choice", inputName: "quiz-answer" });
   byId("quiz-error").textContent = "";
   byId("quiz-prev").disabled = index === 0;
   byId("quiz-next").textContent = index === questions.length - 1 ? "Mein Ergebnis ansehen" : "Weiter";
@@ -132,80 +124,19 @@ function start(resume = false) {
 
 function renderReview(score) {
   const review = byId("quiz-review");
-  review.replaceChildren();
-  questions.forEach((question, questionIndex) => {
-    const perfect = score.scores[questionIndex] === 6;
-    const details = document.createElement("details");
-    details.className = "quiz-review-item";
-    details.open = !perfect;
-
-    const summary = document.createElement("summary");
-    summary.className = "quiz-review-heading";
-    const icon = document.createElement("span");
-    icon.className = perfect ? "quiz-review-check" : "quiz-review-discover";
-    icon.setAttribute("aria-hidden", "true");
-    icon.textContent = perfect ? "✓" : "○";
-    const heading = document.createElement("span");
-    heading.className = "quiz-review-title";
-    const title = document.createElement("strong");
-    title.textContent = `Frage ${questionIndex + 1} – ${question.title}`;
-    const status = document.createElement("span");
-    status.className = "quiz-small";
-    status.textContent = perfect ? "Vollständig richtig beantwortet" : "Nicht vollständig richtig beantwortet";
-    heading.append(title, status);
-    summary.append(icon, heading);
-    details.append(summary);
-
-    const body = document.createElement("div");
-    body.className = "quiz-review-body";
-    const context = document.createElement("p");
-    context.textContent = question.prompt;
-    const stem = document.createElement("p");
-    const stemText = document.createElement("strong");
-    stemText.textContent = question.question;
-    stem.append(stemText);
-    body.append(context, stem);
-    const list = document.createElement("ul");
-    question.options.forEach((option, optionIndex) => {
+  const entries = questions.map((question, questionIndex) => ({
+    ...question,
+    fully_correct: score.scores[questionIndex] === 6,
+    options: question.options.map((text, optionIndex) => {
       const chosen = answers[questionIndex].includes(optionIndex);
       const correct = question.correct.includes(optionIndex);
-      const state = correct ? (chosen ? "hit" : "missed") : (chosen ? "mistake" : "neutral");
-      const item = document.createElement("li");
-      item.className = `quiz-review-option ${state}`;
-      const marker = document.createElement("span");
-      marker.className = "quiz-review-mark";
-      marker.setAttribute("aria-hidden", "true");
-      marker.textContent = { hit: "✓", missed: "+", mistake: "×", neutral: "–" }[state];
-      const screenReaderPrefix = document.createElement("span");
-      screenReaderPrefix.className = "quiz-sr-only";
-      screenReaderPrefix.textContent = {
-        hit: "Zutreffend und gewählt: ",
-        missed: "Zutreffend, nicht gewählt: ",
-        mistake: "Nicht zutreffend und gewählt: ",
-        neutral: "Nicht zutreffend, nicht gewählt: ",
-      }[state];
-      const optionText = document.createElement("span");
-      optionText.textContent = option;
-      item.append(marker, screenReaderPrefix, optionText);
-      if (state === "missed") {
-        const note = document.createElement("small");
-        note.className = "quiz-missed-note";
-        note.textContent = "Trifft ebenfalls zu";
-        item.append(note);
-      }
-      list.append(item);
-    });
-    const feedback = document.createElement("p");
-    feedback.textContent = question.feedback;
-    const source = document.createElement("p");
-    source.className = "quiz-source";
-    const sourceLabel = document.createElement("strong");
-    sourceLabel.textContent = "Zum Vertiefen: ";
-    source.append(sourceLabel, document.createTextNode(question.source));
-    body.append(list, feedback, source);
-    details.append(body);
-    review.append(details);
-  });
+      return {
+        text,
+        state: correct ? (chosen ? "hit" : "missed") : (chosen ? "mistake" : "neutral"),
+      };
+    }),
+  }));
+  renderQuestionReview(review, entries);
 }
 
 function finish() {
